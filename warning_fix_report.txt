@@ -1,0 +1,97 @@
+[INFO] Parsing build log: build_20261207_225632.log ...
+
+========================================================================
+BUILD LOG DIAGNOSTIC SUMMARY
+========================================================================
+Total Unique Fatal Errors / Errors : 2
+Total Unique Warnings              : 320
+------------------------------------------------------------------------
+
+[FATAL ERRORS / ERRORS]
+  - ./include/trace/define_trace.h:89:42 -> ./cam_trace.h: No such file or directory
+  - drivers/platform/msm/ipa/ipa_v3/dump/ipa_reg_dump.h:18:10 -> ipa_i.h: No such file or directory
+
+[WARNINGS BY CATEGORY]
+  -Wimplicit-function-declaration : 172
+  -Wformat=                      : 103
+  -Wint-conversion               : 8
+  -Wunused-result                : 7
+  -Wenum-int-mismatch            : 7
+  -Waddress                      : 6
+  -Wdiscarded-qualifiers         : 2
+  -Wformat-extra-args            : 2
+  -Wmissing-braces               : 2
+  -Wstringop-overread            : 2
+  -Wsequence-point               : 2
+  -Wdeclaration-after-statement  : 1
+  -Wunused-value                 : 1
+  -Wdesignated-init              : 1
+  -Wmaybe-uninitialized          : 1
+  -Wsizeof-pointer-memaccess     : 1
+  -Wduplicate-decl-specifier     : 1
+  -Wuninitialized                : 1
+========================================================================
+
+[STEP 1] Resolving Fatal Header Include Path Errors...
+[SKIP] drivers/platform/msm/ipa/ipa_v3/dump/Makefile not found in tree; cannot patch IPA include path.
+[INFO] Located cam_trace.h in: drivers/media/platform/msm/ais/cam_utils/cam_trace.h
+[FIX]  Appending 'ccflags-y += -I$(srctree)/drivers/media/platform/msm/ais/cam_utils' to drivers/media/platform/msm/ais/cam_utils/Makefile
+[INFO] Located cam_trace.h in: drivers/media/platform/msm/camera/cam_utils/cam_trace.h
+[FIX]  Appending 'ccflags-y += -I$(srctree)/drivers/media/platform/msm/camera/cam_utils' to drivers/media/platform/msm/camera/cam_utils/Makefile
+
+[STEP 2] Applying Safe Type Casts for -Wformat Warnings...
+
+[SUMMARY -Wformat] Patched: 0 | Skipped (multi-line/complex): 103
+
+[STEP 3] Listing High-Risk Warnings for Manual Inspection...
+
+========================================================================
+HIGH-RISK WARNINGS REQUIRING MANUAL VERIFICATION
+========================================================================
+[-Wunused-result] drivers/bus/mhi/core/mhi_init.c:338:9
+    Message: ignoring return value of ‘sysfs_create_group’ declared with attribute ‘warn_unused_result’
+[-Wunused-result] drivers/bus/mhi/core/mhi_init.c:340:17
+    Message: ignoring return value of ‘sysfs_create_group’ declared with attribute ‘warn_unused_result’
+[-Wunused-result] drivers/bus/mhi/core/mhi_main.c:1693:17
+    Message: ignoring return value of ‘mhi_read_reg_field’ declared with attribute ‘warn_unused_result’
+[-Wint-conversion] fs/f2fs/file.c:290:22
+    Message: assignment to ‘char *’ from ‘int’ makes pointer from integer without a cast
+[-Wint-conversion] fs/ext4/inline.c:533:22
+    Message: assignment to ‘char *’ from ‘int’ makes pointer from integer without a cast
+[-Wint-conversion] fs/ext4/inode.c:1275:22
+    Message: assignment to ‘char *’ from ‘int’ makes pointer from integer without a cast
+[-Wint-conversion] fs/ext4/inode.c:3162:22
+    Message: assignment to ‘char *’ from ‘int’ makes pointer from integer without a cast
+[-Wint-conversion] fs/ext4/inode.c:3980:22
+    Message: assignment to ‘char *’ from ‘int’ makes pointer from integer without a cast
+[-Wint-conversion] fs/ext4/inode.c:3991:22
+    Message: assignment to ‘char *’ from ‘int’ makes pointer from integer without a cast
+[-Wint-conversion] fs/f2fs/data.c:565:30
+    Message: assignment to ‘char *’ from ‘int’ makes pointer from integer without a cast
+[-Wint-conversion] fs/ext4/readpage.c:238:30
+    Message: assignment to ‘char *’ from ‘int’ makes pointer from integer without a cast
+[-Wunused-result] drivers/gpu/drm/drm_sysfs.c:368:9
+    Message: ignoring return value of ‘kstrtobool’ declared with attribute ‘warn_unused_result’
+[-Wunused-result] drivers/input/fingerprint/goodix_ta_vayu/gf_spi.c:257:17
+    Message: ignoring return value of ‘regulator_enable’ declared with attribute ‘warn_unused_result’
+[-Wenum-int-mismatch] drivers/md/dm.h:67:20
+    Message: conflicting types for ‘dm_table_get_type’ due to enum/integer mismatch; have ‘enum dm_queue_mode(struct dm_table *)’
+[-Wenum-int-mismatch] drivers/md/dm.h:79:6
+    Message: conflicting types for ‘dm_set_md_type’ due to enum/integer mismatch; have ‘void(struct mapped_device *, enum dm_queue_mode)’
+[-Wenum-int-mismatch] drivers/md/dm.h:80:20
+    Message: conflicting types for ‘dm_get_md_type’ due to enum/integer mismatch; have ‘enum dm_queue_mode(struct mapped_device *)’
+[-Wunused-result] drivers/mmc/core/slot-gpio.c:147:17
+    Message: ignoring return value of ‘devm_request_threaded_irq’ declared with attribute ‘warn_unused_result’
+[-Wunused-result] drivers/gpu/drm/msm/sde/sde_kms.c:2801:9
+    Message: ignoring return value of ‘drm_atomic_commit’ declared with attribute ‘warn_unused_result’
+[-Wenum-int-mismatch] drivers/media/platform/msm/vidc/msm_vidc_common.c:3662:33
+    Message: conflicting types for ‘get_buff_req_buffer’ due to enum/integer mismatch; have ‘struct hal_buffer_requirements *(struct msm_vidc_inst *, enum hal_buffer)’
+[-Wenum-int-mismatch] drivers/media/platform/msm/camera/cam_isp/isp_hw_mgr/isp_hw/ife_csid_hw/cam_ife_csid_soc.c:119:5
+    Message: conflicting types for ‘cam_ife_csid_enable_soc_resources’ due to enum/integer mismatch; have ‘int(struct cam_hw_soc_info *, enum cam_vote_level)’
+[-Wenum-int-mismatch] drivers/platform/msm/ipa/ipa_api.c:3754:6
+    Message: conflicting types for ‘ipa_register_client_callback’ due to enum/integer mismatch; have ‘void(int (*)(bool), bool (*)(void), enum ipa_client_type)’ {aka ‘void(int (*)(_Bool), _Bool (*)(void), enum ipa_client_type)’}
+[-Wenum-int-mismatch] drivers/platform/msm/ipa/ipa_api.c:3762:6
+    Message: conflicting types for ‘ipa_deregister_client_callback’ due to enum/integer mismatch; have ‘void(enum ipa_client_type)’
+========================================================================
+
+[DONE] Processing complete.
