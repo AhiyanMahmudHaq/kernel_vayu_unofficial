@@ -33,9 +33,10 @@
 #include "segment.h"
 #include "xattr.h"
 #include "gc.h"
-#include <trace/events/f2fs.h>
-
 #define CREATE_TRACE_POINTS
+#include <trace/events/f2fs.h>
+#include "trace.h"
+
 
 static struct kmem_cache *f2fs_inode_cachep;
 

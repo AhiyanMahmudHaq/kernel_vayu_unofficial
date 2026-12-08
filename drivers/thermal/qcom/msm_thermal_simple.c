@@ -61,7 +61,8 @@ static void update_online_cpu_policy(void)
 	put_online_cpus();
 }
 
-extern bool limit_user __read_mostly;
+bool limit_user __read_mostly = false;
+int set_pid_boost = 0;
 
 static void thermal_throttle_worker(struct work_struct *work)
 {

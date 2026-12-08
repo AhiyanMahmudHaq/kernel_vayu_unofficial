@@ -373,7 +373,8 @@ static inline int devfreq_get_freq_level(struct devfreq *devfreq,
 	return -EINVAL;
 }
 
-extern bool limit_user __read_mostly;
+bool limit_user __read_mostly = false;
+int set_pid_boost = 0;
 
 static int tz_get_target_freq(struct devfreq *devfreq, unsigned long *freq)
 {

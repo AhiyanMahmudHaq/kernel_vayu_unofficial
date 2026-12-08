@@ -55,9 +55,9 @@
 #include "acl.h"
 #include "mballoc.h"
 #include "fsmap.h"
+#define CREATE_TRACE_POINTS
 #include <trace/events/ext4.h>
 
-#define CREATE_TRACE_POINTS
 
 static struct ext4_lazy_init *ext4_li_info;
 static struct mutex ext4_li_mtx;
