@@ -4108,7 +4108,7 @@ __alloc_pages_slowpath(gfp_t gfp_mask, unsigned int order,
 	int reserve_flags;
 	bool woke_kswapd = false;
 	bool used_vmpressure = false;
-
+        int limited = 0;
 	/*
 	 * We also sanity check to catch abuse of atomic reserves being used by
 	 * callers that are not in atomic context.
@@ -4267,7 +4267,6 @@ retry:
 		goto nopage;
 
 	/* Boost when memory is low so allocation latency doesn't get too bad */
-	int limited = 0;
 	if (!limited)
 		if (boost_gpu) { 
 #ifdef CONFIG_CPU_INPUT_BOOST

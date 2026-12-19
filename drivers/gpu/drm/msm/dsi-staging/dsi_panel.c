@@ -5661,7 +5661,7 @@ static int dsi_panel_get_lockdown_from_cmdline(unsigned char *plockdowninfo)
 	if (match && plockdowninfo) {
 		memcpy(lockdown_str, (match + strlen("msm_drm.panel_lockdown=")),
 			sizeof(lockdown_str) - 1);
-		if (sscanf(lockdown_str, "0x%02x,0x%02x,0x%02x,0x%02x,0x%02x,0x%02x,0x%02x,0x%02x",
+		if (sscanf(lockdown_str, "0x%02hhx,0x%02hhx,0x%02hhx,0x%02hhx,0x%02hhx,0x%02hhx,0x%02hhx,0x%02hhx",
 				&plockdowninfo[0], &plockdowninfo[1], &plockdowninfo[2], &plockdowninfo[3],
 				&plockdowninfo[4], &plockdowninfo[5], &plockdowninfo[6], &plockdowninfo[7])
 					!= 8) {

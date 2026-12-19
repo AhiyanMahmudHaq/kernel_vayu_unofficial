@@ -24,6 +24,7 @@
 #include "node.h"
 #include "gc.h"
 #include <trace/events/f2fs.h>
+#include "trace.h"
 
 #define __reverse_ffz(x) __reverse_ffs(~(x))
 

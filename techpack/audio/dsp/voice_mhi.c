@@ -437,7 +437,7 @@ static int voice_mhi_pcie_up_callback(struct mhi_device *voice_mhi_dev,
 static void voice_mhi_pcie_down_callback(struct mhi_device *voice_mhi_dev)
 {
 	dma_addr_t iova;
-	struct device *md;
+	struct device *md = NULL;
 
 	mutex_lock(&voice_mhi_lcl.mutex);
 
@@ -447,7 +447,7 @@ static void voice_mhi_pcie_down_callback(struct mhi_device *voice_mhi_dev)
 	VOICE_MHI_STATE_RESET(voice_mhi_lcl.voice_mhi_state, VOICE_MHI_SDX_UP);
 	iova = voice_mhi_lcl.dev_info.iova_pcie.base;
 
-	if (md)
+	if (md && md->parent)
 		dma_unmap_resource(md->parent, iova, PAGE_SIZE,
 				   DMA_BIDIRECTIONAL, 0);
 

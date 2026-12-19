@@ -22,6 +22,13 @@ static inline bool selftest_run(const char *name, bool (*selftest)(void),
 	if (!IS_ENABLED(CONFIG_ZINC_SELFTEST))
 		return true;
 
+	if (!nobs_len || !nobs) {
+		if (selftest())
+			return true;
+		pr_err("%s self-test: FAIL\n", name);
+		return false;
+	}
+
 	for (i = 0; i < nobs_len; ++i)
 		set |= ((unsigned long)*nobs[i]) << i;
 

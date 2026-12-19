@@ -1,0 +1,2267 @@
+[    0.000000] Booting Linux on physical CPU 0x0
+[    0.000000] Linux version 4.14.340-OrangeFox-vayu-crdroid-340 (darth9@darth9-server) (ZyC clang version 20.0.0git, LLD 20.0.0) #1 SMP PREEMPT Mon Jan 6 17:00:00 GMT 2025
+[    0.000000] Boot CPU: AArch64 Processor [51df805e]
+[    0.000000] random: crng init done
+[    0.000000] Machine: Qualcomm Technologies, Inc. SM8150 V2 PM8150 VAYU
+[    0.000000] Reserved memory: created CMA memory pool at 0x00000000fd400000, size 40 MiB
+[    0.000000] OF: reserved mem: initialized node linux,cma, compatible id shared-dma-pool
+[    0.000000] Reserved memory: created CMA memory pool at 0x00000000fcc00000, size 8 MiB
+[    0.000000] OF: reserved mem: initialized node sp_region, compatible id shared-dma-pool
+[    0.000000] Reserved memory: created CMA memory pool at 0x00000000fbc00000, size 16 MiB
+[    0.000000] OF: reserved mem: initialized node user_contig_region, compatible id shared-dma-pool
+[    0.000000] Reserved memory: created CMA memory pool at 0x00000000fac00000, size 16 MiB
+[    0.000000] OF: reserved mem: initialized node adsp_region, compatible id shared-dma-pool
+[    0.000000] Reserved memory: created CMA memory pool at 0x00000000f0c00000, size 160 MiB
+[    0.000000] OF: reserved mem: initialized node secure_display_region, compatible id shared-dma-pool
+[    0.000000] Reserved memory: created CMA memory pool at 0x00000000f0800000, size 4 MiB
+[    0.000000] OF: reserved mem: initialized node cdsp_region, compatible id shared-dma-pool
+[    0.000000] Reserved memory: created CMA memory pool at 0x00000000ef800000, size 16 MiB
+[    0.000000] OF: reserved mem: initialized node qseecom_ta_region, compatible id shared-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x000000008b700000, size 5 MiB
+[    0.000000] OF: reserved mem: initialized node camera_region@8b700000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x000000008bc00000, size 1 MiB
+[    0.000000] OF: reserved mem: initialized node pil_wlan_fw_region@8bc00000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x000000008bd80000, size 0 MiB
+[    0.000000] OF: reserved mem: initialized node pil_npu_region@8bd80000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x000000008be00000, size 34 MiB
+[    0.000000] OF: reserved mem: initialized node pil_adsp_region@8be00000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x000000008e000000, size 150 MiB
+[    0.000000] OF: reserved mem: initialized node modem_region@8e000000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000097600000, size 5 MiB
+[    0.000000] OF: reserved mem: initialized node pil_video_region@97600000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000097b00000, size 20 MiB
+[    0.000000] OF: reserved mem: initialized node pil_slpi_region@97b00000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000098f00000, size 0 MiB
+[    0.000000] OF: reserved mem: initialized node pil_ipa_fw_region@98f00000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000098f10000, size 0 MiB
+[    0.000000] OF: reserved mem: initialized node pil_ipa_gsi_region@98f10000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000098f15000, size 0 MiB
+[    0.000000] OF: reserved mem: initialized node pil_gpu_region@98f15000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000099000000, size 1 MiB
+[    0.000000] OF: reserved mem: initialized node pil_spss_region@99000000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000099100000, size 20 MiB
+[    0.000000] OF: reserved mem: initialized node cdsp_regions@99100000, compatible id removed-dma-pool
+[    0.000000] Reserved memory: created DMA memory pool at 0x000000009e400000, size 20 MiB
+[    0.000000] OF: reserved mem: initialized node qseecom_region@0x9e400000, compatible id shared-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x00000000a4c00000, size 60 MiB
+[    0.000000] OF: reserved mem: initialized node cdsp_sec_regions@0xa4c00000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x00000000af000000, size 16 MiB
+[    0.000000] OF: reserved mem: initialized node ramdump_fb_region@af000000, compatible id removed-dma-pool
+[    0.000000] On node 0 totalpages: 1969833
+[    0.000000] DMA zone: 6203 pages used for memmap
+[    0.000000] DMA zone: 0 pages reserved
+[    0.000000] DMA zone: 396969 pages, LIFO batch:31
+[    0.000000] Normal zone: 24576 pages used for memmap
+[    0.000000] Normal zone: 1572864 pages, LIFO batch:31
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: MIGRATE_INFO_TYPE not supported.
+[    0.000000] psci: SMC Calling Convention v1.1
+[    0.000000] percpu: Embedded 21 pages/cpu s48664 r8192 d29160 u86016
+[    0.000000] pcpu-alloc: s48664 r8192 d29160 u86016 alloc=21*4096
+[    0.000000] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 [0] 4 [0] 5 [0] 6 [0] 7 
+[    0.000000] CPU features: kernel page table isolation disabled by kernel configuration
+[    0.000000] CPU features: detected: Hardware dirty bit management
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 1939054
+[    0.000000] Kernel command line: ramoops_memreserve=4M rcupdate.rcu_expedited=1 rcu_nocbs=0-7 cgroup.memory=nokmem,nosocket noirqdebug ttyMSM0,115200n8 earlycon=msm_geni_serial,0xa90000 androidboot.hardware=qcom androidboot.console=ttyMSM0 androidboot.memcg=1 lpm_levels.sleep_disabled=1 video=vfb:640x400,bpp=32,memsize=3072000 msm_rtb.filter=0x237 service_locator.enable=1 swiotlb=2048 androidboot.usbcontroller=a600000.dwc3 androidboot.selinux=permissive buildvariant=eng androidboot.verifiedbootstate=orange androidboot.keymaster=1 androidboot.vbmeta.device=PARTUUID=70c323a8-35b7-1456-a3bd-68f1db589214 androidboot.vbmeta.avb_version=1.0 androidboot.vbmeta.device_state=unlocked androidboot.vbmeta.hash_alg=sha256 androidboot.vbmeta.size=2432 androidboot.vbmeta.digest=68b8fc12e9c7a288c58629fd771a2b67b1ce9469c76c2ff4f840116425b7b56d androidboot.vbmeta.invalidate_on_error=yes androidboot.veritymode=enforcing androidboot.bootdevice=1d84000.ufshc androidboot.fstab_suffix=default androidboot.boot
+[    0.000000] IRQ lockup detection disabled
+[    0.000000] PID hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.000000] Dentry cache hash table entries: 1048576 (order: 11, 8388608 bytes)
+[    0.000000] Inode-cache hash table entries: 524288 (order: 10, 4194304 bytes)
+[    0.000000] mem auto-init: stack:off, heap alloc:off, heap free:off
+[    0.000000] software IO TLB: mapped [mem 0xef400000-0xef800000] (4MB)
+[    0.000000] Memory: 7331408K/7879332K available (22846K kernel code, 2530K rwdata, 12936K rodata, 4544K init, 9908K bss, 281684K reserved, 266240K cma-reserved)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=8, Nodes=1
+[    0.000000] Preemptible hierarchical RCU implementation.
+[    0.000000] \x09RCU dyntick-idle grace-period acceleration is enabled.
+[    0.000000] \x09All grace periods are expedited (rcu_expedited).
+[    0.000000] \x09Tasks RCU enabled.
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv3: no VLPI support, no direct LPI support
+[    0.000000] PDC SM8150 initialized
+[    0.000000] \x09Offload RCU callbacks from CPUs: 0-7.
+[    0.000000] arch_timer: cp15 and mmio timer(s) running at 19.20MHz (virt/virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x46d987e47, max_idle_ns: 440795202767 ns
+[    0.000004] sched_clock: 56 bits at 19MHz, resolution 52ns, wraps every 4398046511078ns
+[    0.000017] clocksource: Switched to clocksource arch_sys_counter
+[    0.001938] Calibrating delay loop (skipped), value calculated using timer frequency.. 38.00 BogoMIPS (lpj=64000)
+[    0.001954] pid_max: default: 32768 minimum: 301
+[    0.002040] Security Framework initialized
+[    0.002051] SELinux:  Initializing.
+[    0.002104] SELinux:  Starting in permissive mode
+[    0.002139] Mount-cache hash table entries: 16384 (order: 5, 131072 bytes)
+[    0.002154] Mountpoint-cache hash table entries: 16384 (order: 5, 131072 bytes)
+[    0.007321] NOHZ: local_softirq_pending 02
+[    0.008346] ASID allocator initialised with 65536 entries
+[    0.010439] Hierarchical SRCU implementation.
+[    0.017593] smp: Bringing up secondary CPUs ...
+[    0.056147] spectrev2 mitigation disabled by kernel configuration
+[    0.056166] SSBD disabled by kernel configuration
+[    0.056174] CPU features: enabling workaround for Speculative Store Bypass Disable
+[    0.056211] CPU features: Unsupported CPU feature variation detected.
+[    0.086510] smp: Brought up 1 node, 8 CPUs
+[    0.086522] SMP: Total of 8 processors activated.
+[    0.086527] CPU features: detected: GIC system register CPU interface
+[    0.086531] CPU features: detected: Privileged Access Never
+[    0.086534] CPU features: detected: LSE atomic instructions
+[    0.086537] CPU features: detected: User Access Override
+[    0.086540] CPU features: detected: 32-bit EL0 Support
+[    0.086544] CPU features: detected: CRC32 instructions
+[    0.086653] CPU: All CPU(s) started at EL1
+[    0.086711] alternatives: patching kernel code
+[    0.147630] Registered cp15_barrier emulation handler
+[    0.147668] Registered setend emulation handler
+[    0.147798] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 6370867519511994 ns
+[    0.147809] futex hash table entries: 2048 (order: 5, 131072 bytes)
+[    0.152474] pinctrl core: initialized pinctrl subsystem
+[    0.152544] regulator: Failed to create debugfs directory
+[    0.152917] NET: Registered protocol family 16
+[    0.153966] schedtune: configured to support 7 boost groups
+[    0.154403] cpuidle: using governor menu
+[    0.154419] cpuidle: using governor qcom
+[    0.154486] NET: Registered protocol family 42
+[    0.157357] vdso: 2 pages (1 code @ 00000000b24dcdcc, 1 data @ 000000005b2c4d70)
+[    0.157366] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.157974] DMA: preallocated 256 KiB pool for atomic allocations
+[    0.158225] Failed to create IPC log0
+[    0.158228] Failed to create IPC log1
+[    0.158231] Failed to create IPC log2
+[    0.158233] Failed to create IPC log3
+[    0.158236] Failed to create IPC log4
+[    0.158314] exit: IPA_USB init success!
+[    0.257714] persistent_ram: error in header, 3
+[    0.257782] persistent_ram: error in header, 2
+[    0.258253] pstore: allocate compression buffer error!
+[    0.258258] pstore: Registered ramoops as persistent store backend
+[    0.258263] ramoops: attached 0x800000@0xa1600000, ecc: 16/0
+[    0.264936] spmi spmi-0: PMIC arbiter version v5 (0x50000000)
+[    0.265022] platform 4080000.qcom,mss: assigned reserved memory node modem_region@8e000000
+[    0.265105] platform 17300000.qcom,lpass: assigned reserved memory node pil_adsp_region@8be00000
+[    0.265183] platform 5c00000.qcom,ssc: assigned reserved memory node pil_slpi_region@97b00000
+[    0.265264] platform 188101c.qcom,spss: assigned reserved memory node pil_spss_region@99000000
+[    0.265375] msm_watchdog 17c10000.qcom,wdt: wdog absent resource not present
+[    0.270050] LCDB: qpnp_lcdb_regulator_probe: Failed to parse dt rc=-517
+[    0.270701] msm_watchdog 17c10000.qcom,wdt: Dump setup failed, id = 304
+[    0.270791] msm_watchdog 17c10000.qcom,wdt: Dump setup failed, id = 305
+[    0.270861] msm_watchdog 17c10000.qcom,wdt: Dump setup failed, id = 306
+[    0.270926] msm_watchdog 17c10000.qcom,wdt: Dump setup failed, id = 307
+[    0.270997] msm_watchdog 17c10000.qcom,wdt: Dump setup failed, id = 308
+[    0.271071] msm_watchdog 17c10000.qcom,wdt: Dump setup failed, id = 309
+[    0.271144] msm_watchdog 17c10000.qcom,wdt: Dump setup failed, id = 310
+[    0.271217] msm_watchdog 17c10000.qcom,wdt: Dump setup failed, id = 311
+[    0.271245] msm_watchdog 17c10000.qcom,wdt: MSM Watchdog Initialized
+[    0.271279] platform 9800000.qcom,npu: assigned reserved memory node pil_npu_region@8bd80000
+[    0.271372] platform 8300000.qcom,turing: assigned reserved memory node cdsp_regions@99100000
+[    0.271424] platform aae0000.qcom,venus: assigned reserved memory node pil_video_region@97600000
+[    0.272028] sps:sps is ready.
+[    0.272461] platform soc:qcom,msm-adsprpc-mem: assigned reserved memory node adsp_region
+[    0.278726] platform 87900000.qseecom: assigned reserved memory node qseecom_region@0x9e400000
+[    0.296114] msm-dcc 10a2000.dcc_v2: DCC list passed 3
+[    0.297343] msm-dcc 10a2000.dcc_v2: All values written to enable
+[    0.298863] platform soc:qcom,ipa_fws: assigned reserved memory node pil_ipa_fw_region@98f00000
+[    0.299342] platform 88a7000.msm_tspp: assigned reserved memory node qseecom_region@0x9e400000
+[    0.299522] sm8150-pinctrl 3000000.pinctrl: invalid resource
+[    0.306014] regulator_proxy_consumer_register: regulator_get() failed for soc:rpmh-regulator-mmcxlvl, rc=-517
+[    0.306317] pm8150l_s6_level: supplied by pm8150l_s4_level
+[    0.306382] pm8150l_s6_level_ao: supplied by pm8150l_s4_level_ao
+[    0.306749] pm8150l_s4_mmcx_sup_level: supplied by pm8150l_s6_mmcx_sup_level
+[    0.306761] pm8150l_s5_level: supplied by pm8150l_s4_mmcx_sup_level
+[    0.309433] rpmh_regulator_probe: smpf2: could not find RPMh address for resource
+[    0.309541] rpmh_regulator_probe: ldof2: could not find RPMh address for resource
+[    0.309643] rpmh_regulator_probe: ldof5: could not find RPMh address for resource
+[    0.309742] rpmh_regulator_probe: ldof6: could not find RPMh address for resource
+[    0.327652] gpu_cx_gdsc: supplied by pm8150l_s6_level
+[    0.327773] gpu_gx_gdsc: supplied by pm8150l_s2_level
+[    0.328658] clk: add_opp: Set OPP pair (300000000 Hz, 604000 uv) on cpu0
+[    0.328672] clk: add_opp: Set OPP pair (1785600000 Hz, 812000 uv) on cpu0
+[    0.328682] clk: add_opp: Set OPP pair (300000000 Hz, 604000 uv) on cpu1
+[    0.328694] clk: add_opp: Set OPP pair (1785600000 Hz, 812000 uv) on cpu1
+[    0.328703] clk: add_opp: Set OPP pair (300000000 Hz, 604000 uv) on cpu2
+[    0.328715] clk: add_opp: Set OPP pair (1785600000 Hz, 812000 uv) on cpu2
+[    0.328724] clk: add_opp: Set OPP pair (300000000 Hz, 604000 uv) on cpu3
+[    0.328735] clk: add_opp: Set OPP pair (1785600000 Hz, 812000 uv) on cpu3
+[    0.328744] clk: add_opp: Set OPP pair (710400000 Hz, 756000 uv) on cpu4
+[    0.328757] clk: add_opp: Set OPP pair (2419200000 Hz, 1012000 uv) on cpu4
+[    0.328766] clk: add_opp: Set OPP pair (710400000 Hz, 756000 uv) on cpu5
+[    0.328776] clk: add_opp: Set OPP pair (2419200000 Hz, 1012000 uv) on cpu5
+[    0.328785] clk: add_opp: Set OPP pair (710400000 Hz, 756000 uv) on cpu6
+[    0.328795] clk: add_opp: Set OPP pair (2419200000 Hz, 1012000 uv) on cpu6
+[    0.328804] clk: add_opp: Set OPP pair (825600000 Hz, 756000 uv) on cpu7
+[    0.328817] clk: add_opp: Set OPP pair (2956800000 Hz, 1004000 uv) on cpu7
+[    0.328883] clk: add_opp: Set OPP pair (300000000 Hz, 604000 uv) on soc:qcom,cpu0-cpu-l3-lat
+[    0.328887] clk: add_opp: Set OPP pair (300000000 Hz, 604000 uv) on soc:qcom,cpu4-cpu-l3-lat
+[    0.328891] clk: add_opp: Set OPP pair (300000000 Hz, 604000 uv) on soc:qcom,cdsp-cdsp-l3-lat
+[    0.328894] clk: add_opp: Set OPP pair (300000000 Hz, 604000 uv) on soc:qcom,cpu7-cpu-l3-lat
+[    0.328925] clk: add_opp: Set OPP pair (1612800000 Hz, 812000 uv) on soc:qcom,cpu0-cpu-l3-lat
+[    0.328928] clk: add_opp: Set OPP pair (1612800000 Hz, 812000 uv) on soc:qcom,cpu4-cpu-l3-lat
+[    0.328931] clk: add_opp: Set OPP pair (1612800000 Hz, 812000 uv) on soc:qcom,cdsp-cdsp-l3-lat
+[    0.328935] clk: add_opp: Set OPP pair (1612800000 Hz, 812000 uv) on soc:qcom,cpu7-cpu-l3-lat
+[    0.329426] sched-energy: Sched-energy-costs installed from DT
+[    0.329646] cpufreq: driver osm-cpufreq up and running
+[    0.329648] clk: clk_cpu_osm_driver_probe: OSM CPUFreq driver inited
+[    0.330336] qmp-aop-clk soc:qcom,aopclk: Registered clocks with AOP
+[    0.331660] clk-rpmh soc:qcom,rpmhclk: Registered RPMh clocks
+[    0.335279] gcc-sm8150 100000.qcom,gcc: Registered GCC clocks
+[    0.335532] gpu_cc_gmu_clk_src: set OPP pair(19200000 Hz: 49 uV) on 2c6a000.qcom,gmu
+[    0.335543] gpu_cc_gmu_clk_src: set OPP pair(500000000 Hz: 129 uV) on 2c6a000.qcom,gmu
+[    0.335568] gpu_cc-sm8150 2c90000.qcom,gpucc: Registered GPU CC clocks
+[    0.335777] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.335778] video_cc-sm8150 ab00000.qcom,videocc: Unable to register for bw voting
+[    0.336003] KPI: Bootloader start count = 67406
+[    0.336004] KPI: Bootloader end count = 110460
+[    0.336005] KPI: Bootloader load kernel count = 4022267131
+[    0.336007] KPI: Kernel MPM timestamp = 129829
+[    0.336008] KPI: Kernel MPM Clock frequency = 32768
+[    0.336013] socinfo_print: v0.15, id=339, ver=2.2, raw_id=165, raw_ver=3, hw_plat=47, hw_plat_ver=1048576\x0a accessory_chip=0, hw_plat_subtype=0, pmic_model=65566, pmic_die_revision=196608 foundry_id=1 serial_number=1859366073 num_pmics=3 chip_family=0x56 raw_device_family=0x6 raw_device_number=0x3 nproduct_id=0x404 num_clusters=0x1 ncluster_array_offset=0xb0 num_defective_parts=0xc ndefective_parts_array_offset=0xb4 nmodem_supported=0xff
+[    0.336046] msm_bus_fabric_rpmh_init_driver
+[    0.336091] msm_bus: Probe started
+[    0.336294] msm_bus_device 16e0000.ad-hoc-bus: Bus type is missing
+[    0.336309] msm_bus_device 16e0000.ad-hoc-bus: Bus type is missing
+[    0.336313] msm_bus_device 16e0000.ad-hoc-bus: Bus type is missing
+[    0.336324] msm_bus_device 16e0000.ad-hoc-bus: Bus type is missing
+[    0.336779] msm_bus: DT Parsing complete
+[    0.339014] msm_bus_fab_init_noc_ops: Invalid Bus type
+[    0.339050] msm_bus_fab_init_noc_ops: Invalid Bus type
+[    0.339060] msm_bus_fab_init_noc_ops: Invalid Bus type
+[    0.339089] msm_bus_fab_init_noc_ops: Invalid Bus type
+[    0.341737] actuator_rear_regulator: supplied by pm8150l_bob
+[    0.346250] register_client_adhoc:find path.src 161 dest 627
+[    0.346294] register_client_adhoc:Client handle 1 apps_smmu
+[    0.346392] arm-smmu 15000000.apps-smmu: \x09non-coherent table walk
+[    0.346394] arm-smmu 15000000.apps-smmu: \x09(IDR0.CTTW overridden by FW configuration)
+[    0.346397] arm-smmu 15000000.apps-smmu: \x09stream matching with 94 register groups
+[    0.347176] register_client_adhoc:find path.src 161 dest 627
+[    0.347210] register_client_adhoc:Client handle 2 apps_smmu
+[    0.347253] register_client_adhoc:find path.src 161 dest 627
+[    0.347285] register_client_adhoc:Client handle 3 apps_smmu
+[    0.347321] register_client_adhoc:find path.src 22 dest 773
+[    0.347340] register_client_adhoc:Client handle 4 mnoc_hf_1_tbu
+[    0.347372] register_client_adhoc:find path.src 154 dest 10070
+[    0.347385] register_client_adhoc:Client handle 5 apps_smmu
+[    0.347419] register_client_adhoc:find path.src 22 dest 773
+[    0.347435] register_client_adhoc:Client handle 6 mnoc_hf_0_tbu
+[    0.347465] register_client_adhoc:find path.src 154 dest 10070
+[    0.347476] register_client_adhoc:Client handle 7 apps_smmu
+[    0.347512] register_client_adhoc:find path.src 161 dest 627
+[    0.347548] register_client_adhoc:Client handle 8 apps_smmu
+[    0.347589] register_client_adhoc:find path.src 161 dest 627
+[    0.347621] register_client_adhoc:Client handle 9 apps_smmu
+[    0.347659] register_client_adhoc:find path.src 137 dest 772
+[    0.347678] register_client_adhoc:Client handle 10 mnoc_sf_0_tbu
+[    0.348207] arm-smmu 2ca0000.kgsl-smmu: \x09non-coherent table walk
+[    0.348209] arm-smmu 2ca0000.kgsl-smmu: \x09(IDR0.CTTW overridden by FW configuration)
+[    0.348210] arm-smmu 2ca0000.kgsl-smmu: \x09stream matching with 6 register groups
+[    0.348735] vgaarb: loaded
+[    0.348843] SCSI subsystem initialized
+[    0.348871] usbcore: registered new interface driver usbfs
+[    0.348876] usbcore: registered new interface driver hub
+[    0.348884] usbcore: registered new device driver usb
+[    0.349014] usb_phy_generic soc:usb_nop_phy: soc:usb_nop_phy supply vcc not found, using dummy regulator
+[    0.349110] xiaomi_touch_probe enter
+[    0.349112] xiaomi_touch_parse_dt touch,name:xiaomi-touch
+[    0.349131] xiaomi_touch_probe over
+[    0.349210] qcom,qpnp-power-on c440000.qcom,spmi:qcom,pm8150@0:qcom,power-on@800: PMIC@SID0 Power-on reason: Triggered from Hard Reset and 'cold' boot
+[    0.349228] qcom,qpnp-power-on c440000.qcom,spmi:qcom,pm8150@0:qcom,power-on@800: PMIC@SID0: Power-off reason: Triggered from PS_HOLD (PS_HOLD/MSM Controlled Shutdown)
+[    0.349308] input: qpnp_pon as /devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-00/c440000.qcom,spmi:qcom,pm8150@0:qcom,power-on@800/input/input0
+[    0.350088] qcom,qpnp-power-on c440000.qcom,spmi:qcom,pm8150b@2:qcom,power-on@800: PMIC@SID2 Power-on reason: Triggered from CBL (External Power Supply) and 'cold' boot
+[    0.350105] qcom,qpnp-power-on c440000.qcom,spmi:qcom,pm8150b@2:qcom,power-on@800: PMIC@SID2: Power-off reason: Triggered from SOFT (Software)
+[    0.350165] qcom,qpnp-power-on c440000.qcom,spmi:qcom,pm8150l@4:qcom,power-on@800: PMIC@SID4 Power-on reason: Triggered from PON1 (Secondary PMIC) and 'cold' boot
+[    0.350182] qcom,qpnp-power-on c440000.qcom,spmi:qcom,pm8150l@4:qcom,power-on@800: PMIC@SID4: Power-off reason: Triggered from SOFT (Software)
+[    0.350245] media: Linux media interface: v0.10
+[    0.350249] Linux video capture interface: v2.00
+[    0.351486] thermal_sys: quiet_therm board sensor: 
+[    0.352385] virt zone: sensor[gpuss-1-usr] read error:-22
+[    0.352389] thermal thermal_zone32: failed to read out thermal zone (-22)
+[    0.352641] tsens_tm_probe : unable to create IPC Logging 0 for tsens 0x000000000c263000
+[    0.352642] tsens_tm_probe : unable to create IPC Logging 1 for tsens 0x000000000c263000
+[    0.352644] tsens_tm_probe : unable to create IPC Logging 2 for tsens 0x000000000c263000
+[    0.353311] tsens_tm_probe : unable to create IPC Logging 0 for tsens 0x000000000c265000
+[    0.353312] tsens_tm_probe : unable to create IPC Logging 1 for tsens 0x000000000c265000
+[    0.353313] tsens_tm_probe : unable to create IPC Logging 2 for tsens 0x000000000c265000
+[    0.354301] platform soc:qcom,ion:qcom,ion-heap@22: assigned reserved memory node adsp_region
+[    0.354379] platform soc:qcom,ion:qcom,ion-heap@26: assigned reserved memory node user_contig_region
+[    0.354457] platform soc:qcom,ion:qcom,ion-heap@27: assigned reserved memory node qseecom_region@0x9e400000
+[    0.354531] platform soc:qcom,ion:qcom,ion-heap@19: assigned reserved memory node qseecom_ta_region
+[    0.354606] platform soc:qcom,ion:qcom,ion-heap@13: assigned reserved memory node sp_region
+[    0.354676] platform soc:qcom,ion:qcom,ion-heap@10: assigned reserved memory node secure_display_region
+[    0.354926] ION heap system created
+[    0.355108] ION heap adsp created at 0x00000000fac00000 with size 1000000
+[    0.355114] ION heap user_contig created at 0x00000000fbc00000 with size 1000000
+[    0.355118] ION heap qsecom created at 0x000000009e400000 with size 1400000
+[    0.355122] ION heap qsecom_ta created at 0x00000000ef800000 with size 1000000
+[    0.355126] ION heap spss created at 0x00000000fcc00000 with size 800000
+[    0.355130] ION heap secure_display created at 0x00000000f0c00000 with size a000000
+[    0.391791] platform soc:qcom,ion:qcom,ion-heap@14: ion_secure_carveout: creating heap@0xa4c00000, size 0x3c00000
+[    0.391794] ION heap secure_carveout created
+[    0.391807] ION heap secure_heap created
+[    0.391851] qupv3_geni_se 8c0000.qcom,qupv3_0_geni_se: geni_se_probe Failed to allocate log context
+[    0.391990] iommu: Adding device 8c0000.qcom,qupv3_0_geni_se:qcom,iommu_qupv3_0_geni_se_cb to group 0
+[    0.392024] qupv3_geni_se ac0000.qcom,qupv3_1_geni_se: geni_se_probe Failed to allocate log context
+[    0.392118] iommu: Adding device ac0000.qcom,qupv3_1_geni_se:qcom,iommu_qupv3_1_geni_se_cb to group 1
+[    0.392144] qupv3_geni_se cc0000.qcom,qupv3_2_geni_se: geni_se_probe Failed to allocate log context
+[    0.392235] iommu: Adding device cc0000.qcom,qupv3_2_geni_se:qcom,iommu_qupv3_2_geni_se_cb to group 2
+[    0.392381] PMIC@SID2: PM8150B v2.0 options: 0, 0, 0, 0
+[    0.392449] PMIC@SID4: PM8150L v3.0 options: 0, 0, 0, 0
+[    0.392880] register_client_adhoc:find path.src 90 dest 512
+[    0.392982] register_client_adhoc:find path.src 90 dest 585
+[    0.393013] register_client_adhoc:find path.src 1 dest 676
+[    0.393068] register_client_adhoc:find path.src 143 dest 777
+[    0.393084] register_client_adhoc:Client handle 11 ipa
+[    0.394259] ipa ipa3_smp2p_probe:8679 fail to get smp2p clk resp bit -517
+[    0.394498] iommu: Adding device soc:ipa_smmu_ap to group 3
+[    0.394642] iommu: Adding device soc:ipa_smmu_wlan to group 4
+[    0.394760] iommu: Adding device soc:ipa_smmu_uc to group 5
+[    0.395014] ipa ipa3_smp2p_probe:8679 fail to get smp2p clk resp bit -517
+[    0.395480] SDAM base=0xb100 size=128 registered successfully
+[    0.395729] Advanced Linux Sound Architecture Driver Initialized.
+[    0.396095] Bluetooth: Core ver 2.22
+[    0.396105] NET: Registered protocol family 31
+[    0.396106] Bluetooth: HCI device and connection manager initialized
+[    0.396114] Bluetooth: HCI socket layer initialized
+[    0.396119] Bluetooth: L2CAP socket layer initialized
+[    0.396125] Bluetooth: SCO socket layer initialized
+[    0.396489] NetLabel: Initializing
+[    0.396493] NetLabel:  domain hash size = 128
+[    0.396495] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[    0.396573] NetLabel:  unlabeled traffic allowed by default
+[    0.396649] pcie:pcie_init.
+[    0.396654] pcie_init: unable to create IPC log context for pcie0-short
+[    0.396657] pcie_init: unable to create IPC log context for pcie0-long
+[    0.396659] pcie_init: unable to create IPC log context for pcie0-dump
+[    0.396662] pcie_init: unable to create IPC log context for pcie1-short
+[    0.396664] pcie_init: unable to create IPC log context for pcie1-long
+[    0.396665] pcie_init: unable to create IPC log context for pcie1-dump
+[    0.396668] pcie_init: unable to create IPC log context for pcie2-short
+[    0.396669] pcie_init: unable to create IPC log context for pcie2-long
+[    0.396671] pcie_init: unable to create IPC log context for pcie2-dump
+[    0.396674] pcie_init: unable to create IPC log context for pcie3-short
+[    0.396675] pcie_init: unable to create IPC log context for pcie3-long
+[    0.396677] pcie_init: unable to create IPC log context for pcie3-dump
+[    0.397388] pci-msm 1c00000.qcom,pcie: 1c00000.qcom,pcie supply vreg-3.3 not found, using dummy regulator
+[    0.397485] pci-msm 1c00000.qcom,pcie: 1c00000.qcom,pcie supply gdsc-smmu not found, using dummy regulator
+[    0.397492] msm_pcie_get_resources: Could not get required GPIO perst-gpio
+[    0.397496] msm_pcie_probe: PCIe: Driver probe failed for RC0:-2
+[    0.397532] pci-msm: probe of 1c00000.qcom,pcie failed with error -2
+[    0.399557] pci-msm 1c08000.qcom,pcie: prop pinctrl-0 index 2 invalid phandle
+[    0.399567] pci-msm: probe of 1c08000.qcom,pcie failed with error -22
+[    0.399918] register_client_adhoc:find path.src 1 dest 590
+[    0.400196] register_client_adhoc:find path.src 1 dest 589
+[    0.400248] register_client_adhoc:find path.src 1 dest 596
+[    0.400311] register_client_adhoc:find path.src 22 dest 512
+[    0.400381] register_client_adhoc:find path.src 23 dest 512
+[    0.400441] register_client_adhoc:Client handle 12 bus-proxy-client
+[    0.401852] LCDB: qpnp_lcdb_regulator_probe: LCDB module successfully registered! lcdb_en=1 ldo_voltage=5500mV ncp_voltage=5500mV bst_voltage=5650mV
+[    0.401900] sched-energy energy-costs: cpu=0 eff=488 [freq=300000 cap=50 power_d0=80] -> [freq=1785600 cap=295 power_d0=187]
+[    0.401903] sched-energy energy-costs: cpu=1 eff=488 [freq=300000 cap=50 power_d0=80] -> [freq=1785600 cap=295 power_d0=187]
+[    0.401906] sched-energy energy-costs: cpu=2 eff=488 [freq=300000 cap=50 power_d0=80] -> [freq=1785600 cap=295 power_d0=187]
+[    0.401909] sched-energy energy-costs: cpu=3 eff=488 [freq=300000 cap=50 power_d0=80] -> [freq=1785600 cap=295 power_d0=187]
+[    0.401911] sched-energy energy-costs: cpu=4 eff=1024 [freq=710400 cap=247 power_d0=139] -> [freq=2419200 cap=838 power_d0=966]
+[    0.401914] sched-energy energy-costs: cpu=5 eff=1024 [freq=710400 cap=247 power_d0=139] -> [freq=2419200 cap=838 power_d0=966]
+[    0.401917] sched-energy energy-costs: cpu=6 eff=1024 [freq=710400 cap=247 power_d0=139] -> [freq=2419200 cap=838 power_d0=966]
+[    0.401920] sched-energy energy-costs: cpu=7 eff=1024 [freq=825600 cap=286 power_d0=171] -> [freq=2956800 cap=1024 power_d0=1285]
+[    0.401922] sched-energy energy-costs: Sched-energy-costs capacity updated
+[    0.402033] register_client_adhoc:find path.src 1 dest 589
+[    0.402093] register_client_adhoc:Client handle 13 bps_gdsc_ahb
+[    0.402332] bps_gdsc: supplied by pm8150l_s5_level
+[    0.402374] register_client_adhoc:find path.src 1 dest 589
+[    0.402419] register_client_adhoc:Client handle 14 ipe_0_gdsc_ahb
+[    0.402622] ipe_0_gdsc: supplied by pm8150l_s5_level
+[    0.402655] register_client_adhoc:find path.src 1 dest 589
+[    0.402711] register_client_adhoc:Client handle 15 ipe_1_gdsc_ahb
+[    0.402922] ipe_1_gdsc: supplied by pm8150l_s5_level
+[    0.402950] register_client_adhoc:find path.src 1 dest 589
+[    0.403001] register_client_adhoc:Client handle 16 ife_0_gdsc_ahb
+[    0.403208] ife_0_gdsc: supplied by pm8150l_s5_level
+[    0.403232] register_client_adhoc:find path.src 1 dest 589
+[    0.403276] register_client_adhoc:Client handle 17 ife_1_gdsc_ahb
+[    0.403482] ife_1_gdsc: supplied by pm8150l_s5_level
+[    0.403510] register_client_adhoc:find path.src 1 dest 589
+[    0.403561] register_client_adhoc:Client handle 18 titan_top_gdsc_ahb
+[    0.403769] titan_top_gdsc: supplied by pm8150l_s5_level
+[    0.403809] register_client_adhoc:find path.src 1 dest 590
+[    0.403860] register_client_adhoc:Client handle 19 mdss_core_gdsc_ahb
+[    0.403984] mdss_core_gdsc: supplied by pm8150l_s5_level
+[    0.404040] register_client_adhoc:find path.src 1 dest 596
+[    0.404089] register_client_adhoc:Client handle 20 mvsc_gdsc_ahb
+[    0.404291] mvsc_gdsc: supplied by pm8150l_s5_level
+[    0.404323] register_client_adhoc:find path.src 1 dest 596
+[    0.404378] register_client_adhoc:Client handle 21 mvs0_gdsc_ahb
+[    0.404582] mvs0_gdsc: supplied by pm8150l_s5_level
+[    0.404610] register_client_adhoc:find path.src 1 dest 596
+[    0.404666] register_client_adhoc:Client handle 22 mvs1_gdsc_ahb
+[    0.404867] mvs1_gdsc: supplied by pm8150l_s5_level
+[    0.404993] register_client_adhoc:find path.src 1 dest 589
+[    0.405040] register_client_adhoc:Client handle 23 clk_camcc_debugfs
+[    0.405402] cam_cc_bps_clk_src: set OPP pair(19200000 Hz: 49 uV) on ac6f000.qcom,bps
+[    0.405424] cam_cc_bps_clk_src: set OPP pair(600000000 Hz: 257 uV) on ac6f000.qcom,bps
+[    0.405503] cam_cc_cci_0_clk_src: set OPP pair(19200000 Hz: 49 uV) on ac4a000.qcom,cci
+[    0.405508] cam_cc_cci_0_clk_src: set OPP pair(37500000 Hz: 65 uV) on ac4a000.qcom,cci
+[    0.405550] cam_cc_cci_1_clk_src: set OPP pair(19200000 Hz: 49 uV) on ac4b000.qcom,cci
+[    0.405555] cam_cc_cci_1_clk_src: set OPP pair(37500000 Hz: 65 uV) on ac4b000.qcom,cci
+[    0.405641] cam_cc_csi0phytimer_clk_src: set OPP pair(19200000 Hz: 49 uV) on ac65000.qcom,csiphy
+[    0.405647] cam_cc_csi0phytimer_clk_src: set OPP pair(300000000 Hz: 65 uV) on ac65000.qcom,csiphy
+[    0.405692] cam_cc_csi1phytimer_clk_src: set OPP pair(19200000 Hz: 49 uV) on ac66000.qcom,csiphy
+[    0.405697] cam_cc_csi1phytimer_clk_src: set OPP pair(300000000 Hz: 65 uV) on ac66000.qcom,csiphy
+[    0.405743] cam_cc_csi2phytimer_clk_src: set OPP pair(19200000 Hz: 49 uV) on ac67000.qcom,csiphy
+[    0.405748] cam_cc_csi2phytimer_clk_src: set OPP pair(300000000 Hz: 65 uV) on ac67000.qcom,csiphy
+[    0.405791] cam_cc_csi3phytimer_clk_src: set OPP pair(19200000 Hz: 49 uV) on ac68000.qcom,csiphy
+[    0.405795] cam_cc_csi3phytimer_clk_src: set OPP pair(300000000 Hz: 65 uV) on ac68000.qcom,csiphy
+[    0.405983] cam_cc_icp_clk_src: set OPP pair(19200000 Hz: 49 uV) on ac00000.qcom,a5
+[    0.405993] cam_cc_icp_clk_src: set OPP pair(600000000 Hz: 193 uV) on ac00000.qcom,a5
+[    0.406057] cam_cc_ife_0_clk_src: set OPP pair(19200000 Hz: 49 uV) on acaf000.qcom,vfe0
+[    0.406082] cam_cc_ife_0_clk_src: set OPP pair(950000000 Hz: 385 uV) on acaf000.qcom,vfe0
+[    0.406142] cam_cc_ife_0_csid_clk_src: set OPP pair(19200000 Hz: 49 uV) on acb3000.qcom,csid0
+[    0.406163] cam_cc_ife_0_csid_clk_src: set OPP pair(600000000 Hz: 257 uV) on acb3000.qcom,csid0
+[    0.406237] cam_cc_ife_1_clk_src: set OPP pair(19200000 Hz: 49 uV) on acb6000.qcom,vfe1
+[    0.406262] cam_cc_ife_1_clk_src: set OPP pair(950000000 Hz: 385 uV) on acb6000.qcom,vfe1
+[    0.406324] cam_cc_ife_1_csid_clk_src: set OPP pair(19200000 Hz: 49 uV) on acba000.qcom,csid1
+[    0.406347] cam_cc_ife_1_csid_clk_src: set OPP pair(600000000 Hz: 257 uV) on acba000.qcom,csid1
+[    0.406411] cam_cc_ife_lite_0_clk_src: set OPP pair(19200000 Hz: 49 uV) on acc4000.qcom,vfe-lite0
+[    0.406431] cam_cc_ife_lite_0_clk_src: set OPP pair(600000000 Hz: 257 uV) on acc4000.qcom,vfe-lite0
+[    0.406496] cam_cc_ife_lite_0_csid_clk_src: set OPP pair(19200000 Hz: 49 uV) on acc8000.qcom,csid-lite0
+[    0.406513] cam_cc_ife_lite_0_csid_clk_src: set OPP pair(600000000 Hz: 257 uV) on acc8000.qcom,csid-lite0
+[    0.406567] cam_cc_ife_lite_1_clk_src: set OPP pair(19200000 Hz: 49 uV) on accb000.qcom,vfe-lite1
+[    0.406586] cam_cc_ife_lite_1_clk_src: set OPP pair(600000000 Hz: 257 uV) on accb000.qcom,vfe-lite1
+[    0.406653] cam_cc_ife_lite_1_csid_clk_src: set OPP pair(19200000 Hz: 49 uV) on accf000.qcom,csid-lite1
+[    0.406670] cam_cc_ife_lite_1_csid_clk_src: set OPP pair(600000000 Hz: 257 uV) on accf000.qcom,csid-lite1
+[    0.406795] cam_cc_ipe_0_clk_src: set OPP pair(19200000 Hz: 49 uV) on ac87000.qcom,ipe0
+[    0.406819] cam_cc_ipe_0_clk_src: set OPP pair(600000000 Hz: 257 uV) on ac87000.qcom,ipe0
+[    0.407623] cam_cc-sm8150 ad00000.qcom,camcc: Registered CAM CC clocks
+[    0.407669] register_client_adhoc:find path.src 1 dest 590
+[    0.407723] register_client_adhoc:Client handle 24 clk_dispcc_debugfs
+[    0.407736] PLL is already enabled. Skipping configuration.
+[    0.409368] disp_cc-sm8150 af00000.qcom,dispcc: Registered Display CC clocks
+[    0.410689] npu_cc-sm8150 9910000.qcom,npucc: Registered NPU CC clocks
+[    0.410722] register_client_adhoc:find path.src 1 dest 596
+[    0.410780] register_client_adhoc:Client handle 25 clk_videocc_debugfs
+[    0.411049] video_cc-sm8150 ab00000.qcom,videocc: Registered Video CC clocks
+[    0.411130] ipa ipa3_smp2p_probe:8679 fail to get smp2p clk resp bit -517
+[    0.411292] clocksource: Switched to clocksource arch_sys_counter
+[    0.426056] VFS: Disk quotas dquot_6.6.0
+[    0.426092] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.426599] register_client_adhoc:find path.src 1 dest 589
+[    0.426736] register_client_adhoc:find path.src 1 dest 596
+[    0.426795] register_client_adhoc:find path.src 1 dest 590
+[    0.426853] register_client_adhoc:Client handle 26 clk_measure
+[    0.427330] mdss_pll_probe: MDSS pll label = MDSS DSI 0 PLL
+[    0.427332] mdss_pll_probe: mdss_pll_probe: label=MDSS DSI 0 PLL PLL SSC enabled
+[    0.427888] dsi_pll_clock_register_7nm: Registered DSI PLL ndx=0, clocks successfully
+[    0.427904] mdss_pll_probe: MDSS pll label = MDSS DSI 1 PLL
+[    0.427906] mdss_pll_probe: mdss_pll_probe: label=MDSS DSI 1 PLL PLL SSC enabled
+[    0.433332] dsi_pll_clock_register_7nm: Registered DSI PLL ndx=1, clocks successfully
+[    0.433350] mdss_pll_probe: MDSS pll label = MDSS DP PLL
+[    0.433354] mdss_pll_util_parse_dt_supply: no supply entry present
+[    0.435994] NET: Registered protocol family 2
+[    0.436331] IP idents hash table entries: 131072 (order: 8, 1048576 bytes)
+[    0.437168] TCP established hash table entries: 65536 (order: 7, 524288 bytes)
+[    0.437263] TCP bind hash table entries: 65536 (order: 8, 1048576 bytes)
+[    0.437747] TCP: Hash tables configured (established 65536 bind 65536)
+[    0.437823] UDP hash table entries: 4096 (order: 5, 131072 bytes)
+[    0.437846] UDP-Lite hash table entries: 4096 (order: 5, 131072 bytes)
+[    0.437922] NET: Registered protocol family 1
+[    0.437935] PCI: CLS 0 bytes, default 64
+[    0.438142] ipa ipa3_smp2p_probe:8679 fail to get smp2p clk resp bit -517
+[    0.438311] Trying to unpack rootfs image as initramfs...
+[    0.858939] Freeing initrd memory: 31208K
+[    0.860008] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    0.864606] audit: initializing netlink subsys (disabled)
+[    0.864721] audit: type=2000 audit(0.863:1): state=initialized audit_enabled=0 res=1
+[    0.864813] Initialise system trusted keyrings
+[    0.864902] workingset: timestamp_bits=45 max_order=21 bucket_order=0
+[    0.865848] ntfs: driver 2.1.32 [Flags: R/W].
+[    0.865866] fuse init (API version 7.27)
+[    0.866035] SELinux:  Registering netfilter hooks
+[    0.870017] Key type asymmetric registered
+[    0.870020] Asymmetric key parser 'x509' registered
+[    0.870042] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 243)
+[    0.870045] io scheduler noop registered
+[    0.870047] io scheduler deadline registered
+[    0.870063] io scheduler cfq registered (default)
+[    0.870064] io scheduler mq-deadline registered
+[    0.870065] io scheduler kyber registered
+[    0.874584] qpnp_lpg_parse_dt: lut pattern switch disable
+[    0.927341] iommu: Adding device 800000.qcom,gpi-dma to group 6
+[    0.928552] iommu: Adding device a00000.qcom,gpi-dma to group 7
+[    0.929609] iommu: Adding device c00000.qcom,gpi-dma to group 8
+[    0.932047] icnss: Unable to create log context
+[    0.932050] icnss: Unable to create log long context
+[    0.932605] memshare_child soc:qcom,memshare:qcom,client_1: for memshare_GPS segments only will be dumped.
+[    0.932622] iommu: Adding device 18800000.qcom,icnss to group 9
+[    0.932638] memshare_child soc:qcom,memshare:qcom,client_2: for memshare_FTM segments only will be dumped.
+[    0.932758] icnss: Recursive recovery allowed for WLAN
+[    0.938520] memshare_child soc:qcom,memshare:qcom,client_3: for memshare_DIAG segments only will be dumped.
+[    0.939890] icnss 18800000.qcom,icnss: for wcss_msa0 segments only will be dumped.
+[    0.940084] icnss: Platform driver probed successfully
+[    0.940236] register_client_adhoc:find path.src 125 dest 512
+[    0.940391] register_client_adhoc:Client handle 27 scm_pas
+[    0.941068] subsys-pil-tz 9800000.qcom,npu: for npu segments only will be dumped.
+[    0.941140] register_client_adhoc:find path.src 154 dest 10070
+[    0.941158] register_client_adhoc:Client handle 28 pil-cdsp
+[    0.941338] register_client_adhoc:find path.src 63 dest 512
+[    0.941408] register_client_adhoc:Client handle 29 pil-venus
+[    0.941492] subsys-pil-tz soc:qcom,ipa_fws: for ipa_fws segments only will be dumped.
+[    0.941570] subsys-pil-tz soc:qcom,kgsl-hyp: for a640_zap segments only will be dumped.
+[    0.941623] spcom: spcom_init: spcom driver version 2.1 23-April-2018.
+[    0.942246] qiib_driver_data_init: unable to create logging context
+[    0.942611] smp2p_sleepstate soc:qcom,smp2p_sleepstate: got smp2p-sleepstate-in irq 552
+[    0.944269] msm_geni_serial c8c000.qcom,qup_uart: Wakeup byte 0xfd
+[    0.944344] msm_geni_serial c8c000.qcom,qup_uart: Serial port0 added.FifoSize 64 is_console0
+[    0.944659] c8c000.qcom,qup_uart: ttyHS0 at MMIO 0xc8c000 (irq = 507, base_baud = 0) is a MSM
+[    0.944734] msm_geni_serial_init: Driver initialized
+[    0.945026] register_client_adhoc:find path.src 1 dest 618
+[    0.945105] register_client_adhoc:Client handle 30 msm-rng-noc
+[    0.947588] diag: Pcie registration initiated for id: 0
+[    0.947768] diag: diag_pcie_register: failed registering pcie channels
+[    0.947770] diag: MUX: unable to register pcie operations for proc: 0, err: -22
+[    0.947772] diag: MUX: unable to register PCIe operations, continuing with USB registrations for proc: 0, err: -22
+[    0.952934] diag: Unable to register with PCIE, id: 1
+[    0.952936] diag: MUX: unable to register pcie operations for proc: 1, err: -5
+[    0.952937] diag: MUX: unable to register PCIe operations, continuing with USB registrations for proc: 1, err: -5
+[    0.953823] register_client_adhoc:find path.src 20003 dest 20515
+[    0.953876] register_client_adhoc:find path.src 20004 dest 20515
+[    0.953901] register_client_adhoc:Client handle 31 disp_rsc_mnoc
+[    0.953910] register_client_adhoc:find path.src 20001 dest 20513
+[    0.953936] register_client_adhoc:Client handle 32 disp_rsc_llcc
+[    0.953947] register_client_adhoc:find path.src 20000 dest 20512
+[    0.953974] register_client_adhoc:Client handle 33 disp_rsc_ebi
+[    0.954142] [sde_rsc_hw:rsc_hw_init:714]: sde rsc init successfully done
+[    0.954174] [sde_rsc:sde_rsc_probe:1911]: sde rsc index:0 probed successfully
+[    0.954349] dsi_phy ae94400.qcom,mdss_dsi_phy0: ae94400.qcom,mdss_dsi_phy0 supply gdsc not found, using dummy regulator
+[    0.954367] msm-dsi-phy:[dsi_phy_driver_probe] Probe successful for dsi-phy-0
+[    0.954388] dsi_phy ae96400.qcom,mdss_dsi_phy0: ae96400.qcom,mdss_dsi_phy0 supply gdsc not found, using dummy regulator
+[    0.954393] msm-dsi-phy:[dsi_phy_driver_probe] Probe successful for dsi-phy-1
+[    0.954618] AXI: get_pdata(): Error: Client name not found
+[    0.954619] AXI: msm_bus_cl_get_pdata(): client has to provide missing entry for successful registration
+[    0.954621] dsi-ctrl:[dsi_ctrl_dev_probe] Probe successful for dsi-ctrl-0
+[    0.954662] AXI: get_pdata(): Error: Client name not found
+[    0.954663] AXI: msm_bus_cl_get_pdata(): client has to provide missing entry for successful registration
+[    0.954664] dsi-ctrl:[dsi_ctrl_dev_probe] Probe successful for dsi-ctrl-1
+[    0.955004] OF: graph: no port node found in /soc/qcom,dsi-display-primary
+[    0.955027] msm-dsi-panel:[dsi_panel_parse_triggers:1160] [xiaomi 36 02 0a video mode dsc dsi panel] fallback to default te-pin-select
+[    0.955043] msm-dsi-panel:[dsi_panel_parse_panel_mode:1678] dsi_panel_parse_panel_mode: panel operating mode switch feature disabled
+[    0.955059] msm-dsi-panel:[dsi_panel_parse_qsync_caps:1361] [xiaomi 36 02 0a video mode dsc dsi panel] qsync min fps not defined rc:-22
+[    0.955074] msm-dsi-panel:[dsi_panel_parse_reset_sequence:2153] RESET SEQ LENGTH = 24
+[    0.955095] msm-dsi-panel:[dsi_panel_parse_misc_features:2203] dsi_panel_parse_misc_features: ulps feature enabled
+[    0.955098] msm-dsi-panel:[dsi_panel_parse_misc_features:2209] dsi_panel_parse_misc_features: ulps during suspend feature disabled
+[    0.955143] msm-dsi-display:[dsi_display_clocks_init] failed to get src_byte_clk0, rc=-2
+[    0.955145] msm-dsi-display:[dsi_display_clocks_init] failed to get src_pixel_clk0, rc=-2
+[    0.955147] msm-dsi-display:[dsi_display_clocks_init] failed to get shadow_byte_clk0, rc=-2
+[    0.955150] msm-dsi-display:[dsi_display_clocks_init] failed to get shadow_pixel_clk0, rc=-2
+[    0.955750] iommu: Adding device ae00000.qcom,mdss_mdp to group 10
+[    0.957969] iommu: Adding device 2c6a000.qcom,gmu:gmu_user to group 11
+[    0.958109] brd: module loaded
+[    0.958769] iommu: Adding device 2c6a000.qcom,gmu:gmu_kernel to group 12
+[    0.959255] loop: module loaded
+[    0.959310] zram: Added device: zram0
+[    0.960764] register_client_adhoc:find path.src 26 dest 512
+[    0.961023] register_client_adhoc:Client handle 34 grp3d
+[    0.961047] register_client_adhoc:find path.src 26 dest 10036
+[    0.961210] register_client_adhoc:Client handle 35 cnoc
+[    0.961218] query_client_usecase_all: query_start
+[    0.961283] query_client_usecase_all: query_start
+[    0.961857] register_client_adhoc:find path.src 1 dest 598
+[    0.962119] register_client_adhoc:Client handle 36 ahbpath
+[    0.963215] iommu: Adding device 2ca0000.qcom,kgsl-iommu:gfx3d_user to group 13
+[    0.963413] iommu: Adding device 2ca0000.qcom,kgsl-iommu:gfx3d_secure to group 14
+[    0.987888] QSEECOM: qseecom_probe: qseecom.qsee_version = 0x1400000
+[    0.987914] QSEECOM: qseecom_retrieve_ce_data: Device does not support PFE
+[    0.987922] QSEECOM: qseecom_probe: no-clock-support=0x1
+[    0.987930] QSEECOM: qseecom_probe: qseecom.qsee_reentrancy_support = 2
+[    0.987942] AXI: get_pdata(): Error: Client name not found
+[    0.987946] AXI: msm_bus_cl_get_pdata(): client has to provide missing entry for successful registration
+[    0.988022] QSEECOM: qseecom_probe: qseecom.whitelist_support = 1
+[    0.988243] QSEECOM: qseecom_probe: Unable to register bus client
+[    0.989970] iommu: Adding device 1de0000.qcedev to group 15
+[    0.990170] register_client_adhoc:find path.src 125 dest 512
+[    0.990686] register_client_adhoc:Client handle 37 qcedev-noc
+[    0.990972] QCE50: __qce_get_device_tree_data: CE operating frequency is not defined, setting to default 100MHZ
+[    0.991908] qce 1de0000.qcedev: QTI Crypto 5.4.2 device found @0x1de0000
+[    0.991929] sps_register_bam_device : unable to create IPC Logging 0 for bam 0x0000000001dc4000
+[    0.991933] sps_register_bam_device : unable to create IPC Logging 1 for bam 0x0000000001dc4000
+[    0.991938] sps_register_bam_device : unable to create IPC Logging 2 for bam 0x0000000001dc4000
+[    0.991943] sps_register_bam_device : unable to create IPC Logging 3 for bam 0x0000000001dc4000
+[    0.991948] sps_register_bam_device : unable to create IPC Logging 4 for bam 0x0000000001dc4000
+[    0.991952] sps:BAM 0x0000000001dc4000 is registered.
+[    0.992087] sps:BAM 0x0000000001dc4000 (va:0x00000000409a021e) enabled: ver:0x27, number of pipes:16
+[    0.992276] QCE50: qce_sps_init:  QTI MSM CE-BAM at 0x0000000001dc4000 irq 123
+[    0.992997] iommu: Adding device 1de0000.qcedev:qcom_cedev_ns_cb to group 16
+[    0.993719] qcedev_setup_context_bank Attached 1de0000.qcedev:qcom_cedev_ns_cb and create mapping
+[    0.993725] qcedev_setup_context_bank Context Bank name:ns_context, is_secure:0, start_addr:0x60000000
+[    0.993907] iommu: Adding device 1de0000.qcedev:qcom_cedev_s_cb to group 17
+[    0.995759] qcedev_setup_context_bank Attached 1de0000.qcedev:qcom_cedev_s_cb and create mapping
+[    0.995765] qcedev_setup_context_bank Context Bank name:secure_context, is_secure:1, start_addr:0xa0000000
+[    0.996353] iommu: Adding device 1de0000.qcrypto to group 18
+[    0.996407] register_client_adhoc:find path.src 125 dest 512
+[    0.996744] register_client_adhoc:Client handle 38 qcrypto-noc
+[    0.996889] QCE50: __qce_get_device_tree_data: CE operating frequency is not defined, setting to default 100MHZ
+[    0.997651] qcrypto 1de0000.qcrypto: QTI Crypto 5.4.2 device found @0x1de0000
+[    0.997872] QCE50: qce_sps_init:  QTI MSM CE-BAM at 0x0000000001dc4000 irq 123
+[    0.998226] qcrypto 1de0000.qcrypto: qcrypto-ecb-aes
+[    0.998410] qcrypto 1de0000.qcrypto: qcrypto-cbc-aes
+[    0.998544] qcrypto 1de0000.qcrypto: qcrypto-ctr-aes
+[    0.998660] qcrypto 1de0000.qcrypto: qcrypto-ecb-des
+[    0.998774] qcrypto 1de0000.qcrypto: qcrypto-cbc-des
+[    0.998880] qcrypto 1de0000.qcrypto: qcrypto-ecb-3des
+[    0.998998] qcrypto 1de0000.qcrypto: qcrypto-cbc-3des
+[    0.999103] qcrypto 1de0000.qcrypto: qcrypto-xts-aes
+[    0.999214] qcrypto 1de0000.qcrypto: qcrypto-sha1
+[    0.999320] qcrypto 1de0000.qcrypto: qcrypto-sha256
+[    0.999425] qcrypto 1de0000.qcrypto: qcrypto-aead-hmac-sha1-cbc-aes
+[    0.999535] qcrypto 1de0000.qcrypto: qcrypto-aead-hmac-sha1-cbc-des
+[    0.999642] qcrypto 1de0000.qcrypto: qcrypto-aead-hmac-sha1-cbc-3des
+[    0.999753] qcrypto 1de0000.qcrypto: qcrypto-aead-hmac-sha256-cbc-aes
+[    0.999861] qcrypto 1de0000.qcrypto: qcrypto-aead-hmac-sha256-cbc-des
+[    0.999970] qcrypto 1de0000.qcrypto: qcrypto-aead-hmac-sha256-cbc-3des
+[    1.000129] qcrypto 1de0000.qcrypto: qcrypto-hmac-sha1
+[    1.000280] qcrypto 1de0000.qcrypto: qcrypto-hmac-sha256
+[    1.000395] qcrypto 1de0000.qcrypto: qcrypto-aes-ccm
+[    1.000493] qcrypto 1de0000.qcrypto: qcrypto-rfc4309-aes-ccm
+[    1.000869] SCSI Media Changer driver v0.25 
+[    1.001416] ufshcd-qcom 1d84000.ufshc: no vccq2-voltage-level property.
+[    1.003915] register_client_adhoc:find path.src 123 dest 512
+[    1.004308] register_client_adhoc:find path.src 1 dest 757
+[    1.004568] register_client_adhoc:Client handle 39 ufshc_mem
+[    1.005515] scsi host0: ufshcd
+[    1.018385] Ethernet Channel Bonding Driver: v3.7.1 (April 27, 2011)
+[    1.018908] wireguard: WireGuard 1.0.20220627 loaded. See www.wireguard.com for information.
+[    1.018910] wireguard: Copyright (C) 2015-2019 Jason A. Donenfeld <Jason@zx2c4.com>. All Rights Reserved.
+[    1.019004] tun: Universal TUN/TAP device driver, 1.6
+[    1.019028] sky2: driver version 1.30
+[    1.019187] PPP generic driver version 2.4.2
+[    1.019205] PPP BSD Compression module registered
+[    1.019207] PPP Deflate Compression module registered
+[    1.019221] PPP MPPE Compression module registered
+[    1.019225] NET: Registered protocol family 24
+[    1.019233] PPTP driver version 0.8.5
+[    1.019502] CLD80211: Initializing
+[    1.019534] usbcore: registered new interface driver r8152
+[    1.019560] usbcore: registered new interface driver lan78xx
+[    1.019565] usbcore: registered new interface driver asix
+[    1.019573] usbcore: registered new interface driver ax88179_178a
+[    1.019579] usbcore: registered new interface driver cdc_ether
+[    1.019585] usbcore: registered new interface driver net1080
+[    1.019590] usbcore: registered new interface driver cdc_subset
+[    1.019594] usbcore: registered new interface driver zaurus
+[    1.019597] usbnet_init: Error getting ipc_log_ctxt
+[    1.019597] usbnet_init: Error getting ipc_log_ctxt
+[    1.019598] usbnet_init: Error getting ipc_log_ctxt
+[    1.019606] usbcore: registered new interface driver cdc_ncm
+[    1.024495] msm_sharedmem: msm_sharedmem_probe: Device created for client 'rmtfs'
+[    1.025428] iommu: Adding device a600000.ssusb to group 19
+[    1.026930] dwc3 a600000.dwc3: changing max_speed on rev 00000000
+[    1.027306] register_client_adhoc:find path.src 61 dest 512
+[    1.027461] register_client_adhoc:find path.src 61 dest 676
+[    1.027526] register_client_adhoc:find path.src 1 dest 583
+[    1.027605] register_client_adhoc:Client handle 40 usb0
+[    1.029513] ehci_hcd: USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+[    1.029517] ehci-pci: EHCI PCI platform driver
+[    1.029524] ehci-platform: EHCI generic platform driver
+[    1.029589] ufshcd-qcom 1d84000.ufshc: ufshcd_print_pwr_info:[RX, TX]: gear=[1, 1], lane[1, 1], pwr[SLOWAUTO_MODE, SLOWAUTO_MODE], rate = 0
+[    1.029659] ohci_hcd: USB 1.1 'Open' Host Controller (OHCI) Driver
+[    1.029661] ohci-pci: OHCI PCI platform driver
+[    1.029670] ohci-platform: OHCI generic platform driver
+[    1.029970] usbcore: registered new interface driver usb-storage
+[    1.029978] usbcore: registered new interface driver usb_ehset_test
+[    1.029984] usbcore: registered new interface driver lvs
+[    1.031151] qpnp-pdphy c440000.qcom,spmi:qcom,pm8150b@2:qcom,usb-pdphy@1700: usbpd_create failed: -517
+[    1.031382] usbcore: registered new interface driver xpad
+[    1.031384] [TP_SPI]: Start register spi for tp
+[    1.031406] [TP_SPI]: Start probe
+[    1.031408] [TP_SPI]: init ts_xsfer device successful
+[    1.032045] input: qti-haptics as /devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-03/c440000.qcom,spmi:qcom,pm8150b@3:qcom,haptics@c000/input/input1
+[    1.032353] fpc1020 soc:fingerprint_fpc: found pin control fpc1020_reset_reset
+[    1.032355] fpc1020 soc:fingerprint_fpc: found pin control fpc1020_reset_active
+[    1.032368] fpc1020 soc:fingerprint_fpc: fpc1020_probe: ok
+[    1.032383] fpc1020_init OK
+[    1.032490] input: uinput-goodix as /devices/virtual/input/input2
+[    1.032775] qcom,qpnp-rtc c440000.qcom,spmi:qcom,pm8150@0:qcom,pm8150_rtc: rtc core: registered qpnp_rtc as rtc0
+[    1.032924] i2c /dev entries driver
+[    1.033009] lirc_dev: IR Remote Control driver registered, major 496
+[    1.033012] IR NEC protocol handler initialized
+[    1.033013] IR RC5(x/sz) protocol handler initialized
+[    1.033015] IR RC6 protocol handler initialized
+[    1.033017] IR JVC protocol handler initialized
+[    1.033018] IR Sony protocol handler initialized
+[    1.033020] IR SANYO protocol handler initialized
+[    1.033022] IR Sharp protocol handler initialized
+[    1.033024] IR MCE Keyboard/mouse protocol handler initialized
+[    1.033025] IR LIRC bridge handler initialized
+[    1.033026] IR XMP protocol handler initialized
+[    1.033539] i2c_geni 890000.i2c: Bus frequency is set to 400000Hz.
+[    1.034419] i2c_geni 89c000.i2c: Bus frequency is set to 400000Hz.
+[    1.034848] iommu: Adding device 9800000.qcom,msm_npu to group 20
+[    1.034907] msm_npu: unable to get qfprom_physical resource
+[    1.038605] i2c_geni a84000.i2c: Bus frequency is set to 400000Hz.
+[    1.039315] nq-nci 2-0028: ese GPIO <OPTIONAL> error getting from OF node
+[    1.039380] nq-nci 2-0028: nqx_probe: ese gpio not provided
+[    1.039487] genirq: irq_chip msmgpio-dc did not update eff. affinity mask of irq 227
+[    1.039570] nq-nci 2-0028: nqx_probe: probing NFCC NQxxx exited successfully
+[    1.040533] iommu: Adding device aa00000.qcom,vidc:non_secure_cb to group 21
+[    1.041075] iommu: Adding device aa00000.qcom,vidc:secure_non_pixel_cb to group 22
+[    1.043015] iommu: Adding device aa00000.qcom,vidc:secure_bitstream_cb to group 23
+[    1.044336] iommu: Adding device aa00000.qcom,vidc:secure_pixel_cb to group 24
+[    1.045509] platform aa00000.qcom,vidc:qcom,msm-vidc,mem_cdsp: assigned reserved memory node cdsp_region
+[    1.046325] iommu: Adding device soc:qcom,cam_smmu:msm_cam_smmu_ife to group 25
+[    1.046415] iommu: Adding device soc:qcom,cam_smmu:msm_cam_smmu_jpeg to group 26
+[    1.046451] platform soc:qcom,cam_smmu:msm_cam_icp_fw: assigned reserved memory node camera_region@8b700000
+[    1.046552] iommu: Adding device soc:qcom,cam_smmu:msm_cam_smmu_icp to group 27
+[    1.046712] iommu: Adding device soc:qcom,cam_smmu:msm_cam_smmu_cpas_cdm to group 28
+[    1.046835] iommu: Adding device soc:qcom,cam_smmu:msm_cam_smmu_fd to group 29
+[    1.046914] iommu: Adding device soc:qcom,cam_smmu:msm_cam_smmu_lrme to group 30
+[    1.047545] register_client_adhoc:find path.src 1 dest 589
+[    1.047665] register_client_adhoc:Client handle 40 cam_ahb
+[    1.047803] register_client_adhoc:find path.src 136 dest 512
+[    1.047877] register_client_adhoc:Client handle 41 cam_hf_1_mnoc
+[    1.047983] register_client_adhoc:find path.src 146 dest 778
+[    1.048000] register_client_adhoc:Client handle 42 cam_hf_1_camnoc
+[    1.048077] register_client_adhoc:find path.src 145 dest 512
+[    1.048142] register_client_adhoc:Client handle 43 cam_hf_2_mnoc
+[    1.048241] register_client_adhoc:find path.src 147 dest 778
+[    1.048258] register_client_adhoc:Client handle 44 cam_hf_2_camnoc
+[    1.048332] register_client_adhoc:find path.src 137 dest 512
+[    1.048399] register_client_adhoc:Client handle 45 cam_sf_1_mnoc
+[    1.048489] register_client_adhoc:find path.src 148 dest 778
+[    1.048506] register_client_adhoc:Client handle 46 cam_sf_1_camnoc
+[    1.073876] usbcore: registered new interface driver uvcvideo
+[    1.073881] USB Video Class driver (1.1.1)
+[    1.074233] FG: fg_clear_dma_errors_if_any: dma_sts: 0
+[    1.077040] FG: fg_gen4_set_ki_coeff_dischg: Wrote ki_coeff_low 367
+[    1.077198] FG: fg_gen4_set_ki_coeff_dischg: Wrote ki_coeff_med 62
+[    1.077356] FG: fg_gen4_set_ki_coeff_dischg: Wrote ki_coeff_hi 0
+[    1.077359] FG_DELTA_ESR_IRQ: current vote is now 1 voted by fg_delta_esr_irq,0, previous voted 0
+[    1.077675] esr_charging_timer set to 0/7
+[    1.077990] esr_discharging_timer set to 0/7
+[    1.078932] FG: fg_gen4_esr_fast_calib_config: Enabling ESR fast calibration
+[    1.079536] (NULL device *): hwmon_device_register() is deprecated. Please convert the driver to use hwmon_device_register_with_info().
+[    1.079589] FG: fg_psy_get_property: max_verify_psy is NULL
+[    1.079593] FG: battery_authentic_work: battery authentic work begin to restart.
+[    1.083009] FG_DELTA_BSOC_IRQ: current vote is now 0 voted by fg_delta_bsoc_irq,0, previous voted 0
+[    1.083011] FG_MEM_ATTN_IRQ: current vote is now 0 voted by fg_mem_attn_irq,0, previous voted 0
+[    1.083025] FG: fg_gen4_mem_attn_irq_en_cb: disabled mem_attn irq
+[    1.083026] debugfs is not enabled in the kernel
+[    1.083312] FG: fg_gen4_probe: battery SOC:89 voltage: 4294910uV temp: 342 id: 99500 ohms
+[    1.084289] FG: fg_gen4_get_batt_profile: cmdline of batt profile is not defined, read page0 to reload file
+[    1.084291] FG: fg_gen4_get_batt_profile: verifty battery fail. recheck after, retry:1
+[    1.084295] FG: profile_load_work: profile for batt_id=99KOhms not found..using OTP, rc:-6
+[    1.084568] FG: status_change_work: Charger not available?!
+[    1.084571] FG: status_change_work: charge_status:-22 charge_type:0 charge_done:0
+[    1.085214] FG: soc_work_fn: adjust_soc: s 89 r 93016 i 140 v 4294 t 342 cc 0 m 0xe4
+[    1.085464] QNOVO_CHG_READY: current vote is now 0 voted by USB_READY_VOTER,0, previous voted 0
+[    1.085468] QNOVO_NOT_OK: current vote is now 1 voted by CHG_READY_VOTER,0, previous voted 0
+[    1.085470] QNOVO_DISABLE: current vote is now 1 voted by ok_to_qnovo_voter,0, previous voted 0
+[    1.085472] QNOVO_PT_DIS: current vote is now 1 voted by QNOVO_OVERALL_VOTER,0, previous voted 0
+[    1.085878] use default ffc_low_tbat
+[    1.085881] use default ffc_high_tbat
+[    1.085908] Couldn't parse device tree rc=-517
+[    1.085984] [Onewire] onewire_gpio_init: onewire gpio init entry.
+[    1.086125] [Onewire] onewire_gpio_probe: onewire probe entry
+[    1.086127] [Onewire] onewire_gpio_probe: lvchen1
+[    1.086129] [Onewire] onewire_gpio_probe: lvchen2
+[    1.086136] [Onewire] onewire_gpio_probe: lvchen4
+[    1.086137] [Onewire] onewire_gpio_probe: lvchen5
+[    1.086169] [Onewire] onewire_gpio_probe: lvchen6
+[    1.086181] [Onewire] onewire_gpio_probe: lvchen7
+[    1.086287] [Onewire] onewire_gpio_probe: onewire_gpio_level_addr is 3515004; onewire_gpio_cfg_addr is 3515000
+[    1.086289] [Onewire] onewire_gpio_probe: onewire_data->gpio_cfg66_reg is 9a35000; onewire_data->gpio_in_out_reg is 9a2d004
+[    1.086306] [Onewire] onewire_gpio_probe: lvchen8
+[    1.086309] [Onewire] onewire_gpio_probe: lvchen9
+[    1.086311] [Onewire] onewire_gpio_probe: lvchen10
+[    1.086336] [ds28e16] ds28e16_init: ds28e16_init entry.
+[    1.086420] [ds28e16] ds28e16_probe: ds28e16_probe entry.
+[    1.086421] [ds28e16] ds28e16_probe: platform_device is soc:maxim_ds28e16
+[    1.086472] [ds28e16] verify_psy_register: batt_verify power supply register successfully
+[    1.086481] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    1.086485] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    1.086487] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    1.086772] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    1.086776] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    1.086777] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    1.105406] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    1.105517] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    1.105520] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    1.105521] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    1.192934] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow success!
+[    1.192935] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: computeReadPageAuthen:
+[    1.192938] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: 23 a5 e1 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+[    1.192939] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    1.211500] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: len error!
+[    1.211611] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    1.211614] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    1.211614] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    1.213642] ufshcd-qcom 1d84000.ufshc: ufshcd_print_pwr_info:[RX, TX]: gear=[1, 1], lane[1, 1], pwr[SLOWAUTO_MODE, SLOWAUTO_MODE], rate = 0
+[    1.298894] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: len error!
+[    1.299005] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: computeReadPageAuthen:
+[    1.299008] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: 23 a5 e1 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+[    1.299009] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    1.317562] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: len error!
+[    1.317672] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    1.317675] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    1.317676] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    1.348133] ufshcd-qcom 1d84000.ufshc: ufshcd_print_pwr_info:[RX, TX]: gear=[4, 4], lane[2, 2], pwr[FAST MODE, FAST MODE], rate = 1
+[    1.348527] scsi 0:0:0:49488: Well-known LUN    SAMSUNG  KLUEG8UHDC-B0E1  0200 PQ: 0 ANSI: 6
+[    1.349235] scsi 0:0:0:49456: Well-known LUN    SAMSUNG  KLUEG8UHDC-B0E1  0200 PQ: 0 ANSI: 6
+[    1.349829] scsi 0:0:0:49476: Well-known LUN    SAMSUNG  KLUEG8UHDC-B0E1  0200 PQ: 0 ANSI: 6
+[    1.353497] scsi 0:0:0:0: Direct-Access     SAMSUNG  KLUEG8UHDC-B0E1  0200 PQ: 0 ANSI: 6
+[    1.353979] scsi 0:0:0:1: Direct-Access     SAMSUNG  KLUEG8UHDC-B0E1  0200 PQ: 0 ANSI: 6
+[    1.354376] scsi 0:0:0:2: Direct-Access     SAMSUNG  KLUEG8UHDC-B0E1  0200 PQ: 0 ANSI: 6
+[    1.354770] scsi 0:0:0:3: Direct-Access     SAMSUNG  KLUEG8UHDC-B0E1  0200 PQ: 0 ANSI: 6
+[    1.355165] scsi 0:0:0:4: Direct-Access     SAMSUNG  KLUEG8UHDC-B0E1  0200 PQ: 0 ANSI: 6
+[    1.355564] scsi 0:0:0:5: Direct-Access     SAMSUNG  KLUEG8UHDC-B0E1  0200 PQ: 0 ANSI: 6
+[    1.356629] sd 0:0:0:0: [sda] Write Protect is off
+[    1.356636] sd 0:0:0:0: [sda] Mode Sense: 00 32 00 10
+[    1.356858] sd 0:0:0:0: [sda] Optimal transfer size 524288 bytes
+[    1.356903] sd 0:0:0:1: [sdb] Write Protect is off
+[    1.356909] sd 0:0:0:1: [sdb] Mode Sense: 00 32 00 10
+[    1.357134] sd 0:0:0:1: [sdb] Optimal transfer size 524288 bytes
+[    1.357446] sd 0:0:0:2: [sdc] Write Protect is off
+[    1.357452] sd 0:0:0:2: [sdc] Mode Sense: 00 32 00 10
+[    1.357700] sd 0:0:0:2: [sdc] Optimal transfer size 524288 bytes
+[    1.358051] sd 0:0:0:3: [sdd] Write Protect is off
+[    1.358057] sd 0:0:0:3: [sdd] Mode Sense: 00 32 00 10
+[    1.361157] sd 0:0:0:3: [sdd] Optimal transfer size 524288 bytes
+[    1.362189] sda: sda1 sda2 sda3 sda4 sda5 sda6 sda7 sda8 sda9 sda10 sda11 sda12 sda13 sda14 sda15 sda16 sda17 sda18 sda19 sda20 sda21 sda22 sda23 sda24 sda25 sda26 sda27 sda28 sda29 sda30 sda31 sda32
+[    1.363188] sdb: sdb1 sdb2
+[    1.363236] sd 0:0:0:4: [sde] Write Protect is off
+[    1.363242] sd 0:0:0:4: [sde] Mode Sense: 00 32 00 10
+[    1.363492] sd 0:0:0:4: [sde] Optimal transfer size 524288 bytes
+[    1.363825] sd 0:0:0:5: [sdf] Write Protect is off
+[    1.363831] sd 0:0:0:5: [sdf] Mode Sense: 00 32 00 10
+[    1.364466] sdc: sdc1 sdc2
+[    1.364480] sd 0:0:0:5: [sdf] Optimal transfer size 524288 bytes
+[    1.366141] sdd: sdd1 sdd2 sdd3 sdd4 sdd5
+[    1.368153] sde: sde1 sde2 sde3 sde4 sde5 sde6 sde7 sde8 sde9 sde10 sde11 sde12 sde13 sde14 sde15 sde16 sde17 sde18 sde19 sde20 sde21 sde22 sde23 sde24 sde25 sde26 sde27 sde28 sde29 sde30 sde31 sde32 sde33 sde34 sde35 sde36 sde37 sde38 sde39 sde40 sde41 sde42 sde43 sde44 sde45 sde46 sde47 sde48 sde49 sde50 sde51 sde52
+[    1.369080] sdf: sdf1 sdf2 sdf3 sdf4 sdf5 sdf6 sdf7 sdf8
+[    1.404960] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: len error!
+[    1.405069] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: computeReadPageAuthen:
+[    1.405072] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: 23 a5 e1 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+[    1.405072] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    1.423619] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: len error!
+[    1.423729] [ds28e16] AuthenticateDS28E16: DS28E16_cmd_computeS_Secret error
+[    1.423850] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    1.423853] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    1.423854] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    1.440701] [bq2597x-STANDALONE]:bq2597x_get_work_mode:work mode:Standalone
+[    1.442242] [bq2597x-STANDALONE]:bq2597x_init_protection:enable bat ovp successfullly
+[    1.442633] [bq2597x-STANDALONE]:bq2597x_init_protection:disable bat ocp successfullly
+[    1.443015] [bq2597x-STANDALONE]:bq2597x_init_protection:disable bat ovp alarm successfullly
+[    1.443396] [bq2597x-STANDALONE]:bq2597x_init_protection:disable bat ocp alarm successfullly
+[    1.443777] [bq2597x-STANDALONE]:bq2597x_init_protection:disable bat ocp alarm successfullly
+[    1.444159] [bq2597x-STANDALONE]:bq2597x_init_protection:enable bus ovp alarm successfullly
+[    1.444540] [bq2597x-STANDALONE]:bq2597x_init_protection:enable bus ocp successfullly
+[    1.444922] [bq2597x-STANDALONE]:bq2597x_init_protection:enable bus ocp alarm successfullly
+[    1.445306] [bq2597x-STANDALONE]:bq2597x_init_protection:disable bat therm successfullly
+[    1.445688] [bq2597x-STANDALONE]:bq2597x_init_protection:disable bus therm successfullly
+[    1.446068] [bq2597x-STANDALONE]:bq2597x_init_protection:disable die therm successfullly
+[    1.446451] [bq2597x-STANDALONE]:bq2597x_init_protection:set bat ovp th 4550 successfully
+[    1.446832] [bq2597x-STANDALONE]:bq2597x_init_protection:set bat ovp alarm threshold 4525 successfully
+[    1.447215] [bq2597x-STANDALONE]:bq2597x_init_protection:set bat ocp threshold 0 successfully
+[    1.447597] [bq2597x-STANDALONE]:bq2597x_init_protection:set bat ocp alarm threshold 0 successfully
+[    1.447979] [bq2597x-STANDALONE]:bq2597x_init_protection:set bus ovp threshold 12000 successfully
+[    1.448361] [bq2597x-STANDALONE]:bq2597x_init_protection:set bus ovp alarm threshold 11000 successfully
+[    1.448742] [bq2597x-STANDALONE]:bq2597x_init_protection:set bus ocp threshold 3750 successfully
+[    1.449124] [bq2597x-STANDALONE]:bq2597x_init_protection:set bus ocp alarm th 3500 successfully
+[    1.449506] [bq2597x-STANDALONE]:bq2597x_init_protection:set bat ucp threshold 0 successfully
+[    1.449657] [bq2597x-STANDALONE]:bq2597x_init_protection:set die therm threshold 21 successfully
+[    1.449808] [bq2597x-STANDALONE]:bq2597x_init_protection:set bus therm threshold 21 successfully
+[    1.450190] [bq2597x-STANDALONE]:bq2597x_init_protection:set die therm threshold 145 successfully
+[    1.450573] [bq2597x-STANDALONE]:bq2597x_init_protection:set ac ovp threshold 14 successfully
+[    1.458248] [bq2597x-STANDALONE]:bq2597x_psy_register:bq2597x-standalone power supply register successfully
+[    1.458406] [bq2597x-STANDALONE]:bq2597x_charger_interrupt:INT OCCURED
+[    1.459337] [bq2597x-STANDALONE]:bq2597x_check_alarm_status:INT_STAT = 0X06
+[    1.461037] [bq2597x-STANDALONE]:bq2597x_charger_info:charger info: vbat(4342), vbus(4991), ibus(0)
+[    1.461061] [bq2597x-STANDALONE]:bq2597x_charger_probe:bq2597x probe successfully, Part Num:6\x0a!
+[    1.461255] i2c_geni 890000.i2c: i2c error :-107
+[    1.461308] ln8000_charger 0-0051: fail to detect ln8000 on i2c_bus(addr=0x51)
+[    1.466907] [bq2597x-STANDALONE]:bq2597x_get_work_mode:work mode:Standalone
+[    1.472280] [bq2597x-STANDALONE]:bq2597x_get_work_mode:work mode:Standalone
+[    1.472674] device-mapper: uevent: version 1.0.3
+[    1.472734] device-mapper: ioctl: 4.37.0-ioctl (2017-09-20) initialised: dm-devel@redhat.com
+[    1.472981] bt_dt_parse_vreg_info: qca,bt-vdd-vl: is not provided in device tree
+[    1.472984] bt_dt_parse_vreg_info: qca,bt-vdd-vm: is not provided in device tree
+[    1.472986] bt_dt_parse_vreg_info: qca,bt-vdd-5c: is not provided in device tree
+[    1.472987] bt_dt_parse_vreg_info: qca,bt-vdd-5a: is not provided in device tree
+[    1.472989] bt_dt_parse_vreg_info: qca,bt-vdd-vh: is not provided in device tree
+[    1.472990] bt_dt_parse_vreg_info: qca,bt-vdd-io: is not provided in device tree
+[    1.472992] bt_dt_parse_vreg_info: qca,bt-vdd-xtal: is not provided in device tree
+[    1.473000] bt_dt_parse_vreg_info: qca,bt-chip-pwd: is not provided in device tree
+[    1.473003] bt_power_populate_dt_pinfo: bt-reset-gpio not provided in device tree
+[    1.473005] bt_power_populate_dt_pinfo: bt-3P3-gpio not provided in devicetree
+[    1.473007] bt_power_populate_dt_pinfo: bt-1P3-gpio not provided in devicetree
+[    1.473009] bt_dt_parse_clk_info: clocks is not provided in device tree
+[    1.473010] bt_power_populate_dt_pinfo: clock not provided in device tree
+[    1.473299] sdhci: Secure Digital Host Controller Interface driver
+[    1.473300] sdhci: Copyright(c) Pierre Ossman
+[    1.473303] sdhci-pltfm: SDHCI platform and OF driver helper
+[    1.474247] hidraw: raw HID events driver (C) Jiri Kosina
+[    1.474627] usbcore: registered new interface driver usbhid
+[    1.474628] usbhid: USB HID core driver
+[    1.474673] ashmem: initialized
+[    1.474688] wlan_hdd_state wlan major(488) initialized
+[    1.474766] sdhci_msm 8804000.sdhci: Failed to get dll hsr settings from dt
+[    1.475141] register_client_adhoc:find path.src 81 dest 512
+[    1.475809] register_client_adhoc:find path.src 1 dest 608
+[    1.476049] seemp: seemp_logk_init: SCM call failed with ret val = 0 -3 0
+[    1.476076] register_client_adhoc:Client handle 47 sdhc2
+[    1.488100] mmc0: SDHCI controller on 8804000.sdhci [8804000.sdhci] using 64-bit ADMA in legacy mode
+[    1.511024] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: len error!
+[    1.511134] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: computeReadPageAuthen:
+[    1.511138] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: 23 a5 e1 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+[    1.511140] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    1.520505] bimc-bwmon 90b6400.qcom,cpu-cpu-llcc-bwmon: BW HWmon governor registered.
+[    1.520529] bimc-bwmon 90cd000.qcom,cpu-llcc-ddr-bwmon: BW HWmon governor registered.
+[    1.520549] bimc-bwmon 9960300.qcom,npu-npu-ddr-bwmon: BW HWmon governor registered.
+[    1.520832] arm-memlat-mon soc:qcom,cpu0-cpu-l3-latmon: Memory Latency governor registered.
+[    1.520846] arm-memlat-mon soc:qcom,cpu4-cpu-l3-latmon: Memory Latency governor registered.
+[    1.520857] arm-memlat-mon soc:qcom,cpu7-cpu-l3-latmon: Memory Latency governor registered.
+[    1.520867] arm-memlat-mon soc:qcom,cpu0-cpu-llcc-latmon: Memory Latency governor registered.
+[    1.520877] arm-memlat-mon soc:qcom,cpu4-cpu-llcc-latmon: Memory Latency governor registered.
+[    1.520892] arm-memlat-mon soc:qcom,cpu0-llcc-ddr-latmon: Memory Latency governor registered.
+[    1.520901] arm-memlat-mon soc:qcom,cpu4-llcc-ddr-latmon: Memory Latency governor registered.
+[    1.520912] arm-memlat-mon soc:qcom,cpu4-computemon: Compute governor registered.
+[    1.521339] register_client_adhoc:find path.src 1 dest 770
+[    1.521369] register_client_adhoc:Client handle 48 soc:qcom,cpu-cpu-llcc-bw
+[    1.521740] register_client_adhoc:find path.src 129 dest 512
+[    1.521759] register_client_adhoc:Client handle 49 soc:qcom,cpu-llcc-ddr-bw
+[    1.522336] register_client_adhoc:find path.src 154 dest 512
+[    1.522395] register_client_adhoc:Client handle 51 soc:qcom,npu-npu-ddr-bw
+[    1.522516] register_client_adhoc:find path.src 1 dest 770
+[    1.522535] register_client_adhoc:Client handle 50 soc:qcom,cpu0-cpu-llcc-lat
+[    1.522623] register_client_adhoc:find path.src 1 dest 770
+[    1.522644] register_client_adhoc:Client handle 52 soc:qcom,cpu4-cpu-llcc-lat
+[    1.522736] register_client_adhoc:find path.src 129 dest 512
+[    1.522757] register_client_adhoc:Client handle 53 soc:qcom,cpu0-llcc-ddr-lat
+[    1.522852] register_client_adhoc:find path.src 129 dest 512
+[    1.522870] register_client_adhoc:Client handle 54 soc:qcom,cpu4-llcc-ddr-lat
+[    1.522964] register_client_adhoc:find path.src 129 dest 512
+[    1.522984] register_client_adhoc:Client handle 55 soc:qcom,cpu4-cpu-ddr-latfloor
+[    1.523077] register_client_adhoc:find path.src 1 dest 627
+[    1.523145] register_client_adhoc:Client handle 56 soc:qcom,snoc_cnoc_keepalive
+[    1.523252] register_client_adhoc:find path.src 154 dest 10070
+[    1.523267] register_client_adhoc:Client handle 57 soc:qcom,cdsp_keepalive
+[    1.523416] register_client_adhoc:find path.src 26 dest 512
+[    1.523459] register_client_adhoc:Client handle 58 soc:qcom,gpubw
+[    1.525090] qcom-llcc-pmu 90cc000.llcc-pmu: Registered llcc_pmu, type: 7
+[    1.525417] KernelSU: KPROBES is disabled, KernelSU may not work, please check https://kernelsu.org/guide/how-to-integrate-for-non-gki.html
+[    1.525443] usbcore: registered new interface driver snd-usb-audio
+[    1.525524] iommu: Adding device soc:usb_audio_qmi_dev to group 31
+[    1.529792] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: len error!
+[    1.529901] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    1.529904] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    1.529904] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    1.598678] wdsp_mgr_parse_dt_entries: using global wdsp fw: cpe_intl.
+[    1.598719] wdsp_mgr_parse_dt_entries: using global wdsp fw: cpe_intl.
+[    1.601013] msm-dai-q6-hdmi soc:qcom,msm-dai-q6-hdmi_ms: invalid device ID 24578
+[    1.601493] msm-auxpcm-dev soc:qcom,msm-sen-auxpcm: msm_auxpcm_dev_probe: invalid DT intf name senary
+[    1.614081] msm-dai-tdm soc:qcom,msm-dai-tdm-sen-rx: msm_dai_tdm_q6_probe: group id not supported 0x9150
+[    1.614090] msm-dai-tdm: probe of soc:qcom,msm-dai-tdm-sen-rx failed with error -22
+[    1.614109] msm-dai-tdm soc:qcom,msm-dai-tdm-sen-tx: msm_dai_tdm_q6_probe: group id not supported 0x9151
+[    1.614115] msm-dai-tdm: probe of soc:qcom,msm-dai-tdm-sen-tx failed with error -22
+[    1.617093] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: len error!
+[    1.617202] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: computeReadPageAuthen:
+[    1.617205] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: 23 a5 e1 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+[    1.617205] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    1.621375] rmnet_perf_init(): initializing rmnet_perf
+[    1.621378] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = lo
+[    1.621380] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = bond0
+[    1.621381] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = dummy0
+[    1.621383] rmnet_shs_module_init(): Starting rmnet SHS module
+[    1.621413] GACT probability NOT on
+[    1.621417] Mirror/redirect action on
+[    1.621421] u32 classifier
+[    1.621422] Actions configured
+[    1.621428] Netfilter messages via NETLINK v0.30.
+[    1.621547] nf_conntrack version 0.5.0 (65536 buckets, 262144 max)
+[    1.621576] ctnetlink v0.93: registering with nfnetlink.
+[    1.621699] xt_time: kernel timezone is -0000
+[    1.621731] gre: GRE over IPv4 demultiplexor driver
+[    1.621733] IPv4 over IPsec tunneling driver
+[    1.621786] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = ip_vti0
+[    1.621837] ip_tables: (C) 2000-2006 Netfilter Core Team
+[    1.623060] arp_tables: arp_tables: (C) 2002 David S. Miller
+[    1.623128] Initializing XFRM netlink socket
+[    1.623133] IPsec XFRM device driver
+[    1.623192] NET: Registered protocol family 10
+[    1.623460] Segment Routing with IPv6
+[    1.623475] mip6: Mobile IPv6
+[    1.623480] ip6_tables: (C) 2000-2006 Netfilter Core Team
+[    1.623752] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = ip6_vti0
+[    1.623786] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+[    1.623817] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = sit0
+[    1.623876] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = ip6tnl0
+[    1.623920] NET: Registered protocol family 17
+[    1.623925] NET: Registered protocol family 15
+[    1.623931] Ebtables v2.0 registered
+[    1.623972] l2tp_core: L2TP core driver, V2.0
+[    1.623975] l2tp_ppp: PPPoL2TP kernel driver, V2.0
+[    1.623976] l2tp_ip: L2TP IP encapsulation support (L2TPv3)
+[    1.623980] l2tp_netlink: L2TP netlink interface
+[    1.623986] l2tp_eth: L2TP ethernet pseudowire support (L2TPv3)
+[    1.623987] l2tp_ip6: L2TP IP encapsulation support for IPv6 (L2TPv3)
+[    1.623995] sctp: Hash tables configured (bind 256/256)
+[    1.629501] dwc3 a600000.dwc3: changing max_speed on rev 00000000
+[    1.629765] register_client_adhoc:find path.src 61 dest 512
+[    1.629874] register_client_adhoc:find path.src 61 dest 676
+[    1.629933] register_client_adhoc:find path.src 1 dest 583
+[    1.629952] usb_bam_init: setting SPS_BAM_SMMU_EN flag with (a704000.qcom,usbbam)
+[    1.629964] sps_register_bam_device : unable to create IPC Logging 0 for bam 0x000000000a704000
+[    1.629966] sps_register_bam_device : unable to create IPC Logging 1 for bam 0x000000000a704000
+[    1.629970] sps_register_bam_device : unable to create IPC Logging 2 for bam 0x000000000a704000
+[    1.629974] sps_register_bam_device : unable to create IPC Logging 3 for bam 0x000000000a704000
+[    1.629977] sps_register_bam_device : unable to create IPC Logging 4 for bam 0x000000000a704000
+[    1.629980] sps:BAM 0x000000000a704000 is registered.
+[    1.630002] register_client_adhoc:Client handle 59 usb0
+[    1.630617] ipa_rm ipa_rm_delete_resource:146 IPA RM was not initialized
+[    1.630619] usb_bam_ipa_delete_resources: Failed to delete USB_PROD resource
+[    1.630621] ipa_rm ipa_rm_delete_resource:146 IPA RM was not initialized
+[    1.630622] usb_bam_ipa_delete_resources: Failed to delete USB_CONS resource
+[    1.631410] qpnp-pdphy c440000.qcom,spmi:qcom,pm8150b@2:qcom,usb-pdphy@1700: usbpd_create failed: -517
+[    1.631598] use default ffc_low_tbat
+[    1.631600] use default ffc_high_tbat
+[    1.631657] PL_DISABLE: current vote is now 1 voted by CHG_STATE_VOTER,0, previous voted 0
+[    1.631823] pm8150b_charger: smblib_masked_write: set 0x1544 mask:0x12,val:0x10
+[    1.631923] pm8150b_charger: smblib_request_dpdm: enabling DPDM regulator
+[    1.632191] pm8150b_charger: smblib_rerun_apsd: re-running APSD
+[    1.632249] USB_ICL: current vote is now -22 voted by (null),-22, previous voted -22
+[    1.632251] DC_SUSPEND: current vote is now 0 voted by DEFAULT_VOTER,0, previous voted 0
+[    1.632260] FCC: current vote is now 5900000 voted by HW_LIMIT_VOTER,0, previous voted -22
+[    1.632262] FV: current vote is now 4470000 voted by HW_LIMIT_VOTER,0, previous voted -22
+[    1.632264] FCC: current vote is now 2000000 voted by BATT_VERIFY_VOTER,1, previous voted 5900000
+[    1.632265] FV: current vote is now 4450000 voted by NON_FFC_VFLOAT_VOTER,2, previous voted 4470000
+[    1.632332] CHG_DISABLE: current vote is now 0 voted by DEFAULT_VOTER,0, previous voted 0
+[    1.632761] (NULL device *): hwmon_device_register() is deprecated. Please convert the driver to use hwmon_device_register_with_info().
+[    1.632830] AWAKE: current vote is now 1 voted by CHG_AWAKE_VOTER,0, previous voted 0
+[    1.632834] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    1.632837] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    1.632838] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    1.636137] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: len error!
+[    1.636382] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    1.636384] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    1.636385] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    1.641302] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    1.641546] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    1.641549] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    1.641550] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    1.647558] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    1.647802] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    1.647805] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    1.647805] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    1.652722] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    1.652966] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    1.652969] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    1.652970] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    1.658979] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    1.659223] [ds28e16] AuthenticateDS28E16: DS28E16_cmd_computeS_Secret error
+[    1.659468] [ds28e16] authentic_work: battery authentic work begin to restart, retry = 1
+[    1.661839] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    1.661948] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    1.661951] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    1.661951] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    1.723160] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: len error!
+[    1.723269] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: computeReadPageAuthen:
+[    1.723271] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: 23 a5 e1 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+[    1.723272] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    1.767912] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: len error!
+[    1.768021] [ds28e16] AuthenticateDS28E16: DS28E16_cmd_computeS_Secret error
+[    1.768130] authen_result: 0
+[    1.768131] [ds28e16] verify_set_property: unsupported property 5
+[    1.768132] set batt_verify authentic prop failed: -61
+[    1.768137] TEMP_CHANGE_IRQ_DISABLE: current vote is now 0 voted by DEFAULT_VOTER,0, previous voted 0
+[    1.768139] pm8150b_charger: smblib_usb_plugin_locked: IRQ: usbin-plugin attached
+[    1.768140] pm8150b_charger: typec_attach_detach_irq_handler: IRQ: determine-initial-status
+[    1.768206] USB_ICL: current vote is now 100000 voted by SW_ICL_MAX_VOTER,2, previous voted -22
+[    1.768207] pm8150b_charger: smblib_handle_rp_change: CC change old_mode=0 new_mode=8
+[    1.768209] pm8150b_charger: typec_state_change_irq_handler: IRQ: cc-state-change; Type-C SOURCE_HIGH detected
+[    1.768218] pm8150b_charger: usb_source_change_irq_handler: APSD_STATUS = 0x00
+[    1.768228] pm8150b_charger: usb_source_change_irq_handler: APSD_STATUS = 0x00
+[    1.768265] pm8150b_charger: batt_temp_changed_irq_handler: IRQ: determine-initial-status
+[    1.768266] pm8150b_charger: wdog_bark_irq_handler: IRQ: determine-initial-status
+[    1.768276] pm8150b_charger: typec_or_rid_detection_change_irq_handler: IRQ: determine-initial-status
+[    1.769648] power_supply main: driver failed to report `flash_trigger' property: -1
+[    1.770148] pm8150b_charger: smblib_get_prop_typec_power_role: TYPE_C_MODE_CFG_REG = 0x10
+[    1.771521] FG: fg_gen4_adjust_ki_coeff_full_soc: Wrote ki_coeff_full_soc [2442 2442]
+[    1.771776] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[    1.772797] of_batterydata_get_best_profile: J20S_nvt_5160mah found
+[    1.772927] PL_ENABLE_INDIRECT: current vote is now 0 voted by USBIN_I_VOTER,0, previous voted 0
+[    1.772957] icl_ua value is: 100000
+[    1.773032] USB_ICL_IRQ_DISABLE: current vote is now 0 voted by USB_SUSPEND_VOTER,0, previous voted 0
+[    1.773042] pm8150b_charger: smblib_run_aicl: re-running AICL
+[    1.773064] FCC_MAIN: current vote is now 2000000 voted by MAIN_FCC_VOTER,0, previous voted -22
+[    1.775200] USB_LIMITED_IRQ_DISABLE: current vote is now 1 voted by CHARGER_TYPE_VOTER,0, previous voted 0
+[    1.775202] USB_HDC_IRQ_DISABLE: current vote is now 1 voted by CHARGER_TYPE_VOTER,0, previous voted 0
+[    1.775227] icl_ua value is: 100000
+[    1.775283] pm8150b_charger: smblib_run_aicl: re-running AICL
+[    1.775302] pm8150b_charger: smblib_set_prop_typec_power_role: power role change: 1 --> 1!
+[    1.775303] pm8150b_charger: smblib_set_prop_typec_power_role: power role already in 1, ignore!
+[    1.775343] SMB5 status - usb:present=1 type=0 batt:present = 1 health = 1 charge = 3
+[    1.775345] QPNP SMB5 probed successfully
+[    1.775346] pm8150b_charger: smblib_support_liquid_feature: support_liquid is 0
+[    1.780913] pm8150b_charger: smblib_set_prop_system_temp_level: thermal level:0, batt temp:342, thermal_levels:16 chg->system_temp_level:0, charger_type:0
+[    1.781050] pm8150b_charger: smblib_set_prop_system_temp_level: thermal level:0, batt temp:342, thermal_levels:16 chg->system_temp_level:0, charger_type:0
+[    1.782936] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[    1.789481] dwc3 a600000.dwc3: changing max_speed on rev 00000000
+[    1.789779] register_client_adhoc:find path.src 61 dest 512
+[    1.789885] register_client_adhoc:find path.src 61 dest 676
+[    1.789914] usb_bam_init: setting SPS_BAM_SMMU_EN flag with (a704000.qcom,usbbam)
+[    1.789926] sps_register_bam_device : unable to create IPC Logging 0 for bam 0x000000000a704000
+[    1.789929] sps_register_bam_device : unable to create IPC Logging 1 for bam 0x000000000a704000
+[    1.789933] sps_register_bam_device : unable to create IPC Logging 2 for bam 0x000000000a704000
+[    1.789936] sps_register_bam_device : unable to create IPC Logging 3 for bam 0x000000000a704000
+[    1.789940] sps_register_bam_device : unable to create IPC Logging 4 for bam 0x000000000a704000
+[    1.789943] sps:BAM 0x000000000a704000 is registered.
+[    1.789946] register_client_adhoc:find path.src 1 dest 583
+[    1.790024] register_client_adhoc:Client handle 59 usb0
+[    1.790632] ipa_rm ipa_rm_delete_resource:146 IPA RM was not initialized
+[    1.790635] usb_bam_ipa_delete_resources: Failed to delete USB_PROD resource
+[    1.790637] ipa_rm ipa_rm_delete_resource:146 IPA RM was not initialized
+[    1.790639] usb_bam_ipa_delete_resources: Failed to delete USB_CONS resource
+[    1.791369] usbpd usbpd0: do not limit current
+[    1.791411] usbpd usbpd0: Type-C Source (high - 3.0A) connected
+[    1.791761] pm8150b_charger: smblib_usb_pd_adapter_allowance_override: set USBIN_ALLOW_OVERRIDE: 8
+[    1.791864] power_supply main: driver failed to report `flash_trigger' property: -1
+[    1.792278] dwc3 a600000.dwc3: changing max_speed on rev 00000000
+[    1.792506] register_client_adhoc:find path.src 61 dest 512
+[    1.792595] register_client_adhoc:find path.src 61 dest 676
+[    1.792652] register_client_adhoc:find path.src 1 dest 583
+[    1.792691] usb_bam_init: setting SPS_BAM_SMMU_EN flag with (a704000.qcom,usbbam)
+[    1.792702] sps_register_bam_device : unable to create IPC Logging 0 for bam 0x000000000a704000
+[    1.792704] sps_register_bam_device : unable to create IPC Logging 1 for bam 0x000000000a704000
+[    1.792708] sps_register_bam_device : unable to create IPC Logging 2 for bam 0x000000000a704000
+[    1.792711] sps_register_bam_device : unable to create IPC Logging 3 for bam 0x000000000a704000
+[    1.792715] sps_register_bam_device : unable to create IPC Logging 4 for bam 0x000000000a704000
+[    1.792718] sps:BAM 0x000000000a704000 is registered.
+[    1.792718] register_client_adhoc:Client handle 59 usb0
+[    1.793408] core_ctl: Creating CPU group 0
+[    1.793414] core_ctl: Init CPU0 state
+[    1.793416] core_ctl: Init CPU1 state
+[    1.793419] power_supply dc: driver failed to report `input_voltage_regulation' property: -22
+[    1.793421] core_ctl: Init CPU2 state
+[    1.793424] core_ctl: Init CPU3 state
+[    1.793551] core_ctl: Creating CPU group 4
+[    1.793555] core_ctl: Init CPU4 state
+[    1.793557] core_ctl: Init CPU5 state
+[    1.793560] core_ctl: Init CPU6 state
+[    1.793580] power_supply main: driver failed to report `flash_trigger' property: -1
+[    1.793648] core_ctl: Creating CPU group 7
+[    1.793652] core_ctl: Init CPU7 state
+[    1.793867] registered taskstats version 1
+[    1.793871] Loading compiled-in X.509 certificates
+[    1.793940] Key type ._fscrypt registered
+[    1.793943] Key type .fscrypt registered
+[    1.793946] Key type fscrypt-provisioning registered
+[    1.794061] spss_utils [spss_init]: spss-utils driver Ver 3.0 18-Feb-2018.
+[    1.794252] spss_utils [spss_probe]: Initialization completed ok, firmware_name [spss2p].
+[    1.794255] pm8150b_charger: smblib_get_prop_typec_power_role: TYPE_C_MODE_CFG_REG = 0x10
+[    1.794442] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[    1.794965] Error: swapper/0: fastrpc_device_init: failed to create debugfs root dir
+[    1.798491] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb1 to group 32
+[    1.799016] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb4 to group 33
+[    1.799508] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb5 to group 34
+[    1.799994] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb6 to group 35
+[    1.800500] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb7 to group 36
+[    1.800986] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb8 to group 37
+[    1.801461] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb2 to group 38
+[    1.801939] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb3 to group 39
+[    1.802417] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb9 to group 40
+[    1.803565] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb10 to group 41
+[    1.804032] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb11 to group 42
+[    1.804500] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb12 to group 43
+[    1.804966] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb13 to group 44
+[    1.805425] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb14 to group 45
+[    1.805894] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb15 to group 46
+[    1.807300] [drm-dp] dp_display_init_aux_switch: cannot parse qcom,dp-aux-switch handle
+[    1.807735] register_client_adhoc:find path.src 1 dest 590
+[    1.808012] register_client_adhoc:Client handle 60 mdss_reg
+[    1.808042] register_client_adhoc:find path.src 22 dest 512
+[    1.808267] register_client_adhoc:find path.src 23 dest 512
+[    1.808474] register_client_adhoc:Client handle 61 mdss_sde
+[    1.808528] msm_drm ae00000.qcom,mdss_mdp: bound af20000.qcom,sde_rscc (ops sde_rsc_comp_ops)
+[    1.808538] msm_drm ae00000.qcom,mdss_mdp: bound soc:qcom,wb-display@0 (ops sde_wb_comp_ops)
+[    1.808544] msm_drm ae00000.qcom,mdss_mdp: bound ae90000.qcom,dp_display (ops dp_display_comp_ops)
+[    1.808729] msm-dsi-display:[dsi_display_bind] Successfully bind display panel 'dsi_j20s_36_02_0a_video_display'
+[    1.808785] msm_drm ae00000.qcom,mdss_mdp: bound soc:qcom,dsi-display-primary (ops dsi_display_comp_ops)
+[    1.808792] msm_drm ae00000.qcom,mdss_mdp: bound soc:qcom,dsi-display-secondary (ops dsi_display_comp_ops)
+[    1.808810] [drm] mapped mdp address space @00000000acd883bf
+[    1.808846] msm_drm ae00000.qcom,mdss_mdp: failed to get memory resource: vbif_nrt_phys
+[    1.808871] msm_drm ae00000.qcom,mdss_mdp: failed to get memory resource: sid_phys
+[    1.808893] [drm:_sde_kms_get_splash_data:3334] splash mem num_regions:1
+[    1.808904] [drm:_sde_kms_get_splash_data:3369] splash mem for disp:1 add:9c000000 size:2400000
+[    1.809323] [drm:sde_kms_hw_init:3515] sde hardware revision:0x50000001
+[    1.810339] [drm] Created domain mdp_ns [20000,fffe0000] secure=0
+[    1.811765] iommu: Adding device ae00000.qcom,mdss_mdp:qcom,smmu_sde_sec_cb to group 47
+[    1.811782] [drm] probing device qcom,smmu_sde_sec
+[    1.811788] [drm] Created domain mdp_s [20000,fffe0000] secure=1
+[    1.815786] [drm-dp] dp_aux_get: invalid input
+[    1.815791] [drm-dp] dp_init_sub_modules: failed to initialize aux, rc = -19
+[    1.815801] [drm:sde_connector_init:2287] [sde error]post-init failed, -19
+[    1.815814] [drm-dp-mst]: dp_mst_drm_bridge_init: mst not initialized. cache encoder information
+[    1.815820] [drm-dp-mst]: dp_mst_drm_bridge_init: mst not initialized. cache encoder information
+[    1.819121] [drm] Supports vblank timestamp caching Rev 2 (21.10.2013).
+[    1.819126] [drm] No driver support for vblank timestamp query.
+[    1.819336] [drm] Initialized msm_drm 1.2.0 20130625 for ae00000.qcom,mdss_mdp on minor 0
+[    1.819417] msm-dsi-panel:[dsi_panel_parse_topology:2983] default topology: lm: 1 comp_enc:1 intf: 1
+[    1.819640] msm-dsi-panel:[dsi_panel_parse_partial_update_caps:3073] partial update disabled as the property is not set
+[    1.829220] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: len error!
+[    1.829330] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: computeReadPageAuthen:
+[    1.829333] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: 23 a5 e1 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+[    1.829334] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    1.864592] sde_mdp_parse_dt_prop_len: <SDEROT_INFO> prop qcom,mdss-inline-rot-qos-lut : doesn't exist in device tree
+[    1.864598] sde_mdp_parse_dt_prop_len: <SDEROT_INFO> prop qcom,mdss-inline-rot-danger-lut : doesn't exist in device tree
+[    1.864602] sde_mdp_parse_dt_prop_len: <SDEROT_INFO> prop qcom,mdss-inline-rot-safe-lut : doesn't exist in device tree
+[    1.864637] register_client_adhoc:find path.src 1 dest 590
+[    1.864893] register_client_adhoc:Client handle 62 sde_reg
+[    1.865101] iommu: Adding device ae00000.qcom,mdss_rotator:qcom,smmu_rot_unsec_cb to group 48
+[    1.865131] sde_smmu_probe: <SDEROT_INFO> iommu v2 domain[0] mapping and clk register successful!
+[    1.865312] iommu: Adding device ae00000.qcom,mdss_rotator:qcom,smmu_rot_sec_cb to group 49
+[    1.865333] sde_smmu_probe: <SDEROT_INFO> iommu v2 domain[1] mapping and clk register successful!
+[    1.865404] register_client_adhoc:find path.src 25 dest 512
+[    1.865615] register_client_adhoc:Client handle 63 mdss_rotator
+[    1.865630] register_client_adhoc:find path.src 1 dest 590
+[    1.865838] register_client_adhoc:Client handle 64 mdss_rot_reg
+[    1.866107] No change in context(0==0), skip
+[    1.868222] sde_rotator ae00000.qcom,mdss_rotator: <SDEROT_INFO> SDE v4l2 rotator probe success
+[    1.869338] iommu: Adding device 171c0000.slim:qcom,iommu_slim_ctrl_cb to group 50
+[    1.871678] iommu: Adding device 17240000.slim:qcom,iommu_slim_ctrl_cb to group 51
+[    1.873442] input: gpio-keys as /devices/platform/soc/soc:gpio_keys/input/input3
+[    1.874859] spi_geni c80000.spi: proto 1
+[    1.875106] spi_geni c80000.spi: tx_fifo 16 rx_fifo 16 tx_width 32
+[    1.892154] input: NVTCapacitiveTouchScreen as /devices/virtual/input/input4
+[    1.892661] xiaomitouch_register_modedata
+[    1.893221] qcom,qpnp-rtc c440000.qcom,spmi:qcom,pm8150@0:qcom,pm8150_rtc: setting system clock to 1970-03-20 23:17:15 UTC (6823035)
+[    1.894279] [USBPD-PM]: usbpd_pm_probe: usbpd_pm_probe enter
+[    1.894285] [USBPD-PM]: pd_policy_parse_dt: pm_config.bat_volt_lp_lmt:4500
+[    1.894288] [USBPD-PM]: pd_policy_parse_dt: pm_config.bat_curr_lp_lmt:6000
+[    1.894292] [USBPD-PM]: pd_policy_parse_dt: pm_config.bus_volt_lp_lmt:12000
+[    1.894295] [USBPD-PM]: pd_policy_parse_dt: pm_config.bus_curr_lp_lmt:3000
+[    1.894299] [USBPD-PM]: pd_policy_parse_dt: pm_config.bus_curr_compensate:0
+[    1.894302] [USBPD-PM]: pd_policy_parse_dt: pdpm->ffc_bat_volt_max:4480
+[    1.894311] [USBPD-PM]: usbpd_check_cp_sec_psy: cp_sec_psy not found
+[    1.895102] [FC2-PM]: cp_qc30_probe: cp_qc30_probe enter
+[    1.895107] [FC2-PM]: cp_qc30_parse_dt: qc3-ffc-bat-volt-max property missing, use default
+[    1.895113] [FC2-PM]: cp_qc30_probe: charge pump qc3 probe
+[    1.895976] lpm_levels: register_cluster_lpm_stats()
+[    1.896054] lpm_levels: register_cluster_lpm_stats()
+[    1.899357] rmnet_ipa3 started initialization
+[    1.900335] RNDIS_IPA module is loaded.
+[    1.901274] msm_bus_late_init: Remove handoff bw requests
+[    1.902084] usb30_prim_gdsc: disabling
+[    1.902099] hlos1_vote_aggre_noc_mmu_audio_tbu_gdsc: disabling
+[    1.902210] hlos1_vote_aggre_noc_mmu_tbu1_gdsc: disabling
+[    1.902321] hlos1_vote_aggre_noc_mmu_tbu2_gdsc: disabling
+[    1.902431] hlos1_vote_aggre_noc_mmu_pcie_tbu_gdsc: disabling
+[    1.902553] actuator_rear_regulator: disabling
+[    1.902557] disp_vddio_vreg: disabling
+[    1.902563] disp_vci_vreg: disabling
+[    1.904411] regulator_proxy_consumer_remove_all: removing regulator proxy consumer requests
+[    1.904502] ALSA device list:
+[    1.904507] No soundcards found.
+[    1.904565] Warning: unable to open an initial console.
+[    1.905649] Freeing unused kernel memory: 4544K
+[    1.905750] KernelSU: /init argc: 2
+[    1.905753] KernelSU: /init first arg: 
+[    1.935295] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: len error!
+[    1.935405] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: computeReadPageAuthen:
+[    1.935407] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: 23 a5 e1 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+[    1.935408] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    1.946590] init: init first stage started!
+[    1.946624] init: Unable to open /lib/modules, skipping module loading.
+[    1.946636] init: First stage mount skipped (recovery mode)
+[    1.946789] init: [libfs_mgr]dt_fstab: Skip disabled entry for partition vendor
+[    1.946803] init: [libfs_mgr]dt_fstab: Skip disabled entry for partition ifaa
+[    1.946809] init: [libfs_mgr]ReadFstabFromDt(): failed to read fstab from dt
+[    1.946840] init: [libfs_mgr]dt_fstab: Skip disabled entry for partition vendor
+[    1.946850] init: [libfs_mgr]dt_fstab: Skip disabled entry for partition ifaa
+[    1.947092] init: Using Android DT directory /proc/device-tree/firmware/android/
+[    1.955228] [bq2597x-STANDALONE]:bq2597x_get_work_mode:work mode:Standalone
+[    1.965742] init: [libfs_avb]total vbmeta size mismatch: 5312 (expected: 2432)
+[    1.965793] KernelSU: /system/bin/init argc: 2
+[    1.965795] KernelSU: /system/bin/init first arg: selinux_setup
+[    1.966179] init: 2 output lines suppressed due to ratelimiting
+[    1.991419] init: [libfs_mgr]dt_fstab: Skip disabled entry for partition vendor
+[    1.991434] init: [libfs_mgr]dt_fstab: Skip disabled entry for partition ifaa
+[    1.991707] init: DM_DEV_STATUS failed for system_ext: No such device or address
+[    1.991711] init: Could not update logical partition
+[    1.991802] init: DM_DEV_STATUS failed for product: No such device or address
+[    1.991805] init: Could not update logical partition
+[    1.991815] init: Opening SELinux policy
+[    1.992273] init: Loading SELinux policy
+[    1.993293] SELinux: 8192 avtab hash slots, 28372 rules.
+[    1.996025] SELinux: 8192 avtab hash slots, 28372 rules.
+[    1.996035] SELinux:  1 users, 2 roles, 1896 types, 0 bools, 1 sens, 1024 cats
+[    1.996038] SELinux:  102 classes, 28372 rules
+[    1.996729] SELinux:  Permission nlmsg_getneigh in class netlink_route_socket not defined in policy.
+[    1.996787] SELinux: the above unknown classes and permissions will be denied
+[    1.996801] SELinux:  policy capability network_peer_controls=1
+[    1.996802] SELinux:  policy capability open_perms=1
+[    1.996803] SELinux:  policy capability extended_socket_class=1
+[    1.996804] SELinux:  policy capability always_check_network=0
+[    1.996805] SELinux:  policy capability cgroup_seclabel=0
+[    1.996805] SELinux:  policy capability nnp_nosuid_transition=1
+[    1.996807] SELinux:  Completing initialization.
+[    1.996808] SELinux:  Setting up existing superblocks.
+[    2.011418] audit: type=1403 audit(6823035.616:2): policy loaded auid=4294967295 ses=4294967295
+[    2.012285] selinux: SELinux: Loaded file_contexts
+[    2.012287] selinux: 
+[    2.012793] KernelSU: /system/bin/init argc: 2
+[    2.012794] KernelSU: /system/bin/init first arg: second_stage
+[    2.012795] KernelSU: /system/bin/init second_stage executed
+[    2.012796] KernelSU: SELinux permissive or disabled, apply rules!
+[    2.025250] KernelSU: android context saved disabled
+[    2.043643] init: init second stage started!
+[    2.044803] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow success!
+[    2.044805] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: hmac read_buf:
+[    2.044808] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: aa eb 2e 21 af 43 e0 e7 e6 ce 8e 07 52 11 bd fb 3f 0e 7f c7 88 f9 1e 3f 94 2a 5e bd d3 8d eb 2b c6
+[    2.044809] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: hmac:
+[    2.044812] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: eb 2e 21 af 43 e0 e7 e6 ce 8e 07 52 11 bd fb 3f 0e 7f c7 88 f9 1e 3f 94 2a 5e bd d3 8d eb 2b c6
+[    2.044814] [ds28e16] AuthenticateDS28E16: 01 01 00 01
+[    2.044815] [ds28e16] AuthenticateDS28E16: Seeds:
+[    2.044818] [ds28e16] AuthenticateDS28E16: aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    2.044819] [ds28e16] AuthenticateDS28E16: S_Secret:
+[    2.044822] [ds28e16] AuthenticateDS28E16: 0c 99 2b d3 95 db a0 b4 ef 07 b3 d8 75 f3 c7 ae da c4 41 2f 48 93 b5 d9 e1 e5 4b 20 9b f3 77 39
+[    2.044822] [ds28e16] AuthenticateDS28E16: Challenge:
+[    2.044825] [ds28e16] AuthenticateDS28E16: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+[    2.044826] [ds28e16] AuthenticateDS28E16: MAC_Read_Value:
+[    2.044829] [ds28e16] AuthenticateDS28E16: eb 2e 21 af 43 e0 e7 e6 ce 8e 07 52 11 bd fb 3f 0e 7f c7 88 f9 1e 3f 94 2a 5e bd d3 8d eb 2b c6
+[    2.044830] [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 0
+[    2.044832] [ds28e16] DS28E16_cmd_readMemory: DS28E16_cmd_readMemory write_buf:
+[    2.044833] [ds28e16] DS28E16_cmd_readMemory: 02 44 01
+[    2.044833] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.051142] init: Using Android DT directory /proc/device-tree/firmware/android/
+[    2.051489] init: Init cannot set 'ro.boot.boot_devices' to 'soc/1d84000.ufshc': Read-only property was already set
+[    2.052037] init: Overriding previous property 'ro.product.board':'vayu' with new value 'msmnile'
+[    2.052053] init: Overriding previous property 'persist.sys.usb.config':'adb' with new value 'none'
+[    2.052195] init: Couldn't load property file '/system/build.prop': open() failed: No such file or directory: No such file or directory
+[    2.052203] init: Couldn't load property file '/system_ext/etc/build.prop': open() failed: No such file or directory: No such file or directory
+[    2.052209] init: Couldn't load property file '/system_ext/default.prop': open() failed: No such file or directory: No such file or directory
+[    2.052215] init: Couldn't load property file '/system_ext/build.prop': open() failed: No such file or directory: No such file or directory
+[    2.052220] init: Couldn't load property file '/system_ext/default.prop': open() failed: No such file or directory: No such file or directory
+[    2.058429] KernelSU: /system/bin/init argc: 4
+[    2.099715] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow success!
+[    2.099718] [ds28e16] ds28el16_get_page_data_retry: page number is 1
+[    2.099719] [ds28e16] ds28el16_get_page_data_retry: page data:
+[    2.099721] [ds28e16] ds28el16_get_page_data_retry: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[    2.099722] [ds28e16] ds28el16_get_page_data_retry: flag_mi_page0_data is 0
+[    2.099724] [ds28e16] ds28el16_get_page_data_retry: mi_page0_data data:
+[    2.099725] [ds28e16] ds28el16_get_page_data_retry: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+[    2.099726] [ds28e16] ds28el16_get_page_data_retry: flag_mi_page1_data is 1
+[    2.099728] [ds28e16] ds28el16_get_page_data_retry: mi_page1_data data:
+[    2.099730] [ds28e16] ds28el16_get_page_data_retry: %02x ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[    2.099731] [ds28e16] ds28el16_get_page_data_retry: flag_mi_counter is 0
+[    2.099738] [ds28e16] AuthenticateDS28E16: host data:
+[    2.099743] [ds28e16] AuthenticateDS28E16: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 0b 96 ff ff ff
+[    2.099744] [ds28e16] AuthenticateDS28E16: host mac:
+[    2.099747] [ds28e16] AuthenticateDS28E16: e7 65 7c 74 d0 84 ca 75 d8 a5 8c d2 0a a1 01 26 0d 8d 6a d1 1f 7f b7 f2 a6 13 61 08 b8 63 97 cc
+[    2.099749] [ds28e16] AuthenticateDS28E16: hmac is not match. result=ERROR_UNMATCH_MAC
+[    2.099755] [ds28e16] ds28el16_Read_RomID_retry: read rom id communication start 0...
+[    2.099757] [ds28e16] DS28E16_cmd_readStatus: lvchen--data = ff,ff,e8,65,6b,0b,96,ff
+[    2.099758] [ds28e16] DS28E16_cmd_readStatus: lvchen--mi_status = 00,00,00,00,00,00,00,00
+[    2.099759] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.103450] audit: type=1400 audit(6823035.710:3): avc:  denied  { sys_nice } for  pid=540 comm="ueventd" capability=23  scontext=u:r:ueventd:s0 tcontext=u:r:ueventd:s0 tclass=capability permissive=1
+[    2.103513] ueventd: ueventd started!
+[    2.104242] selinux: SELinux: Loaded file_contexts
+[    2.104244] selinux: 
+[    2.104306] ueventd: Parsing file /system/etc/ueventd.rc...
+[    2.104325] ueventd: Added '/vendor/etc/ueventd.rc' to import list
+[    2.104329] ueventd: Added '/odm/etc/ueventd.rc' to import list
+[    2.104430] ueventd: Parsing file /vendor/etc/ueventd.rc...
+[    2.104440] ueventd: Unable to read config file '/vendor/etc/ueventd.rc': open() failed: No such file or directory
+[    2.104446] ueventd: Parsing file /odm/etc/ueventd.rc...
+[    2.104452] ueventd: Unable to read config file '/odm/etc/ueventd.rc': open() failed: No such file or directory
+[    2.112640] [bq2597x-STANDALONE]:bq2597x_get_work_mode:work mode:Standalone
+[    2.130776] [ds28e16] ds28el16_Read_RomID_retry: read rom id communication start 0...
+[    2.130779] [ds28e16] DS28E16_cmd_readStatus: lvchen--data = 00,00,b8,bc,6b,15,80,ff
+[    2.130780] [ds28e16] DS28E16_cmd_readStatus: lvchen--mi_status = 00,00,00,00,00,00,00,00
+[    2.130782] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.151874] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow success!
+[    2.151876] [ds28e16] DS28E16_cmd_readStatus: lvchen--data = 00,00,08,03,02,00,00,00
+[    2.151877] [ds28e16] DS28E16_cmd_readStatus: lvchen--mi_status = 00,00,08,03,02,00,00,00
+[    2.151878] [ds28e16] DS28E16_cmd_readStatus: lvchen---DS28E16_cmd_readStatus11
+[    2.151987] [ds28e16] Read_RomID: Ready to write 0x33 to maxim IC!
+[    2.152944] [ds28e16] Read_RomID: RomID = 9f,51,39,14,13,f0,04,20
+[    2.152945] [ds28e16] Read_RomID: crc_low_first = 20
+[    2.152948] [ds28e16] ds28el16_get_page_status_retry: read page status communication start... 0
+[    2.152950] [ds28e16] DS28E16_cmd_readStatus: lvchen--data = 00,10,00,00,00,00,00,00
+[    2.152951] [ds28e16] DS28E16_cmd_readStatus: lvchen--mi_status = 00,00,08,03,02,00,00,00
+[    2.152952] [ds28e16] DS28E16_cmd_readStatus: lvchen---DS28E16_cmd_readStatus00
+[    2.152954] [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 0
+[    2.152955] [ds28e16] DS28E16_cmd_readMemory: DS28E16_cmd_readMemory write_buf:
+[    2.152957] [ds28e16] DS28E16_cmd_readMemory: 02 44 00
+[    2.152957] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.182090] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: len error!
+[    2.182200] [ds28e16] DS28E16_cmd_readStatus: lvchen---DS28E16_cmd_readStatus22
+[    2.182202] [ds28e16] ds28el16_Read_RomID_retry: read rom id communication start 1...
+[    2.182203] [ds28e16] DS28E16_cmd_readStatus: lvchen--data = 00,00,b8,bc,6b,15,80,ff
+[    2.182204] [ds28e16] DS28E16_cmd_readStatus: lvchen--mi_status = 00,00,08,03,02,00,00,00
+[    2.182205] [ds28e16] DS28E16_cmd_readStatus: lvchen---DS28E16_cmd_readStatus00
+[    2.182206] [ds28e16] Read_RomID: lvchen---Read_RomID00
+[    2.182208] [ds28e16] ds28el16_get_page_status_retry: read page status communication start... 0
+[    2.182210] [ds28e16] DS28E16_cmd_readStatus: lvchen--data = 60,ba,6b,15,80,ff,ff,ff
+[    2.182211] [ds28e16] DS28E16_cmd_readStatus: lvchen--mi_status = 00,00,08,03,02,00,00,00
+[    2.182211] [ds28e16] DS28E16_cmd_readStatus: lvchen---DS28E16_cmd_readStatus00
+[    2.182214] [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 0
+[    2.182214] [ds28e16] DS28E16_cmd_readMemory: DS28E16_cmd_readMemory write_buf:
+[    2.182216] [ds28e16] DS28E16_cmd_readMemory: 02 44 01
+[    2.182216] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.207839] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow success!
+[    2.207840] [ds28e16] ds28el16_get_page_data_retry: page number is 0
+[    2.207841] [ds28e16] ds28el16_get_page_data_retry: page data:
+[    2.207843] [ds28e16] ds28el16_get_page_data_retry: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[    2.207844] [ds28e16] ds28el16_get_page_data_retry: flag_mi_page0_data is 1
+[    2.207845] [ds28e16] ds28el16_get_page_data_retry: mi_page0_data data:
+[    2.207847] [ds28e16] ds28el16_get_page_data_retry: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[    2.207847] [ds28e16] ds28el16_get_page_data_retry: flag_mi_page1_data is 0
+[    2.207849] [ds28e16] ds28el16_get_page_data_retry: mi_page1_data data:
+[    2.207850] [ds28e16] ds28el16_get_page_data_retry: %02x ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[    2.207851] [ds28e16] ds28el16_get_page_data_retry: flag_mi_counter is 0
+[    2.207855] [ds28e16] verify_get_property: lvchen---POWER_SUPPLY_PROP_CHIP_OK
+[    2.207856] [ds28e16] ds28el16_Read_RomID_retry: read rom id communication start 0...
+[    2.207857] [ds28e16] DS28E16_cmd_readStatus: lvchen--data = 7f,7f,60,3a,37,08,80,ff
+[    2.207859] [ds28e16] DS28E16_cmd_readStatus: lvchen--mi_status = 00,00,08,03,02,00,00,00
+[    2.207860] [ds28e16] DS28E16_cmd_readStatus: lvchen---DS28E16_cmd_readStatus00
+[    2.207860] [ds28e16] Read_RomID: lvchen---Read_RomID00
+[    2.207862] [ds28e16] verify_get_property: lvchen---flag_mi_romid: 2, flag_mi_status: 1
+[    2.207990] QNOVO_AWAKE: current vote is now 1 voted by USB_READY_VOTER,0, previous voted 0
+[    2.208369] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    2.208372] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    2.208373] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.233660] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: len error!
+[    2.233769] [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 1
+[    2.233770] [ds28e16] DS28E16_cmd_readMemory: DS28E16_cmd_readMemory write_buf:
+[    2.233770] [ds28e16] DS28E16_cmd_readMemory: 02 44 01
+[    2.233771] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.234127] pm8150b_charger: usb_source_change_irq_handler: APSD_STATUS = 0x00
+[    2.234199] pm8150b_charger: usb_source_change_irq_handler: APSD_STATUS = 0x00
+[    2.234365] power_supply main: driver failed to report `flash_trigger' property: -1
+[    2.235734] pm8150b_charger: smblib_get_prop_typec_power_role: TYPE_C_MODE_CFG_REG = 0x10
+[    2.236966] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[    2.237319] pm8150b_charger: smblib_get_prop_typec_power_role: TYPE_C_MODE_CFG_REG = 0x10
+[    2.237506] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    2.237509] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    2.237510] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.237619] [ds28e16] DS28E16_standard_cmd_flow: Failed to reset ds28e16!
+[    2.237835] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    2.237838] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    2.237839] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.285210] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: len error!
+[    2.285319] [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 2
+[    2.285319] [ds28e16] DS28E16_cmd_readMemory: DS28E16_cmd_readMemory write_buf:
+[    2.285320] [ds28e16] DS28E16_cmd_readMemory: 02 44 01
+[    2.285320] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.291815] pm8150b_charger: smblib_set_prop_pr_swap_in_progress: Requested PR_SWAP 0
+[    2.291849] pm8150b_charger: smblib_masked_write: set 0x1544 mask:0x7,val:0x0
+[    2.291861] pm8150b_charger: smblib_set_prop_pr_swap_in_progress: restore power role: 1
+[    2.291894] pm8150b_charger: smblib_usb_pd_adapter_allowance_override: set USBIN_ALLOW_OVERRIDE: 1
+[    2.292006] power_supply main: driver failed to report `flash_trigger' property: -1
+[    2.292340] pm8150b_charger: smblib_set_prop_pr_swap_in_progress: Requested PR_SWAP 0
+[    2.292372] pm8150b_charger: smblib_masked_write: set 0x1544 mask:0x7,val:0x0
+[    2.292383] pm8150b_charger: smblib_set_prop_pr_swap_in_progress: restore power role: 1
+[    2.314325] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: len error!
+[    2.314434] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    2.314437] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    2.314438] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.336762] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: len error!
+[    2.336871] [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 3
+[    2.336872] [ds28e16] DS28E16_cmd_readMemory: DS28E16_cmd_readMemory write_buf:
+[    2.336872] [ds28e16] DS28E16_cmd_readMemory: 02 44 01
+[    2.336873] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.343790] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: len error!
+[    2.343899] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    2.343902] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    2.343902] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.388312] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: len error!
+[    2.388421] [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 4
+[    2.388421] [ds28e16] DS28E16_cmd_readMemory: DS28E16_cmd_readMemory write_buf:
+[    2.388422] [ds28e16] DS28E16_cmd_readMemory: 02 44 01
+[    2.388423] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.436995] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: len error!
+[    2.437104] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    2.437106] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    2.437107] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.440257] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: len error!
+[    2.440498] [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 5
+[    2.440499] [ds28e16] DS28E16_cmd_readMemory: DS28E16_cmd_readMemory write_buf:
+[    2.440499] [ds28e16] DS28E16_cmd_readMemory: 02 44 01
+[    2.440500] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.442827] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    2.443072] [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 6
+[    2.443072] [ds28e16] DS28E16_cmd_readMemory: DS28E16_cmd_readMemory write_buf:
+[    2.443073] [ds28e16] DS28E16_cmd_readMemory: 02 44 01
+[    2.443073] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.445330] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    2.445438] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    2.445546] [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 7
+[    2.445546] [ds28e16] DS28E16_cmd_readMemory: DS28E16_cmd_readMemory write_buf:
+[    2.445547] [ds28e16] DS28E16_cmd_readMemory: 02 44 01
+[    2.445548] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.445654] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    2.445656] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    2.445657] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.447817] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    2.448063] synth uevent: /devices/platform/soc/soc:maxim_ds28e16/power_supply/batt_verify: failed to send uevent
+[    2.448065] power_supply batt_verify: uevent: failed to send synthetic uevent
+[    2.450425] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: len error!
+[    2.450534] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    2.450536] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    2.450537] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.451007] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    2.451010] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    2.451011] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.461303] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    2.461547] [ds28e16] AuthenticateDS28E16: DS28E16_cmd_computeS_Secret error
+[    2.461758] [ds28e16] ds28el16_Read_RomID_retry: read rom id communication start 0...
+[    2.461760] [ds28e16] DS28E16_cmd_readStatus: lvchen--data = ff,ff,e8,65,6b,0b,96,ff
+[    2.461761] [ds28e16] DS28E16_cmd_readStatus: lvchen--mi_status = 00,00,08,03,02,00,00,00
+[    2.461762] [ds28e16] DS28E16_cmd_readStatus: lvchen---DS28E16_cmd_readStatus00
+[    2.461763] [ds28e16] Read_RomID: lvchen---Read_RomID00
+[    2.461766] [ds28e16] ds28el16_get_page_status_retry: read page status communication start... 0
+[    2.461767] [ds28e16] DS28E16_cmd_readStatus: lvchen--data = 00,10,00,00,00,00,00,00
+[    2.461768] [ds28e16] DS28E16_cmd_readStatus: lvchen--mi_status = 00,00,08,03,02,00,00,00
+[    2.461769] [ds28e16] DS28E16_cmd_readStatus: lvchen---DS28E16_cmd_readStatus00
+[    2.461771] [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 0
+[    2.461772] [ds28e16] ds28el16_get_page_data_retry: page number is 0
+[    2.461773] [ds28e16] ds28el16_get_page_data_retry: page data:
+[    2.461775] [ds28e16] ds28el16_get_page_data_retry: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[    2.461776] [ds28e16] ds28el16_get_page_data_retry: flag_mi_page0_data is 1
+[    2.461777] [ds28e16] ds28el16_get_page_data_retry: mi_page0_data data:
+[    2.461779] [ds28e16] ds28el16_get_page_data_retry: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[    2.461779] [ds28e16] ds28el16_get_page_data_retry: flag_mi_page1_data is 0
+[    2.461781] [ds28e16] ds28el16_get_page_data_retry: mi_page1_data data:
+[    2.461783] [ds28e16] ds28el16_get_page_data_retry: %02x ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[    2.461783] [ds28e16] ds28el16_get_page_data_retry: flag_mi_counter is 0
+[    2.461786] [ds28e16] verify_get_property: lvchen---POWER_SUPPLY_PROP_CHIP_OK
+[    2.461787] [ds28e16] ds28el16_Read_RomID_retry: read rom id communication start 0...
+[    2.461789] [ds28e16] DS28E16_cmd_readStatus: lvchen--data = 7f,7f,60,3a,37,08,80,ff
+[    2.461790] [ds28e16] DS28E16_cmd_readStatus: lvchen--mi_status = 00,00,08,03,02,00,00,00
+[    2.461791] [ds28e16] DS28E16_cmd_readStatus: lvchen---DS28E16_cmd_readStatus00
+[    2.461792] [ds28e16] Read_RomID: lvchen---Read_RomID00
+[    2.461793] [ds28e16] verify_get_property: lvchen---flag_mi_romid: 2, flag_mi_status: 1
+[    2.461966] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    2.462210] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    2.462212] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    2.462213] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.466585] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    2.466834] [ds28e16] AuthenticateDS28E16: DS28E16_cmd_computeS_Secret error
+[    2.467074] FG: battery_authentic_work: battery authentic work begin to restart.
+[    2.467714] [ds28e16] ds28el16_Read_RomID_retry: read rom id communication start 0...
+[    2.467715] [ds28e16] DS28E16_cmd_readStatus: lvchen--data = 00,00,00,00,00,00,00,00
+[    2.467716] [ds28e16] DS28E16_cmd_readStatus: lvchen--mi_status = 00,00,08,03,02,00,00,00
+[    2.467717] [ds28e16] DS28E16_cmd_readStatus: lvchen---DS28E16_cmd_readStatus00
+[    2.467718] [ds28e16] Read_RomID: lvchen---Read_RomID00
+[    2.467720] [ds28e16] ds28el16_get_page_status_retry: read page status communication start... 0
+[    2.467721] [ds28e16] DS28E16_cmd_readStatus: lvchen--data = 10,bb,6d,15,80,ff,ff,ff
+[    2.467722] [ds28e16] DS28E16_cmd_readStatus: lvchen--mi_status = 00,00,08,03,02,00,00,00
+[    2.467723] [ds28e16] DS28E16_cmd_readStatus: lvchen---DS28E16_cmd_readStatus00
+[    2.467725] [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 0
+[    2.467726] [ds28e16] DS28E16_cmd_readMemory: DS28E16_cmd_readMemory write_buf:
+[    2.467727] [ds28e16] DS28E16_cmd_readMemory: 02 44 01
+[    2.467728] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.469946] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    2.470196] [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 1
+[    2.470197] [ds28e16] DS28E16_cmd_readMemory: DS28E16_cmd_readMemory write_buf:
+[    2.470198] [ds28e16] DS28E16_cmd_readMemory: 02 44 01
+[    2.470199] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.472448] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    2.472556] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    2.472664] [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 2
+[    2.472665] [ds28e16] DS28E16_cmd_readMemory: DS28E16_cmd_readMemory write_buf:
+[    2.472666] [ds28e16] DS28E16_cmd_readMemory: 02 44 01
+[    2.472666] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.472772] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    2.472774] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    2.472775] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.474934] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    2.475179] [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 3
+[    2.475180] [ds28e16] DS28E16_cmd_readMemory: DS28E16_cmd_readMemory write_buf:
+[    2.475180] [ds28e16] DS28E16_cmd_readMemory: 02 44 01
+[    2.475181] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.477506] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    2.477750] [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 4
+[    2.477751] [ds28e16] DS28E16_cmd_readMemory: DS28E16_cmd_readMemory write_buf:
+[    2.477752] [ds28e16] DS28E16_cmd_readMemory: 02 44 01
+[    2.477753] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.480177] FG: fg_battery_soc_smooth_tracking: soc:89, last_soc:89, raw_soc:89, soc_changed:0.
+[    2.480178] FG: soc_monitor_work: soc:89, raw_soc:89, c:119628, s:1
+[    2.480181] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    2.480432] [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 5
+[    2.480433] [ds28e16] DS28E16_cmd_readMemory: DS28E16_cmd_readMemory write_buf:
+[    2.480434] [ds28e16] DS28E16_cmd_readMemory: 02 44 01
+[    2.480435] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.482878] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    2.483082] [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 6
+[    2.483083] [ds28e16] DS28E16_cmd_readMemory: DS28E16_cmd_readMemory write_buf:
+[    2.483084] [ds28e16] DS28E16_cmd_readMemory: 02 44 01
+[    2.483085] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.483311] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    2.483558] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    2.483560] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    2.483561] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.485202] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    2.485446] [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 7
+[    2.485446] [ds28e16] DS28E16_cmd_readMemory: DS28E16_cmd_readMemory write_buf:
+[    2.485447] [ds28e16] DS28E16_cmd_readMemory: 02 44 01
+[    2.485448] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.487774] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    2.488165] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    2.488168] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    2.488168] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.494440] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    2.494684] [ds28e16] AuthenticateDS28E16: DS28E16_cmd_computeS_Secret error
+[    2.494929] [ds28e16] ds28el16_Read_RomID_retry: read rom id communication start 0...
+[    2.494931] [ds28e16] DS28E16_cmd_readStatus: lvchen--data = ff,ff,e8,65,6b,0b,96,ff
+[    2.494932] [ds28e16] DS28E16_cmd_readStatus: lvchen--mi_status = 00,00,08,03,02,00,00,00
+[    2.494933] [ds28e16] DS28E16_cmd_readStatus: lvchen---DS28E16_cmd_readStatus00
+[    2.494934] [ds28e16] Read_RomID: lvchen---Read_RomID00
+[    2.494935] [ds28e16] ds28el16_get_page_status_retry: read page status communication start... 0
+[    2.494936] [ds28e16] DS28E16_cmd_readStatus: lvchen--data = 00,10,00,00,00,00,00,00
+[    2.494937] [ds28e16] DS28E16_cmd_readStatus: lvchen--mi_status = 00,00,08,03,02,00,00,00
+[    2.494938] [ds28e16] DS28E16_cmd_readStatus: lvchen---DS28E16_cmd_readStatus00
+[    2.494940] [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 0
+[    2.494941] [ds28e16] ds28el16_get_page_data_retry: page number is 0
+[    2.494941] [ds28e16] ds28el16_get_page_data_retry: page data:
+[    2.494943] [ds28e16] ds28el16_get_page_data_retry: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[    2.494944] [ds28e16] ds28el16_get_page_data_retry: flag_mi_page0_data is 1
+[    2.494945] [ds28e16] ds28el16_get_page_data_retry: mi_page0_data data:
+[    2.494946] [ds28e16] ds28el16_get_page_data_retry: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[    2.494947] [ds28e16] ds28el16_get_page_data_retry: flag_mi_page1_data is 0
+[    2.494948] [ds28e16] ds28el16_get_page_data_retry: mi_page1_data data:
+[    2.494949] [ds28e16] ds28el16_get_page_data_retry: %02x ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[    2.494950] [ds28e16] ds28el16_get_page_data_retry: flag_mi_counter is 0
+[    2.494952] [ds28e16] verify_get_property: lvchen---POWER_SUPPLY_PROP_CHIP_OK
+[    2.494953] [ds28e16] ds28el16_Read_RomID_retry: read rom id communication start 0...
+[    2.494954] [ds28e16] DS28E16_cmd_readStatus: lvchen--data = 7f,7f,b0,b9,6b,15,80,ff
+[    2.494955] [ds28e16] DS28E16_cmd_readStatus: lvchen--mi_status = 00,00,08,03,02,00,00,00
+[    2.494956] [ds28e16] DS28E16_cmd_readStatus: lvchen---DS28E16_cmd_readStatus00
+[    2.494957] [ds28e16] Read_RomID: lvchen---Read_RomID00
+[    2.494958] [ds28e16] verify_get_property: lvchen---flag_mi_romid: 2, flag_mi_status: 1
+[    2.497165] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow: crc error!
+[    2.497274] [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+[    2.497277] [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    2.497278] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.498517] power_supply dc: driver failed to report `input_voltage_regulation' property: -22
+[    2.498518] synth uevent: /devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-02/c440000.qcom,spmi:qcom,pm8150b@2:qcom,qpnp-smb5/power_supply/dc: failed to send uevent
+[    2.498520] power_supply dc: uevent: failed to send synthetic uevent
+[    2.503373] power_supply main: driver failed to report `flash_trigger' property: -1
+[    2.503375] synth uevent: /devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-02/c440000.qcom,spmi:qcom,pm8150b@2:qcom,qpnp-smb5/power_supply/main: failed to send uevent
+[    2.503376] power_supply main: uevent: failed to send synthetic uevent
+[    2.504169] pm8150b_charger: smblib_get_prop_typec_power_role: TYPE_C_MODE_CFG_REG = 0x10
+[    2.575508] audit: type=1400 audit(6823036.180:4): avc:  denied  { entrypoint } for  pid=554 comm="init" path="/system/bin/logd" dev="rootfs" ino=13211 scontext=u:r:logd:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[    2.576209] file system registered
+[    2.576252] Mass Storage Function, version: 2009/09/11
+[    2.576254] LUN: removable file: (no medium)
+[    2.576591] audit: type=1400 audit(6823036.180:5): avc:  denied  { map } for  pid=554 comm="logd" path="/system/bin/logd" dev="rootfs" ino=13211 scontext=u:r:logd:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[    2.576598] audit: type=1400 audit(6823036.180:6): avc:  denied  { read } for  pid=554 comm="logd" path="/system/bin/logd" dev="rootfs" ino=13211 scontext=u:r:logd:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[    2.576659] audit: type=1400 audit(6823036.180:7): avc:  denied  { execute } for  pid=554 comm="logd" path="/system/bin/logd" dev="rootfs" ino=13211 scontext=u:r:logd:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[    2.578245] audit: type=1400 audit(6823036.183:8): avc:  denied  { getattr } for  pid=554 comm="logd" path="/system/bin/logd" dev="rootfs" ino=13211 scontext=u:r:logd:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[    2.578852] audit: type=1400 audit(6823036.183:9): avc:  denied  { read } for  pid=554 comm="logd" name="bin" dev="rootfs" ino=13048 scontext=u:r:logd:s0 tcontext=u:object_r:rootfs:s0 tclass=dir permissive=1
+[    2.579281] audit: type=1400 audit(6823036.183:10): avc:  denied  { open } for  pid=554 comm="logd" path="/system/lib64/libbase.so" dev="rootfs" ino=9895 scontext=u:r:logd:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[    2.590489] logd: libprocessgroup: Failed to read task profiles from /etc/task_profiles.json
+[    2.590532] logd: libprocessgroup: Loading /etc/task_profiles.json for [554] failed
+[    2.590677] logd: libprocessgroup: Failed to find SCHED_SP_BACKGROUNDtask profile: No such file or directory
+[    2.590734] logd: Cannot read /system/etc/event-log-tags
+[    2.592277] logd.auditd: start
+[    2.592308] logd.klogd: 2592291559
+[    2.603447] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow success!
+[    2.603451] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: computeReadPageAuthen:
+[    2.603454] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: 23 a5 e1 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+[    2.603455] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.610668] type=1400 audit(6823036.196:17): avc: denied { ioctl } for comm="vndservicemanag" path="/dev/binderfs/vndbinder" dev="binder" ino=6 ioctlcmd=0x6209 scontext=u:r:recovery:s0 tcontext=u:object_r:vndbinder_device:s0 tclass=chr_file permissive=1
+[    2.610706] type=1400 audit(6823036.196:18): avc: denied { map } for comm="vndservicemanag" path="/dev/binderfs/vndbinder" dev="binder" ino=6 scontext=u:r:recovery:s0 tcontext=u:object_r:vndbinder_device:s0 tclass=chr_file permissive=1
+[    2.610736] type=1400 audit(6823036.200:19): avc: denied { create } for comm="vndservicemanag" scontext=u:r:recovery:s0 tcontext=u:r:recovery:s0 tclass=netlink_selinux_socket permissive=1
+[    2.611774] type=1400 audit(6823036.200:20): avc: denied { bind } for comm="vndservicemanag" scontext=u:r:recovery:s0 tcontext=u:r:recovery:s0 tclass=netlink_selinux_socket permissive=1
+[    2.629831] healthd: Unknown power supply type 'BMS'
+[    2.629850] healthd: Unknown power supply type 'Main'
+[    2.629880] healthd: Unknown power supply type 'Batt_Verify'
+[    2.631900] healthd: battery l=89 v=4266 t=34.2 h=2 st=2 c=510741 fc=5220000 cc=0 chg=
+[    2.712839] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow success!
+[    2.712842] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: hmac read_buf:
+[    2.712845] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: aa 24 cd 2f aa b6 8b c8 42 5f f0 ea c7 2a 20 25 ec d8 9e 78 6d 65 34 71 6d 46 63 9e ae c2 ea 5d eb
+[    2.712846] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: hmac:
+[    2.712850] [ds28e16] DS28E16_cmd_computeReadPageAuthentication: 24 cd 2f aa b6 8b c8 42 5f f0 ea c7 2a 20 25 ec d8 9e 78 6d 65 34 71 6d 46 63 9e ae c2 ea 5d eb
+[    2.712851] [ds28e16] AuthenticateDS28E16: 01 01 00 01
+[    2.712852] [ds28e16] AuthenticateDS28E16: Seeds:
+[    2.712855] [ds28e16] AuthenticateDS28E16: aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+[    2.712856] [ds28e16] AuthenticateDS28E16: S_Secret:
+[    2.712859] [ds28e16] AuthenticateDS28E16: 0c 99 2b d3 95 db a0 b4 ef 07 b3 d8 75 f3 c7 ae da c4 41 2f 48 93 b5 d9 e1 e5 4b 20 9b f3 77 39
+[    2.712860] [ds28e16] AuthenticateDS28E16: Challenge:
+[    2.712863] [ds28e16] AuthenticateDS28E16: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+[    2.712863] [ds28e16] AuthenticateDS28E16: MAC_Read_Value:
+[    2.712867] [ds28e16] AuthenticateDS28E16: 24 cd 2f aa b6 8b c8 42 5f f0 ea c7 2a 20 25 ec d8 9e 78 6d 65 34 71 6d 46 63 9e ae c2 ea 5d eb
+[    2.712868] [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 0
+[    2.712870] [ds28e16] DS28E16_cmd_readMemory: DS28E16_cmd_readMemory write_buf:
+[    2.712870] [ds28e16] DS28E16_cmd_readMemory: 02 44 01
+[    2.712871] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+[    2.767763] [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow success!
+[    2.767766] [ds28e16] ds28el16_get_page_data_retry: page number is 1
+[    2.767767] [ds28e16] ds28el16_get_page_data_retry: page data:
+[    2.767769] [ds28e16] ds28el16_get_page_data_retry: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[    2.767770] [ds28e16] ds28el16_get_page_data_retry: flag_mi_page0_data is 1
+[    2.767772] [ds28e16] ds28el16_get_page_data_retry: mi_page0_data data:
+[    2.767774] [ds28e16] ds28el16_get_page_data_retry: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[    2.767774] [ds28e16] ds28el16_get_page_data_retry: flag_mi_page1_data is 1
+[    2.767776] [ds28e16] ds28el16_get_page_data_retry: mi_page1_data data:
+[    2.767778] [ds28e16] ds28el16_get_page_data_retry: %02x ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[    2.767779] [ds28e16] ds28el16_get_page_data_retry: flag_mi_counter is 0
+[    2.767785] [ds28e16] AuthenticateDS28E16: host data:
+[    2.767790] [ds28e16] AuthenticateDS28E16: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 00 00 00 00 00 00
+[    2.767791] [ds28e16] AuthenticateDS28E16: host mac:
+[    2.767794] [ds28e16] AuthenticateDS28E16: 24 cd 2f aa b6 8b c8 42 5f f0 ea c7 2a 20 25 ec d8 9e 78 6d 65 34 71 6d 46 63 9e ae c2 ea 5d eb
+[    2.767795] [ds28e16] AuthenticateDS28E16: hmac is match. result=DS_TRUE
+[    2.767797] batt_verified =1
+[    2.767800] FCC: current vote is now 5900000 voted by HW_LIMIT_VOTER,0, previous voted 2000000
+[    2.767813] FCC_MAIN: current vote is now 5900000 voted by MAIN_FCC_VOTER,0, previous voted 2000000
+[    2.769166] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[    2.771604] healthd: battery l=89 v=4266 t=34.2 h=2 st=2 c=510741 fc=5220000 cc=0 chg=
+[    2.773456] power_supply main: driver failed to report `flash_trigger' property: -1
+[    2.773724] FG: fg_gen4_get_batt_profile: cmdline of batt profile is not defined, read page0 to reload file
+[    2.773727] FG: fg_gen4_get_batt_profile: verifty battery fail. recheck after, retry:2
+[    2.773729] FG: profile_load_work: profile for batt_id=99KOhms not found..using OTP, rc:-6
+[    2.774543] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[    2.779162] EXT4-fs (dm-0): mounted filesystem without journal. Opts: barrier=1,discard
+[    2.785305] EXT4-fs (dm-4): mounted filesystem without journal. Opts: barrier=1,discard
+[    2.790091] EXT4-fs (dm-2): mounted filesystem without journal. Opts: barrier=1,discard
+[    2.794424] erofs: (device dm-1): erofs_parse_options: Unrecognized mount option "barrier=1" or missing value
+[    2.794601] erofs: (device dm-1): mounted with opts: (null), root inode @ nid 53.
+[    2.796400] erofs: (device dm-3): erofs_parse_options: Unrecognized mount option "barrier=1" or missing value
+[    2.796560] erofs: (device dm-3): mounted with opts: (null), root inode @ nid 38.
+[    2.801729] EXT4-fs (sdf7): mounted filesystem with ordered data mode. Opts: 
+[    2.802773] SELinux:  Context u:object_r:vendor_persist_time_file:s0 is not valid (left unmapped).
+[    2.809167] erofs: (device dm-1): mounted with opts: , root inode @ nid 53.
+[    2.811370] erofs: (device dm-3): mounted with opts: , root inode @ nid 38.
+[    2.938609] thermal_sys: screen_state_for_thermal_callback: MSM_DRM_BLANK_UNBLANK
+[    2.942423] thermal_sys: screen_state_for_thermal_callback: MSM_DRM_BLANK_UNBLANK
+[    2.991551] pm8150b_charger: usb_source_change_irq_handler: APSD_STATUS = 0x01
+[    2.991576] pm8150b_charger: smblib_get_apsd_result: read APSD_RESULT_STATUS stat=0x1
+[    2.991581] pm8150b_charger: smblib_update_usb_type: APSD=SDP PD=0 QC3P5=0
+[    2.991600] pm8150b_charger: smblib_handle_apsd_done: IRQ: apsd-done rising; SDP detected
+[    2.991623] pm8150b_charger: usb_source_change_irq_handler: APSD_STATUS = 0x01
+[    2.991715] power_supply main: driver failed to report `flash_trigger' property: -1
+[    2.992546] pm8150b_charger: smblib_get_prop_typec_power_role: TYPE_C_MODE_CFG_REG = 0x10
+[    2.993075] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[    2.993118] pm8150b_charger: smblib_get_prop_typec_power_role: TYPE_C_MODE_CFG_REG = 0x10
+[    2.993332] pm8150b_charger: smblib_get_apsd_result: read APSD_RESULT_STATUS stat=0x1
+[    2.995812] healthd: battery l=89 v=4266 t=34.2 h=2 st=2 c=510741 fc=5220000 cc=0 chg=u
+[    3.029946] EXT4-fs (sda29): mounted filesystem with ordered data mode. Opts: 
+[    3.032622] F2FS-fs (sda32): Magic Mismatch, valid(0xf2f52010) - read(0xfb9d3063)
+[    3.032625] F2FS-fs (sda32): Can't find valid F2FS filesystem in 1th superblock
+[    3.032744] F2FS-fs (sda32): Magic Mismatch, valid(0xf2f52010) - read(0xc92827ae)
+[    3.032749] F2FS-fs (sda32): Can't find valid F2FS filesystem in 2th superblock
+[    3.032890] F2FS-fs (sda32): Magic Mismatch, valid(0xf2f52010) - read(0xfb9d3063)
+[    3.032892] F2FS-fs (sda32): Can't find valid F2FS filesystem in 1th superblock
+[    3.033010] F2FS-fs (sda32): Magic Mismatch, valid(0xf2f52010) - read(0xc92827ae)
+[    3.033013] F2FS-fs (sda32): Can't find valid F2FS filesystem in 2th superblock
+[    3.035279] F2FS-fs (sda32): Magic Mismatch, valid(0xf2f52010) - read(0xfb9d3063)
+[    3.035282] F2FS-fs (sda32): Can't find valid F2FS filesystem in 1th superblock
+[    3.035399] F2FS-fs (sda32): Magic Mismatch, valid(0xf2f52010) - read(0xc92827ae)
+[    3.035403] F2FS-fs (sda32): Can't find valid F2FS filesystem in 2th superblock
+[    3.035535] F2FS-fs (sda32): Magic Mismatch, valid(0xf2f52010) - read(0xfb9d3063)
+[    3.035537] F2FS-fs (sda32): Can't find valid F2FS filesystem in 1th superblock
+[    3.035653] F2FS-fs (sda32): Magic Mismatch, valid(0xf2f52010) - read(0xc92827ae)
+[    3.035656] F2FS-fs (sda32): Can't find valid F2FS filesystem in 2th superblock
+[    3.040736] EXT4-fs (dm-0): mounted filesystem without journal. Opts: barrier=1,discard
+[    3.044565] erofs: (device dm-1): mounted with opts: , root inode @ nid 53.
+[    3.050777] EXT4-fs (sda19): mounted filesystem with ordered data mode. Opts: discard
+[    3.466728] FG: battery_authentic_work: FG: authentic prop is 1
+[    3.466734] [ds28e16] ds28el16_Read_RomID_retry: read rom id communication start 0...
+[    3.466736] [ds28e16] DS28E16_cmd_readStatus: lvchen--data = ff,ff,80,9b,98,b6,fb,ff
+[    3.466738] [ds28e16] DS28E16_cmd_readStatus: lvchen--mi_status = 00,00,08,03,02,00,00,00
+[    3.466739] [ds28e16] DS28E16_cmd_readStatus: lvchen---DS28E16_cmd_readStatus00
+[    3.466740] [ds28e16] Read_RomID: lvchen---Read_RomID00
+[    3.466742] FG: ds_romid_work: FG: romid prop is 9f 51 39 14 13 f0 04 20
+[    3.477601] pm8150b_charger: smblib_set_prop_pr_swap_in_progress: Requested PR_SWAP 0
+[    3.477642] pm8150b_charger: smblib_masked_write: set 0x1544 mask:0x7,val:0x0
+[    3.477654] pm8150b_charger: smblib_set_prop_pr_swap_in_progress: restore power role: 1
+[    3.478092] pm8150b_charger: smblib_set_prop_pr_swap_in_progress: Requested PR_SWAP 0
+[    3.478123] pm8150b_charger: smblib_masked_write: set 0x1544 mask:0x7,val:0x0
+[    3.478134] pm8150b_charger: smblib_set_prop_pr_swap_in_progress: restore power role: 1
+[    3.680069] of_batterydata_get_best_profile: J20S_nvt_5160mah found
+[    3.680078] QCOM-STEPCHG: read_range_data_from_node: Count qcom,dynamic-fv-ranges failed, rc=-22
+[    3.680081] QCOM-STEPCHG: get_config_work: jeita-fcc-cfg: -100decidegree ~ 0decidegre, 500000uA
+[    3.680082] QCOM-STEPCHG: get_config_work: jeita-fcc-cfg: 1decidegree ~ 50decidegre, 1000000uA
+[    3.680083] QCOM-STEPCHG: get_config_work: jeita-fcc-cfg: 51decidegree ~ 100decidegre, 2500000uA
+[    3.680084] QCOM-STEPCHG: get_config_work: jeita-fcc-cfg: 101decidegree ~ 150decidegre, 4000000uA
+[    3.680086] QCOM-STEPCHG: get_config_work: jeita-fcc-cfg: 151decidegree ~ 450decidegre, 5900000uA
+[    3.680087] QCOM-STEPCHG: get_config_work: jeita-fcc-cfg: 451decidegree ~ 580decidegre, 2500000uA
+[    3.680088] QCOM-STEPCHG: get_config_work: jeita-fv-cfg: -100decidegree ~ 0decidegre, 4450000uV
+[    3.680089] QCOM-STEPCHG: get_config_work: jeita-fv-cfg: 1decidegree ~ 50decidegre, 4450000uV
+[    3.680090] QCOM-STEPCHG: get_config_work: jeita-fv-cfg: 51decidegree ~ 100decidegre, 4450000uV
+[    3.680091] QCOM-STEPCHG: get_config_work: jeita-fv-cfg: 101decidegree ~ 150decidegre, 4450000uV
+[    3.680092] QCOM-STEPCHG: get_config_work: jeita-fv-cfg: 151decidegree ~ 450decidegre, 4460000uV
+[    3.680093] QCOM-STEPCHG: get_config_work: jeita-fv-cfg: 451decidegree ~ 600decidegre, 4100000uV
+[    3.680095] QCOM-STEPCHG: get_config_work: dynamic-fv-cfg: 0(count) ~ 0(count), 0uV
+[    3.680096] QCOM-STEPCHG: get_config_work: dynamic-fv-cfg: 0(count) ~ 0(count), 0uV
+[    3.680097] QCOM-STEPCHG: get_config_work: dynamic-fv-cfg: 0(count) ~ 0(count), 0uV
+[    3.680098] QCOM-STEPCHG: get_config_work: dynamic-fv-cfg: 0(count) ~ 0(count), 0uV
+[    3.680099] QCOM-STEPCHG: get_config_work: dynamic-fv-cfg: 0(count) ~ 0(count), 0uV
+[    3.680100] QCOM-STEPCHG: get_config_work: dynamic-fv-cfg: 0(count) ~ 0(count), 0uV
+[    3.933980] msm-dsi-panel:[dsi_panel_read_cmd_set:4812] 0x46 
+[    3.933983] msm-dsi-panel:[dsi_panel_read_cmd_set:4812] 0x36 
+[    3.933987] msm-dsi-panel:[dsi_panel_read_cmd_set:4812] 0x32 
+[    3.933991] msm-dsi-panel:[dsi_panel_read_cmd_set:4812] 0x1 
+[    3.933994] msm-dsi-panel:[dsi_panel_read_cmd_set:4812] 0x4a 
+[    3.933996] msm-dsi-panel:[dsi_panel_read_cmd_set:4812] 0x14 
+[    3.933999] msm-dsi-panel:[dsi_panel_read_cmd_set:4812] 0x31 
+[    3.934002] msm-dsi-panel:[dsi_panel_read_cmd_set:4812] 0x0 
+[    3.934005] msm-dsi-panel:[dsi_panel_read_cmd_set:4813] 
+[    3.934014] msm-dsi-panel:[dsi_panel_lockdown_info_read:4669] [dsi_panel_lockdown_info_read][4669]0x46
+[    3.934017] msm-dsi-panel:[dsi_panel_lockdown_info_read:4669] [dsi_panel_lockdown_info_read][4669]0x36
+[    3.934020] msm-dsi-panel:[dsi_panel_lockdown_info_read:4669] [dsi_panel_lockdown_info_read][4669]0x32
+[    3.934024] msm-dsi-panel:[dsi_panel_lockdown_info_read:4669] [dsi_panel_lockdown_info_read][4669]0x01
+[    3.934027] msm-dsi-panel:[dsi_panel_lockdown_info_read:4669] [dsi_panel_lockdown_info_read][4669]0x4a
+[    3.934030] msm-dsi-panel:[dsi_panel_lockdown_info_read:4669] [dsi_panel_lockdown_info_read][4669]0x14
+[    3.934034] msm-dsi-panel:[dsi_panel_lockdown_info_read:4669] [dsi_panel_lockdown_info_read][4669]0x31
+[    3.934037] msm-dsi-panel:[dsi_panel_lockdown_info_read:4669] [dsi_panel_lockdown_info_read][4669]0x00
+[    3.973368] [ds28e16] ds28el16_get_page_status_retry: read page status communication start... 0
+[    3.973371] [ds28e16] DS28E16_cmd_readStatus: lvchen--data = 40,a9,aa,b6,fb,ff,ff,ff
+[    3.973373] [ds28e16] DS28E16_cmd_readStatus: lvchen--mi_status = 00,00,08,03,02,00,00,00
+[    3.973374] [ds28e16] DS28E16_cmd_readStatus: lvchen---DS28E16_cmd_readStatus00
+[    3.973376] FG: ds_status_work: FG: ds_status prop is 00 00 08 03 02 00 00 00
+[    4.217454] msm-dwc3 a600000.ssusb: DWC3 exited from low power mode
+[    4.453689] FG: fg_gen4_get_batt_profile: cmdline of batt profile is not defined, read page0 to reload file
+[    4.453694] FG: fg_gen4_get_batt_profile: verifty battery fail. recheck after, retry:3
+[    4.453696] FG: profile_load_work: profile for batt_id=99KOhms not found..using OTP, rc:-6
+[    4.454571] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[    4.480051] [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 0
+[    4.480053] [ds28e16] ds28el16_get_page_data_retry: page number is 0
+[    4.480054] [ds28e16] ds28el16_get_page_data_retry: page data:
+[    4.480056] [ds28e16] ds28el16_get_page_data_retry: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[    4.480057] [ds28e16] ds28el16_get_page_data_retry: flag_mi_page0_data is 1
+[    4.480059] [ds28e16] ds28el16_get_page_data_retry: mi_page0_data data:
+[    4.480060] [ds28e16] ds28el16_get_page_data_retry: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[    4.480061] [ds28e16] ds28el16_get_page_data_retry: flag_mi_page1_data is 1
+[    4.480063] [ds28e16] ds28el16_get_page_data_retry: mi_page1_data data:
+[    4.480065] [ds28e16] ds28el16_get_page_data_retry: %02x ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[    4.480066] [ds28e16] ds28el16_get_page_data_retry: flag_mi_counter is 0
+[    4.480069] FG: ds_page0_work: FG: ds_page0 prop is ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[    4.663529] pm8150b_charger: smblib_set_prop_pr_swap_in_progress: Requested PR_SWAP 0
+[    4.663567] pm8150b_charger: smblib_masked_write: set 0x1544 mask:0x7,val:0x0
+[    4.663579] pm8150b_charger: smblib_set_prop_pr_swap_in_progress: restore power role: 1
+[    4.664005] pm8150b_charger: smblib_set_prop_pr_swap_in_progress: Requested PR_SWAP 0
+[    4.664034] pm8150b_charger: smblib_masked_write: set 0x1544 mask:0x7,val:0x0
+[    4.664046] pm8150b_charger: smblib_set_prop_pr_swap_in_progress: restore power role: 1
+[    5.117077] fsck.f2fs: Info: Fix the reported corruption.
+[    5.117629] fsck.f2fs: \x09Info: No support kernel version!
+[    5.117637] fsck.f2fs: Info: Segments per section = 1
+[    5.117702] fsck.f2fs: Info: Sections per zone = 1
+[    5.117710] fsck.f2fs: Info: sector size = 4096
+[    5.117716] fsck.f2fs: Info: total sectors = 59311611 (231685 MB)
+[    5.118647] fsck.f2fs: Info: MKFS version
+[    5.118655] fsck.f2fs:   "4.14.340-OrangeFox-vayu-crdroid-340"
+[    5.118661] fsck.f2fs: Info: FSCK version
+[    5.118667] fsck.f2fs:   from "4.14.340-OrangeFox-vayu-crdroid-340"
+[    5.128239] F2FS-fs (dm-5): Using encoding defined by superblock: utf8-12.1.0 with flags 0x0
+[    5.186462] F2FS-fs (dm-5): Found nat_bits in checkpoint
+[    5.243924] F2FS-fs (dm-5): Mounted with checkpoint version = 53aed70e
+[    5.849295] pm8150b_charger: smblib_set_prop_pr_swap_in_progress: Requested PR_SWAP 0
+[    5.849332] pm8150b_charger: smblib_masked_write: set 0x1544 mask:0x7,val:0x0
+[    5.849345] pm8150b_charger: smblib_set_prop_pr_swap_in_progress: restore power role: 1
+[    5.849385] pm8150b_charger: smblib_get_apsd_result: read APSD_RESULT_STATUS stat=0x1
+[    5.849485] SMB_EN_OVERRIDE: current vote is now 1 voted by PL_SMB_EN_VOTER,0, previous voted 0
+[    5.849533] pm8150b_charger: smblib_usb_pd_adapter_allowance_override: set USBIN_ALLOW_OVERRIDE: 0
+[    5.849552] pm8150b_charger: smblib_get_apsd_result: read APSD_RESULT_STATUS stat=0x1
+[    5.849557] pm8150b_charger: smblib_update_usb_type: APSD=SDP PD=0 QC3P5=0
+[    5.849593] usbpd usbpd0: typec mode:8 type:4
+[    5.850478] pm8150b_charger: smblib_get_prop_typec_power_role: TYPE_C_MODE_CFG_REG = 0x10
+[    5.850893] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[    5.850959] pm8150b_charger: smblib_get_prop_typec_power_role: TYPE_C_MODE_CFG_REG = 0x10
+[    5.851094] QCOM-STEPCHG: handle_jeita: handle_jeita:batt_soc=89
+[    5.851099] QCOM-STEPCHG: handle_jeita: handle_jeita:fastcharge_mode=0
+[    5.851106] QCOM-STEPCHG: handle_jeita: BATT_TEMP = 4470000 FCC = 5900000uA FV = 4460000uV
+[    5.851262] pm8150b_charger: smblib_get_apsd_result: read APSD_RESULT_STATUS stat=0x1
+[    5.853670] healthd: battery l=89 v=4275 t=34.2 h=2 st=2 c=349120 fc=5220000 cc=0 chg=u
+[    6.133697] FG: fg_gen4_get_batt_profile: cmdline of batt profile is not defined, read page0 to reload file
+[    6.133699] FG: fg_gen4_get_batt_profile: verifty battery fail. recheck after, retry:4
+[    6.133701] FG: profile_load_work: profile for batt_id=99KOhms not found..using OTP, rc:-6
+[    6.134555] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[    6.283291] fscrypt: AES-256-CTS-CBC using implementation "cts(cbc(aes-ce))"
+[    6.309292] SELinux:  Context u:object_r:system_userdir_file:s0 is not valid (left unmapped).
+[    6.309934] SELinux:  Context u:object_r:vendor_userdir_file:s0 is not valid (left unmapped).
+[    6.344309] EXT4-fs (dm-0): mounted filesystem without journal. Opts: barrier=1,discard
+[    6.348079] fs-verity: sha256 using implementation "sha256-ce"
+[    6.666720] [ds28e16] authentic_work: authentic result is 1
+[    7.423211] SELinux:  Context u:object_r:media_userdir_file:s0 is not valid (left unmapped).
+[    7.430827] selinux: SELinux: Skipping restorecon on directory(/data/system_ce/0)
+[    7.430835] selinux: 
+[    7.432114] selinux: SELinux: Skipping restorecon on directory(/data/vendor_ce/0)
+[    7.432122] selinux: 
+[    7.433225] selinux: SELinux: Skipping restorecon on directory(/data/misc_ce/0)
+[    7.433233] selinux: 
+[    7.457906] init: processing action (twrp.all.users.decrypted=true) from (/init.recovery.qcom_decrypt.fbe.rc:9)
+[    7.458160] init: Sending signal 9 to service 'qseecomd' (pid 630) process group...
+[    7.463591] libprocessgroup: Successfully killed process cgroup uid 0 pid 630 in 5ms
+[    7.463921] init: Service 'qseecomd' (pid 630) received signal 9 oneshot service took 3.228000 seconds in background
+[    7.646816] read descriptors
+[    7.646829] read strings
+[    7.655104] android_work: did not send uevent (0 0 0000000000000000)
+[    7.659547] msm-dwc3 a600000.ssusb: Avail curr from USB = 2
+[    7.659581] USB_ICL: current vote is now 500000 voted by USB_PSY_VOTER,11, previous voted 100000
+[    7.659617] icl_ua value is: 500000
+[    7.659639] pm8150b_charger: smblib_get_apsd_result: read APSD_RESULT_STATUS stat=0x1
+[    7.659767] pm8150b_charger: smblib_run_aicl: re-running AICL
+[    7.701561] power_supply main: driver failed to report `flash_trigger' property: -1
+[    7.756948] msm-dwc3 a600000.ssusb: Avail curr from USB = 100
+[    7.813683] FG: fg_gen4_get_batt_profile: cmdline of batt profile is not defined, read page0 to reload file
+[    7.813686] FG: fg_gen4_get_batt_profile: verifty battery fail. use default profile J20S_nvt_5160mah
+[    7.813691] of_batterydata_get_best_profile: J20S_nvt_5160mah found
+[    7.813840] FG: is_profile_load_required: Battery profile integrity bit is set
+[    7.814006] FG: is_profile_load_required: Battery profile is same, not loading it
+[    7.814148] FG: is_sdam_cookie_set: cookie: a5
+[    7.814767] FG: fg_gen4_bp_params_config: Rslow_low: 0
+[    7.815177] Notified charger on float voltage and FCC
+[    7.815178] FG: profile_load_work: profile loaded successfully
+[    7.816169] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[    7.869307] android_work: sent uevent USB_STATE=CONNECTED
+[    7.873004] android_work: sent uevent USB_STATE=DISCONNECTED
+[    7.991969] android_work: sent uevent USB_STATE=CONNECTED
+[    7.995589] configfs-gadget gadget: high-speed config #1: b
+[    7.995658] msm-dwc3 a600000.ssusb: Avail curr from USB = 500
+[    7.995682] USB_ICL: current vote is now 900000 voted by USB_PSY_VOTER,11, previous voted 500000
+[    7.995716] icl_ua value is: 900000
+[    7.995822] android_work: sent uevent USB_STATE=CONFIGURED
+[    8.459241] type=1400 audit(1796791260.912:192): avc: denied { getattr } for comm="recovery" path="/data/media/0" dev="dm-5" ino=4105 scontext=u:r:recovery:s0 tcontext=u:object_r:media_rw_data_file:s0 tclass=dir permissive=1
+[    8.459609] type=1400 audit(1796791260.912:193): avc: denied { ioctl } for comm="recovery" path="/dev/block/dm-0" dev="tmpfs" ino=16667 ioctlcmd=0x5331 scontext=u:r:recovery:s0 tcontext=u:object_r:dm_device:s0 tclass=blk_file permissive=1
+[    8.467284] EXT4-fs (dm-0): mounted filesystem without journal. Opts: barrier=1,discard
+[    8.468064] type=1400 audit(1796791260.922:194): avc: denied { ioctl } for comm="recovery" path="/dev/block/dm-4" dev="tmpfs" ino=16681 ioctlcmd=0x5331 scontext=u:r:recovery:s0 tcontext=u:object_r:dm_device:s0 tclass=blk_file permissive=1
+[    8.475562] EXT4-fs (dm-4): mounted filesystem without journal. Opts: barrier=1,discard
+[    8.476252] type=1400 audit(1796791260.929:195): avc: denied { ioctl } for comm="recovery" path="/dev/block/dm-2" dev="tmpfs" ino=16675 ioctlcmd=0x5331 scontext=u:r:recovery:s0 tcontext=u:object_r:dm_device:s0 tclass=blk_file permissive=1
+[    8.483779] EXT4-fs (dm-2): mounted filesystem without journal. Opts: barrier=1,discard
+[    8.484411] type=1400 audit(1796791260.939:196): avc: denied { ioctl } for comm="recovery" path="/dev/block/dm-1" dev="tmpfs" ino=16672 ioctlcmd=0x5331 scontext=u:r:recovery:s0 tcontext=u:object_r:dm_device:s0 tclass=blk_file permissive=1
+[    8.489299] erofs: (device dm-1): mounted with opts: , root inode @ nid 53.
+[    8.491530] erofs: (device dm-3): mounted with opts: , root inode @ nid 38.
+[    8.491859] type=1400 audit(1796791260.946:197): avc: denied { ioctl } for comm="recovery" path="/dev/block/sda11" dev="tmpfs" ino=13802 ioctlcmd=0x1260 scontext=u:r:recovery:s0 tcontext=u:object_r:block_device:s0 tclass=blk_file permissive=1
+[    8.492244] type=1400 audit(1796791260.946:198): avc: denied { getattr } for comm="recovery" path="/sys/devices/platform/soc/1d84000.ufshc/host0/target0:0:0/0:0:0:0/block/sda/sda31/partition" dev="sysfs" ino=61483 scontext=u:r:recovery:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[    8.492342] type=1400 audit(1796791260.946:199): avc: denied { read } for comm="recovery" name="dev" dev="sysfs" ino=60474 scontext=u:r:recovery:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[    8.492436] type=1400 audit(1796791260.946:200): avc: denied { open } for comm="recovery" path="/sys/devices/platform/soc/1d84000.ufshc/host0/target0:0:0/0:0:0:0/block/sda/dev" dev="sysfs" ino=60474 scontext=u:r:recovery:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[    8.496882] EXT4-fs (sda31): mounted filesystem with ordered data mode. Opts: 
+[    8.505913] EXT4-fs (sdf7): mounted filesystem with ordered data mode. Opts: 
+[    8.506763] type=1400 audit(1796791260.959:201): avc: denied { read } for comm="recovery" name="0" dev="dm-5" ino=4105 scontext=u:r:recovery:s0 tcontext=u:object_r:media_rw_data_file:s0 tclass=dir permissive=1
+[    8.523468] SELinux:  Context u:object_r:vendor_tombstone_data_file:s0 is not valid (left unmapped).
+[    8.524685] SELinux:  Context u:object_r:vendor_ramdump_vendor_data_file:s0 is not valid (left unmapped).
+[    8.524761] SELinux:  Context u:object_r:vendor_display_vendor_data_file:s0 is not valid (left unmapped).
+[    8.524838] SELinux:  Context u:object_r:vendor_lm_data_file:s0 is not valid (left unmapped).
+[    8.524910] SELinux:  Context u:object_r:vendor_media_data_file:s0 is not valid (left unmapped).
+[    8.524987] SELinux:  Context u:object_r:vendor_data_tzstorage_file:s0 is not valid (left unmapped).
+[    8.525138] SELinux:  Context u:object_r:vendor_camera_data_file:s0 is not valid (left unmapped).
+[    8.525765] SELinux:  Context u:object_r:vendor_bt_data_file:s0 is not valid (left unmapped).
+[    8.525848] SELinux:  Context u:object_r:vendor_wifi_vendor_data_file:s0 is not valid (left unmapped).
+[    8.526124] SELinux:  Context u:object_r:vendor_wifi_vendor_wpa_socket:s0 is not valid (left unmapped).
+[    8.528091] SELinux:  Context u:object_r:vendor_cnd_data_file:s0 is not valid (left unmapped).
+[    8.528419] SELinux:  Context u:object_r:vendor_audio_data_file:s0 is not valid (left unmapped).
+[    8.529819] SELinux:  Context u:object_r:vendor_radio_vendor_data_file:s0 is not valid (left unmapped).
+[    8.530453] SELinux:  Context u:object_r:vendor_mbn_data_file:s0 is not valid (left unmapped).
+[    8.620937] SELinux:  Context u:object_r:vendor_location_data_file:s0 is not valid (left unmapped).
+[    8.621611] SELinux:  Context u:object_r:vendor_time_data_file:s0 is not valid (left unmapped).
+[    8.621997] SELinux:  Context u:object_r:vendor_secure_element_vendor_data_file:s0 is not valid (left unmapped).
+[    8.622138] SELinux:  Context u:object_r:vendor_vpp_data_file:s0 is not valid (left unmapped).
+[    8.622214] SELinux:  Context u:object_r:vendor_tui_data_file:s0 is not valid (left unmapped).
+[    8.622634] SELinux:  Context u:object_r:vendor_hbtp_log_file:s0 is not valid (left unmapped).
+[    8.622713] SELinux:  Context u:object_r:vendor_hal_neuralnetworks_data_file:s0 is not valid (left unmapped).
+[    8.622789] SELinux:  Context u:object_r:vendor_nfc_vendor_data_file:s0 is not valid (left unmapped).
+[    8.623154] SELinux:  Context u:object_r:vendor_thermal_data_file:s0 is not valid (left unmapped).
+[    8.624036] SELinux:  Context u:object_r:vendor_qti_data_file:s0 is not valid (left unmapped).
+[    8.624115] SELinux:  Context u:object_r:vendor_sensors_vendor_data_file:s0 is not valid (left unmapped).
+[    8.624531] SELinux:  Context u:object_r:vendor_ipa_vendor_data_file:s0 is not valid (left unmapped).
+[    8.624834] SELinux:  Context u:object_r:vendor_netmgr_data_file:s0 is not valid (left unmapped).
+[    8.625046] SELinux:  Context u:object_r:vendor_netmgr_recovery_data_file:s0 is not valid (left unmapped).
+[    8.625319] SELinux:  Context u:object_r:vendor_port_bridge_data_file:s0 is not valid (left unmapped).
+[    8.625400] SELinux:  Context u:object_r:vendor_pddump_data_file:s0 is not valid (left unmapped).
+[    8.625478] SELinux:  Context u:object_r:vendor_mediadrm_vendor_data_file:s0 is not valid (left unmapped).
+[    8.635021] SELinux:  Context u:object_r:mainline_supplicant_data_file:s0 is not valid (left unmapped).
+[    8.728214] SELinux:  Context u:object_r:apex_system_server_data_file:s0 is not valid (left unmapped).
+[    8.729580] SELinux:  Context u:object_r:apex_tethering_data_file:s0 is not valid (left unmapped).
+[    8.730605] SELinux:  Context u:object_r:apex_uwb_data_file:s0 is not valid (left unmapped).
+[    8.730687] SELinux:  Context u:object_r:apex_virt_data_file:s0 is not valid (left unmapped).
+[    8.731610] SELinux:  Context u:object_r:uprobestats_configs_data_file:s0 is not valid (left unmapped).
+[    8.733627] SELinux:  Context u:object_r:odsign_metrics_file:s0 is not valid (left unmapped).
+[    8.733872] SELinux:  Context u:object_r:connectivityblob_data_file:s0 is not valid (left unmapped).
+[    8.733956] SELinux:  Context u:object_r:surfaceflinger_data_file:s0 is not valid (left unmapped).
+[    8.734303] SELinux:  Context u:object_r:virtualizationservice_data_file:s0 is not valid (left unmapped).
+[    8.734841] SELinux:  Context u:object_r:statsd_atoms_list_file:s0 is not valid (left unmapped).
+[    8.735469] SELinux:  Context u:object_r:stats_config_data_file:s0 is not valid (left unmapped).
+[    8.735617] SELinux:  Context u:object_r:bootanim_data_file:s0 is not valid (left unmapped).
+[    8.737900] SELinux:  Context u:object_r:pmgd_data_file:s0 is not valid (left unmapped).
+[    8.739455] SELinux:  Context u:object_r:perfetto_traces_profiling_data_file:s0 is not valid (left unmapped).
+[    8.745613] SELinux:  Context u:object_r:apk_metadata_file:s0 is not valid (left unmapped).
+[    8.746821] power_supply main: driver failed to report `flash_trigger' property: -1
+[    8.769584] SELinux:  Context u:object_r:aiseal_data_file:s0 is not valid (left unmapped).
+[    8.771565] SELinux:  Context u:object_r:user_list_data_file:s0 is not valid (left unmapped).
+[    8.771648] SELinux:  Context u:object_r:shutdown_checkpoints_system_data_file:s0 is not valid (left unmapped).
+[    8.810784] SELinux:  Context u:object_r:sdk_sandbox_system_data_file:s0 is not valid (left unmapped).
+[    9.269803] SELinux:  Context u:object_r:vendor_dpmd_data_file:s0 is not valid (left unmapped).
+[    9.270412] SELinux:  Context u:object_r:per_boot_file:s0 is not valid (left unmapped).
+[    9.277399] EXT4-fs (dm-0): mounted filesystem without journal. Opts: barrier=1,discard
+[    9.286380] EXT4-fs (dm-0): mounted filesystem without journal. Opts: barrier=1,discard
+[    9.292398] EXT4-fs (dm-4): mounted filesystem without journal. Opts: barrier=1,discard
+[    9.298465] EXT4-fs (dm-2): mounted filesystem without journal. Opts: barrier=1,discard
+[    9.303817] erofs: (device dm-1): mounted with opts: , root inode @ nid 53.
+[    9.305931] erofs: (device dm-3): mounted with opts: , root inode @ nid 38.
+[    9.310923] EXT4-fs (sda31): mounted filesystem with ordered data mode. Opts: 
+[    9.319903] EXT4-fs (sdf7): mounted filesystem with ordered data mode. Opts: 
+[    9.626020] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[    9.629106] healthd: battery l=89 v=4315 t=34.2 h=2 st=2 c=-197265 fc=5220000 cc=1 chg=u
+[    9.695907] FG: fg_delta_esr_irq_handler: irq 566 triggered esr_uohms: 104491
+[    9.696408] FG: esr_calib_work: esr_raw: 0x12e esr_char_raw: 0xb5 esr_meas_diff: 0x79 esr_delta: 0xda0
+[    9.696413] FG: esr_calib_work: fg_esr_meas_diff: 0xc esr_filt: 0xc esr_delta_new: 0xf20
+[    9.696772] FG: esr_calib_work: Wrote ESR delta [0x20 0xf]
+[   10.301048] audit_log_start: 5 callbacks suppressed
+[   10.301049] audit: audit_backlog=65 > audit_backlog_limit=64
+[   10.301053] audit: audit_lost=1 audit_rate_limit=0 audit_backlog_limit=64
+[   10.301054] audit: backlog limit exceeded
+[   10.301065] audit: audit_backlog=65 > audit_backlog_limit=64
+[   10.301066] audit: audit_lost=2 audit_rate_limit=0 audit_backlog_limit=64
+[   10.301067] audit: backlog limit exceeded
+[   10.301068] audit: audit_backlog=65 > audit_backlog_limit=64
+[   10.301069] audit: audit_lost=3 audit_rate_limit=0 audit_backlog_limit=64
+[   10.301070] audit: backlog limit exceeded
+[   10.301071] audit: audit_backlog=65 > audit_backlog_limit=64
+[   10.967346] EXT4-fs (dm-0): mounted filesystem without journal. Opts: (null)
+[   11.201393] erofs: (device dm-1): mounted with opts: (null), root inode @ nid 53.
+[   12.248038] dwc3 a600000.dwc3: request 0000000000000000 was not queued to ep0out
+[   12.263508] EXT4-fs (dm-0): mounted filesystem without journal. Opts: barrier=1,discard
+[   12.272357] EXT4-fs (dm-4): mounted filesystem without journal. Opts: barrier=1,discard
+[   12.281059] EXT4-fs (dm-2): mounted filesystem without journal. Opts: barrier=1,discard
+[   12.286921] erofs: (device dm-1): mounted with opts: , root inode @ nid 53.
+[   12.289139] erofs: (device dm-3): mounted with opts: , root inode @ nid 38.
+[   12.294347] EXT4-fs (sda31): mounted filesystem with ordered data mode. Opts: 
+[   12.305046] EXT4-fs (sdf7): mounted filesystem with ordered data mode. Opts: 
+[   12.419001] request_module fs-auto succeeded, but still no fs?
+[   12.437318] EXT4-fs (dm-0): mounted filesystem without journal. Opts: barrier=1,discard
+[   12.463980] EXT4-fs (dm-0): mounted filesystem without journal. Opts: barrier=1,discard
+[   12.474375] EXT4-fs (dm-4): mounted filesystem without journal. Opts: barrier=1,discard
+[   12.484865] EXT4-fs (dm-2): mounted filesystem without journal. Opts: barrier=1,discard
+[   12.493828] erofs: (device dm-1): mounted with opts: , root inode @ nid 53.
+[   12.496937] erofs: (device dm-3): mounted with opts: , root inode @ nid 38.
+[   12.640280] FG: fg_battery_soc_smooth_tracking: soc:89, last_soc:89, raw_soc:89, soc_changed:0.
+[   12.640285] FG: soc_monitor_work: soc:89, raw_soc:89, c:-251952, s:1
+[   13.422688] init: processing action (sys.usb.config=none && sys.usb.configfs=1) from (/system/etc/init/hw/init.rc:186)
+[   13.424534] init: Command 'write /config/usb_gadget/g1/UDC none' action=sys.usb.config=none && sys.usb.configfs=1 (/system/etc/init/hw/init.rc:187) took 1ms and failed: Unable to write to file '/config/usb_gadget/g1/UDC': Unable to write file contents: No such device
+[   13.439222] init: processing action (sys.usb.config=none && sys.usb.configfs=1) from (/init.recovery.usb.rc:58)
+[   13.442020] init: Command 'write /config/usb_gadget/g1/UDC none' action=sys.usb.config=none && sys.usb.configfs=1 (/init.recovery.usb.rc:59) took 2ms and failed: Unable to write to file '/config/usb_gadget/g1/UDC': Unable to write file contents: No such device
+[   13.453855] init: Command 'rm /config/usb_gadget/g1/configs/b.1/f1' action=sys.usb.config=none && sys.usb.configfs=1 (/init.recovery.usb.rc:65) took 0ms and failed: unlink() failed: No such file or directory
+[   13.454258] init: Command 'rm /config/usb_gadget/g1/configs/b.1/f2' action=sys.usb.config=none && sys.usb.configfs=1 (/init.recovery.usb.rc:66) took 0ms and failed: unlink() failed: No such file or directory
+[   13.454569] init: Command 'rm /config/usb_gadget/g1/configs/b.1/f3' action=sys.usb.config=none && sys.usb.configfs=1 (/init.recovery.usb.rc:67) took 0ms and failed: unlink() failed: No such file or directory
+[   13.458267] init: processing action (sys.usb.config=mtp,adb && sys.usb.configfs=1) from (/init.recovery.usb.rc:76)
+[   13.458503] init: starting service 'adbd'...
+[   13.464725] init: Created socket '/dev/socket/adbd', mode 660, user 1000, group 1000
+[   13.532791] read descriptors
+[   13.532836] read strings
+[   13.539642] type=1400 audit(1796791265.992:2964): avc: denied { ioctl } for comm="recovery" path="/dev/dri/card0" dev="tmpfs" ino=13807 ioctlcmd=0x64bc scontext=u:r:recovery:s0 tcontext=u:object_r:device:s0 tclass=chr_file permissive=1
+[   13.543223] type=1400 audit(1796791265.996:2965): avc: denied { read } for comm="recovery" name="0" dev="dm-5" ino=4105 scontext=u:r:recovery:s0 tcontext=u:object_r:media_rw_data_file:s0 tclass=dir permissive=1
+[   13.543981] type=1400 audit(1796791265.996:2966): avc: denied { open } for comm="recovery" path="/sdcard" dev="dm-5" ino=4105 scontext=u:r:recovery:s0 tcontext=u:object_r:media_rw_data_file:s0 tclass=dir permissive=1
+[   13.544522] type=1400 audit(1796791265.996:2967): avc: denied { getattr } for comm="recovery" path="/sdcard/Fox" dev="dm-5" ino=4106 scontext=u:r:recovery:s0 tcontext=u:object_r:media_rw_data_file:s0 tclass=dir permissive=1
+[   13.545052] type=1400 audit(1796791265.996:2968): avc: denied { getattr } for comm="recovery" path="/sdcard/Kernel_Flashable_2026-12-09.zip" dev="dm-5" ino=7737 scontext=u:r:recovery:s0 tcontext=u:object_r:media_rw_data_file:s0 tclass=file permissive=1
+[   13.549724] msm-dwc3 a600000.ssusb: Avail curr from USB = 2
+[   13.549800] USB_ICL: current vote is now 500000 voted by USB_PSY_VOTER,11, previous voted 900000
+[   13.549863] icl_ua value is: 500000
+[   13.549905] pm8150b_charger: smblib_get_apsd_result: read APSD_RESULT_STATUS stat=0x1
+[   13.549915] android_work: sent uevent USB_STATE=DISCONNECTED
+[   13.550207] pm8150b_charger: smblib_run_aicl: re-running AICL
+[   13.648532] msm-dwc3 a600000.ssusb: Avail curr from USB = 100
+[   13.648609] android_work: did not send uevent (0 0 0000000000000000)
+[   13.761335] android_work: sent uevent USB_STATE=CONNECTED
+[   13.764982] android_work: sent uevent USB_STATE=DISCONNECTED
+[   13.885916] android_work: sent uevent USB_STATE=CONNECTED
+[   13.893793] configfs-gadget gadget: high-speed config #1: b
+[   13.894146] msm-dwc3 a600000.ssusb: Avail curr from USB = 500
+[   13.894286] USB_ICL: current vote is now 900000 voted by USB_PSY_VOTER,11, previous voted 500000
+[   13.894502] icl_ua value is: 900000
+[   13.894933] android_work: sent uevent USB_STATE=CONFIGURED
+[   14.268057] mtp_open
+[   14.268501] type=1400 audit(1796791266.722:2969): avc: denied { write } for comm="recovery" name="mtp_usb" dev="tmpfs" ino=16586 scontext=u:r:recovery:s0 tcontext=u:object_r:mtp_device:s0 tclass=chr_file permissive=1
+[   14.268796] mtp_open
+[   14.268818] mtp_open mtp_release not called returning EBUSY
+[   14.268853] mtp_release
+[   14.269066] type=1400 audit(1796791266.722:2970): avc: denied { open } for comm="recovery" path="/dev/mtp_usb" dev="tmpfs" ino=16586 scontext=u:r:recovery:s0 tcontext=u:object_r:mtp_device:s0 tclass=chr_file permissive=1
+[   14.269598] type=1400 audit(1796791266.722:2971): avc: denied { read } for comm="recovery" name="mtp_usb" dev="tmpfs" ino=16586 scontext=u:r:recovery:s0 tcontext=u:object_r:mtp_device:s0 tclass=chr_file permissive=1
+[   14.308898] type=1400 audit(1796791266.762:2972): avc: denied { call } for comm="recovery" scontext=u:r:recovery:s0 tcontext=u:r:recovery:s0 tclass=binder permissive=1
+[   14.310385] type=1400 audit(1796791266.762:2973): avc: denied { transfer } for comm="hwservicemanage" scontext=u:r:recovery:s0 tcontext=u:r:recovery:s0 tclass=binder permissive=1
+[   15.069198] mtp_open
+[   17.814288] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[   17.821501] healthd: battery l=89 v=4329 t=34.0 h=2 st=2 c=-395995 fc=5220000 cc=1 chg=u
+[   17.823897] QCOM-STEPCHG: handle_jeita: handle_jeita:batt_soc=89
+[   17.823924] QCOM-STEPCHG: handle_jeita: handle_jeita:fastcharge_mode=0
+[   18.139219] pm8150b_charger: wdog_bark_irq_handler: IRQ: wdog-bark
+[   18.141951] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[   18.148920] healthd: battery l=89 v=4329 t=34.0 h=2 st=2 c=-395995 fc=5220000 cc=1 chg=u
+[   18.400087] QNOVO_CHG_READY: current vote is now 1 voted by USB_READY_VOTER,0, previous voted 0
+[   18.400095] QNOVO_NOT_OK: current vote is now 0 voted by CHG_READY_VOTER,0, previous voted 1
+[   18.400200] QNOVO_AWAKE: current vote is now 0 voted by USB_READY_VOTER,0, previous voted 1
+[   18.680689] FG: fg_delta_msoc_irq_handler: irq 559 triggered msoc_raw: 228
+[   18.691256] FG: fg_delta_esr_irq_handler: irq 566 triggered esr_uohms: 102050
+[   18.691837] FG: fg_gen4_esr_soh_update: msoc: 89, not publishing ESR params
+[   18.693142] FG: esr_calib_work: esr_raw: 0x11f esr_char_raw: 0xb5 esr_meas_diff: 0x6a esr_delta: 0xf20
+[   18.693168] FG: esr_calib_work: fg_esr_meas_diff: 0xfffffff1 esr_filt: 0xfffffffc esr_delta_new: 0xea0
+[   18.694761] FG: esr_calib_work: Wrote ESR delta [0xa0 0xe]
+[   18.697597] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[   18.701795] healthd: battery l=89 v=4320 t=34.0 h=2 st=2 c=-244140 fc=5220000 cc=1 chg=u
+[   20.106728] usbpd usbpd0: typec mode:8 type:4
+[   20.107705] pm8150b_charger: smblib_get_prop_typec_power_role: TYPE_C_MODE_CFG_REG = 0x10
+[   20.107934] pm8150b_charger: smblib_get_prop_typec_power_role: TYPE_C_MODE_CFG_REG = 0x10
+[   20.108079] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[   20.108516] pm8150b_charger: smblib_get_apsd_result: read APSD_RESULT_STATUS stat=0x1
+[   20.114698] healthd: battery l=89 v=4333 t=34.0 h=2 st=2 c=-443847 fc=5220000 cc=1 chg=u
+[   21.813990] FG: soc_work_fn: adjust_soc: s 89 r 102050 i -475 v 4335 t 340 cc 1 m 0xe4
+[   22.666963] FG: fg_battery_soc_smooth_tracking: soc:89, last_soc:89, raw_soc:89, soc_changed:1.
+[   22.666977] FG: soc_monitor_work: soc:89, raw_soc:89, c:-352538, s:1
+[   26.002830] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[   26.004950] QCOM-STEPCHG: handle_jeita: handle_jeita:batt_soc=89
+[   26.004974] QCOM-STEPCHG: handle_jeita: handle_jeita:fastcharge_mode=0
+[   26.009884] healthd: battery l=89 v=4337 t=34.0 h=2 st=2 c=-485351 fc=5220000 cc=1 chg=u
+[   27.687434] FG: fg_delta_esr_irq_handler: irq 566 triggered esr_uohms: 101318
+[   27.688400] FG: esr_calib_work: esr_raw: 0x11c esr_char_raw: 0xb5 esr_meas_diff: 0x67 esr_delta: 0xea0
+[   27.688426] FG: esr_calib_work: fg_esr_meas_diff: 0xfffffff2 esr_filt: 0xfffffffc esr_delta_new: 0xe20
+[   27.689024] FG: esr_calib_work: Wrote ESR delta [0x20 0xe]
+[   32.053800] smb:01:1000 03 28 00 55 76 99 00 00 4c 00 ff ff c0 00 03 03 00 00 00 00 00 38 2e 3f 60 7f 00 01 01 03 00 00 00 00 00 00 00 01 76 04 02 03 07 a0 fd 71 00 a3 02 0b 0a 00 00 55 
+[   32.053962] smb:01:1200 00 ff ff fe 00 3d 3d 00 00 00 00 00 00 00 00 01 06 00 01 00 
+[   32.054383] smb:01:1300 01 01 01 01 00 00 00 00 00 00 10 ff 3f 00 df df 00 00 00 00 00 00 00 40 00 00 a3 00 00 00 00 07 00 5c 38 11 b0 07 00 00 7f 00 00 00 00 00 00 12 54 00 00 00 00 
+[   32.054953] smb:01:1500 02 00 00 23 19 ab 00 07 f8 00 00 ff ff 4a 00 6d 6d 00 00 00 00 00 00 00 10 00 01 00 00 00 07 00 01 00 03 00 06 00 01 00 01 00 01 01 01 00 07 00 00 00 00 00 40 00 00 00 03 00 00 00 12 00 00 00 00 00 00 00 00 00 00 10 
+[   32.055373] smb:01:1600 03 00 00 00 00 02 01 05 00 00 08 5b 5b 00 00 00 00 00 42 00 73 00 00 00 00 00 00 00 00 00 00 00 00 0c 01 00 80 00 00 00 00 00 00 20 b8 4c cc 18 02 00 03 32 04 
+[   32.055383] pm8150b_charger: smblib_reg_work: Awake vote value is 1 voted by CHG_AWAKE_VOTER
+[   32.055385] pm8150b_charger: smblib_reg_work: ICL vote value is 900000 voted by USB_PSY_VOTER
+[   32.055387] pm8150b_charger: smblib_reg_work: FCC vote value is 5900000 voted by HW_LIMIT_VOTER
+[   32.055389] pm8150b_charger: smblib_reg_work: FV vote value is 4450000 voted by NON_FFC_VFLOAT_VOTER
+[   32.055462] pm8150b_charger: smblib_pl_enable_work: timer expired, enabling parallel
+[   32.056891] pm8150b_charger: smblib_reg_work: ICL settle value[900000], usbin adc current[879430], vbusin adc vol[4950774]
+[   32.056901] pm8150b_charger: smblib_reg_work: AICL_STS[900000]
+[   32.056903] pm8150b_charger: smblib_reg_work: Type-C orientation[2], Type-C mode[8], Real Charger Type[4]
+[   32.693637] FG: fg_battery_soc_smooth_tracking: soc:89, last_soc:89, raw_soc:89, soc_changed:1.
+[   32.693650] FG: soc_monitor_work: soc:89, raw_soc:89, c:-485351, s:1
+[   34.200156] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[   34.200850] QCOM-STEPCHG: handle_jeita: handle_jeita:batt_soc=89
+[   34.200874] QCOM-STEPCHG: handle_jeita: handle_jeita:fastcharge_mode=0
+[   34.203653] healthd: battery l=89 v=4338 t=34.0 h=2 st=2 c=-484374 fc=5220000 cc=1 chg=u
+[   34.516573] pm8150b_charger: wdog_bark_irq_handler: IRQ: wdog-bark
+[   34.521246] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[   34.525680] healthd: battery l=89 v=4329 t=34.0 h=2 st=2 c=-361327 fc=5220000 cc=1 chg=u
+[   36.684054] FG: fg_delta_esr_irq_handler: irq 566 triggered esr_uohms: 99364
+[   36.685046] FG: esr_calib_work: esr_raw: 0x118 esr_char_raw: 0xb5 esr_meas_diff: 0x63 esr_delta: 0xe20
+[   36.685073] FG: esr_calib_work: fg_esr_meas_diff: 0xfffffff2 esr_filt: 0xfffffffc esr_delta_new: 0xda0
+[   36.685676] FG: esr_calib_work: Wrote ESR delta [0xa0 0xd]
+[   42.293979] FG: soc_work_fn: adjust_soc: s 89 r 99120 i -483 v 4338 t 340 cc 1 m 0xe4
+[   42.388732] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[   42.389349] QCOM-STEPCHG: handle_jeita: handle_jeita:batt_soc=89
+[   42.389373] QCOM-STEPCHG: handle_jeita: handle_jeita:fastcharge_mode=0
+[   42.392153] healthd: battery l=89 v=4338 t=34.0 h=2 st=2 c=-483886 fc=5220000 cc=1 chg=u
+[   42.720303] FG: fg_battery_soc_smooth_tracking: soc:89, last_soc:89, raw_soc:89, soc_changed:1.
+[   42.720308] FG: soc_monitor_work: soc:89, raw_soc:89, c:-486816, s:1
+[   45.679587] FG: fg_delta_esr_irq_handler: irq 566 triggered esr_uohms: 99364
+[   45.680947] FG: esr_calib_work: esr_raw: 0x119 esr_char_raw: 0xb5 esr_meas_diff: 0x64 esr_delta: 0xda0
+[   45.680974] FG: esr_calib_work: fg_esr_meas_diff: 0xfffffff7 esr_filt: 0xfffffffd esr_delta_new: 0xd40
+[   45.681596] FG: esr_calib_work: Wrote ESR delta [0x40 0xd]
+[   50.569637] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[   50.578236] QCOM-STEPCHG: handle_jeita: handle_jeita:batt_soc=89
+[   50.578263] QCOM-STEPCHG: handle_jeita: handle_jeita:fastcharge_mode=0
+[   50.582477] healthd: battery l=89 v=4339 t=34.0 h=2 st=2 c=-487792 fc=5220000 cc=1 chg=u
+[   50.892899] pm8150b_charger: wdog_bark_irq_handler: IRQ: wdog-bark
+[   50.897109] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[   50.904223] healthd: battery l=89 v=4339 t=34.0 h=2 st=2 c=-487792 fc=5220000 cc=1 chg=u
+[   52.746962] FG: fg_battery_soc_smooth_tracking: soc:89, last_soc:89, raw_soc:89, soc_changed:1.
+[   52.746975] FG: soc_monitor_work: soc:89, raw_soc:89, c:-359374, s:1
+[   54.675559] FG: fg_delta_esr_irq_handler: irq 566 triggered esr_uohms: 101806
+[   54.675655] FG_DELTA_ESR_IRQ: current vote is now 0 voted by fg_delta_esr_irq,0, previous voted 1
+[   54.676334] esr_charging_timer set to 0/96
+[   54.677066] esr_discharging_timer set to 0/96
+[   54.678819] FG: fg_gen4_esr_fast_calib_config: Disabling ESR fast calibration
+[   58.757940] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[   58.766590] QCOM-STEPCHG: handle_jeita: handle_jeita:batt_soc=89
+[   58.766616] QCOM-STEPCHG: handle_jeita: handle_jeita:fastcharge_mode=0
+[   58.770893] healthd: battery l=89 v=4331 t=34.0 h=2 st=2 c=-368652 fc=5220000 cc=1 chg=u
+[   62.774051] FG: fg_battery_soc_smooth_tracking: soc:89, last_soc:89, raw_soc:89, soc_changed:1.
+[   62.774064] FG: soc_monitor_work: soc:89, raw_soc:89, c:-488769, s:1
+[   62.774247] FG: soc_work_fn: adjust_soc: s 89 r 101806 i -488 v 4340 t 340 cc 1 m 0xe4
+[   63.003212] healthd: battery l=89 v=4340 t=34.0 h=2 st=2 c=-488769 fc=5220000 cc=1 chg=u
+[   66.946246] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[   66.954849] QCOM-STEPCHG: handle_jeita: handle_jeita:batt_soc=89
+[   66.954875] QCOM-STEPCHG: handle_jeita: handle_jeita:fastcharge_mode=0
+[   66.959085] healthd: battery l=89 v=4340 t=34.0 h=2 st=2 c=-487792 fc=5220000 cc=1 chg=u
+[   67.269467] pm8150b_charger: wdog_bark_irq_handler: IRQ: wdog-bark
+[   67.273697] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[   67.280870] healthd: battery l=89 v=4340 t=34.0 h=2 st=2 c=-487792 fc=5220000 cc=1 chg=u
+[   72.800256] FG: fg_battery_soc_smooth_tracking: soc:89, last_soc:89, raw_soc:89, soc_changed:1.
+[   72.800260] FG: soc_monitor_work: soc:89, raw_soc:89, c:-488769, s:1
+[   75.134531] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[   75.143437] QCOM-STEPCHG: handle_jeita: handle_jeita:batt_soc=89
+[   75.143466] QCOM-STEPCHG: handle_jeita: handle_jeita:fastcharge_mode=0
+[   75.148173] healthd: battery l=89 v=4341 t=34.0 h=2 st=2 c=-487792 fc=5220000 cc=1 chg=u
+[   79.960250] type=1400 audit(1796791332.412:2978): avc: denied { write } for comm="recovery" name="brightness" dev="sysfs" ino=70016 scontext=u:r:recovery:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   82.826924] FG: fg_battery_soc_smooth_tracking: soc:89, last_soc:89, raw_soc:89, soc_changed:1.
+[   82.826934] FG: soc_monitor_work: soc:89, raw_soc:89, c:-601562, s:1
+[   83.253895] FG: soc_work_fn: adjust_soc: s 89 r 102050 i -601 v 4349 t 340 cc 1 m 0xe4
+[   83.321310] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[   83.321719] QCOM-STEPCHG: handle_jeita: handle_jeita:batt_soc=89
+[   83.321743] QCOM-STEPCHG: handle_jeita: handle_jeita:fastcharge_mode=0
+[   83.323317] FCC: current vote is now 5850000 voted by STEP_CHG_VOTER,6, previous voted 5900000
+[   83.323545] FCC_MAIN: current vote is now 5850000 voted by MAIN_FCC_VOTER,0, previous voted 5900000
+[   83.331152] healthd: battery l=89 v=4349 t=34.0 h=2 st=2 c=-601562 fc=5220000 cc=1 chg=u
+[   83.645750] pm8150b_charger: wdog_bark_irq_handler: IRQ: wdog-bark
+[   83.649888] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[   83.657340] healthd: battery l=89 v=4349 t=34.0 h=2 st=2 c=-600097 fc=5220000 cc=1 chg=u
+[   91.510590] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[   91.512260] QCOM-STEPCHG: handle_jeita: handle_jeita:batt_soc=89
+[   91.512283] QCOM-STEPCHG: handle_jeita: handle_jeita:fastcharge_mode=0
+[   91.518529] healthd: battery l=89 v=4351 t=33.7 h=2 st=2 c=-604980 fc=5220000 cc=1 chg=u
+[   91.519479] FCC: current vote is now 5800000 voted by STEP_CHG_VOTER,6, previous voted 5850000
+[   91.519536] FCC_MAIN: current vote is now 5800000 voted by MAIN_FCC_VOTER,0, previous voted 5850000
+[   92.853576] FG: fg_battery_soc_smooth_tracking: soc:89, last_soc:89, raw_soc:89, soc_changed:1.
+[   92.853582] FG: soc_monitor_work: soc:89, raw_soc:89, c:-604003, s:1
+[   99.700921] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[   99.708159] QCOM-STEPCHG: handle_jeita: handle_jeita:batt_soc=89
+[   99.708184] QCOM-STEPCHG: handle_jeita: handle_jeita:fastcharge_mode=0
+[   99.709057] FCC: current vote is now 5750000 voted by STEP_CHG_VOTER,6, previous voted 5800000
+[   99.709189] FCC_MAIN: current vote is now 5750000 voted by MAIN_FCC_VOTER,0, previous voted 5800000
+[   99.712437] healthd: battery l=89 v=4351 t=33.7 h=2 st=2 c=-603515 fc=5220000 cc=1 chg=u
+[  100.022736] pm8150b_charger: wdog_bark_irq_handler: IRQ: wdog-bark
+[  100.026968] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[  100.034146] healthd: battery l=89 v=4351 t=33.7 h=2 st=2 c=-603515 fc=5220000 cc=1 chg=u
+[  102.880255] FG: fg_battery_soc_smooth_tracking: soc:89, last_soc:89, raw_soc:89, soc_changed:1.
+[  102.880260] FG: soc_monitor_work: soc:89, raw_soc:89, c:-605468, s:1
+[  103.733878] FG: soc_work_fn: adjust_soc: s 89 r 102295 i -605 v 4352 t 337 cc 1 m 0xe5
+[  107.887738] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[  107.895867] QCOM-STEPCHG: handle_jeita: handle_jeita:batt_soc=89
+[  107.895892] QCOM-STEPCHG: handle_jeita: handle_jeita:fastcharge_mode=0
+[  107.896846] FCC: current vote is now 5700000 voted by STEP_CHG_VOTER,6, previous voted 5750000
+[  107.896911] FCC_MAIN: current vote is now 5700000 voted by MAIN_FCC_VOTER,0, previous voted 5750000
+[  107.900407] healthd: battery l=89 v=4352 t=33.7 h=2 st=2 c=-605468 fc=5220000 cc=1 chg=u
+[  112.906962] FG: fg_battery_soc_smooth_tracking: soc:89, last_soc:89, raw_soc:89, soc_changed:1.
+[  112.906979] FG: soc_monitor_work: soc:89, raw_soc:89, c:-606445, s:1
+[  116.075888] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[  116.084751] QCOM-STEPCHG: handle_jeita: handle_jeita:batt_soc=89
+[  116.084778] QCOM-STEPCHG: handle_jeita: handle_jeita:fastcharge_mode=0
+[  116.085723] FCC: current vote is now 5650000 voted by STEP_CHG_VOTER,6, previous voted 5700000
+[  116.085780] FCC_MAIN: current vote is now 5650000 voted by MAIN_FCC_VOTER,0, previous voted 5700000
+[  116.089069] healthd: battery l=89 v=4353 t=33.7 h=2 st=2 c=-605468 fc=5220000 cc=1 chg=u
+[  116.399043] pm8150b_charger: wdog_bark_irq_handler: IRQ: wdog-bark
+[  116.402063] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[  116.411214] healthd: battery l=89 v=4353 t=33.7 h=2 st=2 c=-605468 fc=5220000 cc=1 chg=u
+[  122.933594] FG: fg_battery_soc_smooth_tracking: soc:89, last_soc:89, raw_soc:89, soc_changed:1.
+[  122.933603] FG: soc_monitor_work: soc:89, raw_soc:89, c:-604980, s:1
+[  123.003136] healthd: battery l=89 v=4353 t=33.7 h=2 st=2 c=-604980 fc=5220000 cc=1 chg=u
+[  124.213960] FG: soc_work_fn: adjust_soc: s 89 r 102295 i -604 v 4353 t 337 cc 1 m 0xe5
+[  124.264173] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[  124.265871] QCOM-STEPCHG: handle_jeita: handle_jeita:batt_soc=89
+[  124.265894] QCOM-STEPCHG: handle_jeita: handle_jeita:fastcharge_mode=0
+[  124.271312] healthd: battery l=89 v=4353 t=33.7 h=2 st=2 c=-604491 fc=5220000 cc=1 chg=u
+[  124.273468] FCC: current vote is now 5600000 voted by STEP_CHG_VOTER,6, previous voted 5650000
+[  124.273526] FCC_MAIN: current vote is now 5600000 voted by MAIN_FCC_VOTER,0, previous voted 5650000
+[  127.535260] pm8150b_charger: usb_source_change_irq_handler: APSD_STATUS = 0x11
+[  127.535310] pm8150b_charger: smblib_get_apsd_result: read APSD_RESULT_STATUS stat=0x1
+[  127.535332] pm8150b_charger: smblib_update_usb_type: APSD=SDP PD=0 QC3P5=0
+[  127.535373] pm8150b_charger: smblib_handle_apsd_done: IRQ: apsd-done rising; SDP detected
+[  127.535442] pm8150b_charger: usb_source_change_irq_handler: APSD_STATUS = 0x11
+[  127.535663] power_supply main: driver failed to report `flash_trigger' property: -1
+[  127.535720] usbpd usbpd0: typec mode:8 type:4
+[  127.538156] pm8150b_charger: smblib_get_prop_typec_power_role: TYPE_C_MODE_CFG_REG = 0x10
+[  127.539211] pm8150b_charger: smblib_get_apsd_result: read APSD_RESULT_STATUS stat=0x1
+[  127.539709] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[  127.540482] pm8150b_charger: smblib_get_prop_typec_power_role: TYPE_C_MODE_CFG_REG = 0x10
+[  127.546660] healthd: battery l=89 v=4353 t=33.7 h=2 st=2 c=-605468 fc=5220000 cc=1 chg=u
+[  132.452499] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[  132.454367] QCOM-STEPCHG: handle_jeita: handle_jeita:batt_soc=89
+[  132.454391] QCOM-STEPCHG: handle_jeita: handle_jeita:fastcharge_mode=0
+[  132.455081] FCC: current vote is now 5550000 voted by STEP_CHG_VOTER,6, previous voted 5600000
+[  132.455137] FCC_MAIN: current vote is now 5550000 voted by MAIN_FCC_VOTER,0, previous voted 5600000
+[  132.459758] healthd: battery l=89 v=4354 t=33.7 h=2 st=2 c=-605468 fc=5220000 cc=1 chg=u
+[  132.775916] pm8150b_charger: wdog_bark_irq_handler: IRQ: wdog-bark
+[  132.780339] FG: status_change_work: charge_status:1 charge_type:3 charge_done:0
+[  132.787369] healthd: battery l=89 v=4354 t=33.7 h=2 st=2 c=-603027 fc=5220000 cc=1 chg=u
+[  132.960287] FG: fg_battery_soc_smooth_tracking: soc:89, last_soc:89, raw_soc:89, soc_changed:1.
+[  132.960295] FG: soc_monitor_work: soc:89, raw_soc:89, c:-603027, s:1

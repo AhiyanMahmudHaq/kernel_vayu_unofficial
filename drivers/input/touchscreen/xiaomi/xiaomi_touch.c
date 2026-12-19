@@ -487,9 +487,11 @@ static ssize_t xiaomi_touch_log_debug_store(struct device *dev,
 	struct device_attribute *attr, const char *buf, size_t count)
 {
 	u8 input = 0;
+	int val = 0;
 	struct xiaomi_touch_pdata *pdata = dev_get_drvdata(dev);
-	if (sscanf(buf, "%d", &input) < 0)
+	if (sscanf(buf, "%d", &val) != 1)
 			return -EINVAL;
+	input = val;
 	if (!pdata) {
 		MI_TOUCH_LOGE(1, "%s %s: xiaomi touch pdata is null\n",
 			MI_TAG, __func__);

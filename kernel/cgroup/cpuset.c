@@ -1725,8 +1725,8 @@ out_unlock:
 }
 
 /*
- * Common handling for a write to a "cpus" or "mems" file.
- */
+ * Common handling for a write to a "cpus" or "mems" file. */
+
 static ssize_t cpuset_write_resmask(struct kernfs_open_file *of,
 				    char *buf, size_t nbytes, loff_t off)
 {
@@ -1793,7 +1793,7 @@ static ssize_t cpuset_write_resmask_assist(struct kernfs_open_file *of,
                                            size_t nbytes, loff_t off)
 {
         pr_info("cpuset_assist: setting %s to %s\n", name, cpus);
-        return cpuset_write_resmask(of, cpus, nbytes, off);
+        return cpuset_write_resmask(of, (char *)cpus, nbytes, off);
 }
 
 static ssize_t cpuset_write_resmask_wrapper(struct kernfs_open_file *of,

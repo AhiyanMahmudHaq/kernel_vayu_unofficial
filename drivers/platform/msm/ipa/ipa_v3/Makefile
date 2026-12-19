@@ -15,6 +15,10 @@ obj-$(CONFIG_IPA3_MHI_PROXY) += ipa_mhi_proxy.o
 obj-$(CONFIG_IPA_ETH) += ethernet/
 
 ipat-$(CONFIG_IPA3_REGDUMP) += dump/ipa_reg_dump.o
+CFLAGS_ipa_reg_dump.o += -I$(srctree)/drivers/platform/msm/ipa \
+	-I$(srctree)/drivers/platform/msm/ipa/ipa_v3 \
+	-I$(srctree)/drivers/platform/msm/ipa/ipa_v3/dump \
+	-I$(srctree)/drivers/platform/msm/ipa/ipa_v3/dump/sm8150
 
 ccflags-$(CONFIG_IPA3_REGDUMP) += -Idrivers/platform/msm/ipa/ipa_v3/dump
 

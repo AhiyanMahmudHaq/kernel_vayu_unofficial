@@ -22,11 +22,11 @@
 #include <linux/uio.h>
 #include <linux/cleancache.h>
 #include <linux/sched/signal.h>
-
 #include "f2fs.h"
 #include "node.h"
 #include "segment.h"
-
+#include <trace/events/android_fs.h>
+#include <trace/events/f2fs.h>
 
 #define NUM_PREALLOC_POST_READ_CTXS	128
 
@@ -315,6 +315,8 @@ static bool f2fs_bio_post_read_required(struct bio *bio)
 {
 	return bio->bi_private;
 }
+
+#include "trace.h"
 
 static void f2fs_read_end_io(struct bio *bio)
 {
@@ -3840,8 +3842,6 @@ static sector_t f2fs_bmap(struct address_space *mapping, sector_t block)
 
 #ifdef CONFIG_MIGRATION
 #include <linux/migrate.h>
-#include <trace/events/android_fs.h>
-#include <trace/events/f2fs.h>
 
 int f2fs_migrate_page(struct address_space *mapping,
 		struct page *newpage, struct page *page, enum migrate_mode mode)

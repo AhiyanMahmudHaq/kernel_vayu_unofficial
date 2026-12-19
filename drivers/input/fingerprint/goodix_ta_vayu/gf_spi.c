@@ -254,7 +254,9 @@ static inline int gf_open(struct inode *inode, struct file *filp) {
 	gf_dev->vreg = regulator_get(NULL, "pm8150_l17");
 	if (!regulator_is_enabled(gf_dev->vreg)) {
 		regulator_set_voltage(gf_dev->vreg, 3000000, 3000000);
-		regulator_enable(gf_dev->vreg);
+		status = regulator_enable(gf_dev->vreg);
+		if (status < 0)
+			pr_err("%s: regulator_enable failed, status=%d\n", __func__, status);
 	}
 	return status;
 }

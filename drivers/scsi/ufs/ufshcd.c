@@ -3960,7 +3960,7 @@ send_orig_cmd:
 	if (err) {
 		if (err != -EAGAIN)
 			dev_err(hba->dev,
-				"%s: failed to compose upiu %d cmd:0x%08x lun:%d\n",
+				"%s: failed to compose upiu %d cmd:%p lun:%d\n",
 				__func__, err, cmd, lrbp->lun);
 
 		lrbp->cmd = NULL;

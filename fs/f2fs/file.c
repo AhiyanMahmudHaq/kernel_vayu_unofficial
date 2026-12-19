@@ -52,6 +52,7 @@
 #include "gc.h"
 #include <trace/events/android_fs.h>
 #include <trace/events/f2fs.h>
+#include "trace.h"
 
 static int f2fs_filemap_fault(struct vm_fault *vmf)
 {

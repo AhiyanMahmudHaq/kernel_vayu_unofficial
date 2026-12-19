@@ -25,6 +25,7 @@
 #include "node.h"
 #include "segment.h"
 #include <trace/events/f2fs.h>
+#include "trace.h"
 
 static struct kmem_cache *ino_entry_slab;
 struct kmem_cache *f2fs_inode_entry_slab;

@@ -38,7 +38,6 @@
 /* Forward Declarations */
 static LIST_HEAD(cpufreq_policy_list);
 
-static void restrict_frequency(struct cpufreq_policy *policy);
 
 static inline bool policy_is_inactive(struct cpufreq_policy *policy)
 {
@@ -2264,7 +2263,6 @@ static int cpufreq_set_policy(struct cpufreq_policy *policy,
 	ret = cpufreq_driver->verify(new_policy);
 	if (ret)
 		return ret;
-	restrict_frequency(new_policy);
 
 	/* adjust if necessary - all reasons */
 	blocking_notifier_call_chain(&cpufreq_policy_notifier_list,
